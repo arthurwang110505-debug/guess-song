@@ -1,0 +1,526 @@
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
+import { AnimatePresence, motion } from "framer-motion";
+import {
+  ArrowLeft,
+  ArrowRight,
+  Check,
+  Clock3,
+  Disc3,
+  ExternalLink,
+  Flame,
+  Headphones,
+  Lightbulb,
+  Music2,
+  RotateCcw,
+  Sparkles,
+  Trophy,
+  Volume2,
+  VolumeX,
+  X,
+} from "lucide-react";
+import { YouTubeStage } from "@/components/YouTubeStage";
+import {
+  LANGUAGES,
+  confidenceLabel,
+  formatTime,
+  languageMeta,
+} from "@/lib/store";
+import type { AnswerRecord, SessionKind, Settings, Song } from "@/types";
+import { cn } from "@/utils/cn";
+
+interface GameScreenProps {
+  song: Song;
+  index: number;
+  total: number;
+  score: number;
+  streak: number;
+  kind: SessionKind;
+  settings: Settings;
+  onReveal: (record: AnswerRecord) => void;
+  onNext: () => void;
+  onQuit: () => void;
+}
+
+export function GameScreen({
+  song,
+  index,
+  total,
+  score,
+  streak,
+  kind,
+  settings,
+  onReveal,
+  onNext,
+  onQuit,
+}: GameScreenProps) {
+  // Track WHICH song was revealed instead of a bare boolean: when the next
+  // song arrives, `revealed` is already false on the very first commit, so the
+  // answer panel never renders the new song's title — no flash frame.
+  const [revealedSongId, setRevealedSongId] = useState<number | null>(null);
+  const revealed = revealedSongId === song.id;
+  /** How the answer came out: manual REVEAL or the timer running out. */
+  const [revealCause, setRevealCause] = useState<"reveal" | "timeout" | null>(null);
+  /** Classic mode self-grade: null = waiting for the player to answer. */
+  const [gradeResult, setGradeResult] = useState<boolean | null>(null);
+  const [points, setPoints] = useState(0);
+  const [timeLeft, setTimeLeft] = useState(settings.timer);
+  const [started, setStarted] = useState(false);
+  const [playing, setPlaying] = useState(false);
+  const [muted, setMuted] = useState(false);
+  const [replaySignal, setReplaySignal] = useState(0);
+  const resolvedRef = useRef(false);
+
+  const isChallenge = kind === "challenge";
+  /** Classic mode still needs the "did you get it?" answer before moving on. */
+  const waitingForGrade = revealed && !isChallenge && gradeResult === null;
+
+  const resetForSong = useCallback(() => {
+    setRevealedSongId(null);
+    setRevealCause(null);
+    setGradeResult(null);
+    setPoints(0);
+    setTimeLeft(settings.timer);
+    setStarted(false);
+    setPlaying(false);
+    resolvedRef.current = false;
+  }, [settings.timer]);
+
+  useLayoutEffect(() => {
+    resetForSong();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [song.id]);
+
+  useEffect(() => {
+    if (!started || revealed || settings.timer === 0) return;
+    const interval = window.setInterval(() => {
+      setTimeLeft((current) => Math.max(0, current - 1));
+    }, 1000);
+    return () => window.clearInterval(interval);
+  }, [started, revealed, settings.timer]);
+
+  const handleReveal = useCallback(
+    (cause: "reveal" | "timeout") => {
+      if (resolvedRef.current) return;
+      resolvedRef.current = true;
+      setRevealedSongId(song.id);
+      setRevealCause(cause);
+      setGradeResult(null);
+      setPoints(0);
+      if (isChallenge) {
+        // 全曲庫挑戰不計分：揭曉當下即算完成一首。
+        onReveal({ songId: song.id, correct: false, mode: cause, points: 0, secondsLeft: timeLeft });
+      }
+    },
+    [isChallenge, onReveal, song.id, timeLeft]
+  );
+
+  /** Classic mode: the player honestly self-grades after seeing the answer. */
+  const grade = useCallback(
+    (correct: boolean) => {
+      if (!revealed || gradeResult !== null || isChallenge) return;
+      const timeBonus = settings.timer > 0 ? timeLeft * 8 : 100;
+      const earned = correct ? Math.max(50, Math.round(100 + timeBonus + streak * 20)) : 0;
+      setGradeResult(correct);
+      setPoints(earned);
+      onReveal({
+        songId: song.id,
+        correct,
+        mode: correct ? "guess" : revealCause ?? "reveal",
+        points: earned,
+        secondsLeft: timeLeft,
+      });
+    },
+    [revealed, gradeResult, isChallenge, onReveal, revealCause, settings.timer, song.id, streak, timeLeft]
+  );
+
+  useEffect(() => {
+    if (!started || revealed || settings.timer === 0 || timeLeft > 0) return;
+    if (resolvedRef.current) return;
+    handleReveal("timeout");
+  }, [timeLeft, started, revealed, settings.timer, handleReveal]);
+
+  const reveal = () => {
+    if (revealed) return;
+    handleReveal("reveal");
+  };
+
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent) => {
+      if (["INPUT", "TEXTAREA", "SELECT"].includes((event.target as HTMLElement)?.tagName)) return;
+      if ((event.key === "r" || event.key === "R") && !revealed) {
+        event.preventDefault();
+        reveal();
+        return;
+      }
+      if (waitingForGrade) {
+        // 必須先自我評分才能進下一題。
+        if (event.key === "1" || event.key === "y" || event.key === "Y") {
+          event.preventDefault();
+          grade(true);
+        } else if (event.key === "2") {
+          event.preventDefault();
+          grade(false);
+        }
+        return;
+      }
+      if ((event.key === "n" || event.key === "N" || event.key === "Enter") && revealed) {
+        event.preventDefault();
+        onNext();
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [revealed, waitingForGrade, onNext, grade, reveal]);
+
+  const language = languageMeta(song.languageCode);
+  const timeRatio = settings.timer > 0 ? Math.max(0, timeLeft / settings.timer) : 1;
+  const urgent = settings.timer > 0 && timeLeft <= 8;
+  const precision =
+    song.confidence === "high" ? "副歌由同步歌詞重複段落定位" : song.confidence === "medium" ? "副歌由歌詞或等比例時間軸推定" : "此曲採用曲式比例估算";
+
+  return (
+    <div className="mx-auto w-full max-w-7xl px-4 pb-10 pt-3 sm:px-6 lg:px-8">
+      {/* Session header */}
+      <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+        <button
+          type="button"
+          onClick={onQuit}
+          className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-2 text-[11px] font-semibold text-white/55 transition hover:border-white/20 hover:text-cream"
+        >
+          <ArrowLeft className="h-3.5 w-3.5" /> {isChallenge ? "結束並結算" : "離開牌桌"}
+        </button>
+
+        <div className="order-3 flex w-full items-center gap-3 sm:order-none sm:w-auto">
+          <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/35">Round</span>
+          <div className="flex flex-1 items-center gap-1 sm:flex-none">
+            {Array.from({ length: Math.min(total, 20) }).map((_, dot) => (
+              <span
+                key={dot}
+                className={cn(
+                  "h-1.5 rounded-full transition-all",
+                  dot === index ? "w-6 bg-acid" : dot < index ? "w-1.5 bg-white/35" : "w-1.5 bg-white/10"
+                )}
+              />
+            ))}
+            {total > 20 && <span className="ml-1 font-mono text-[10px] text-white/30">+{total - 20}</span>}
+          </div>
+          <span className="font-mono text-[11px] font-semibold text-white/60">
+            {String(index + 1).padStart(2, "0")}<span className="text-white/25"> / {String(total).padStart(2, "0")}</span>
+          </span>
+        </div>
+
+        <div className="flex items-center gap-2">
+          {isChallenge ? (
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-acid/25 bg-acid/[0.08] px-3 py-2 text-[11px] font-semibold text-acid">
+              <Disc3 className="h-3.5 w-3.5" />
+              全曲庫挑戰 · 已完成 {index}/{total}
+            </span>
+          ) : (
+            <>
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.03] px-3 py-2 text-[11px] font-semibold text-white/60">
+                <Flame className={cn("h-3.5 w-3.5", streak > 1 ? "text-orange-400" : "text-white/30")} />
+                {streak} 連勝
+              </span>
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-acid/25 bg-acid/[0.08] px-3 py-2 text-xs font-bold text-acid">
+                <Trophy className="h-3.5 w-3.5" />
+                {score.toLocaleString()}
+              </span>
+            </>
+          )}
+        </div>
+      </div>
+
+      <div className="grid gap-4 lg:grid-cols-[minmax(0,1.55fr)_minmax(320px,0.85fr)] lg:items-start lg:gap-5">
+        <div className="space-y-3">
+          <YouTubeStage
+            song={song}
+            revealed={revealed}
+            volume={settings.volume}
+            muted={muted}
+            onMutedChange={setMuted}
+            onPlayingChange={(nextPlaying) => {
+              setPlaying(nextPlaying);
+              if (nextPlaying) setStarted(true);
+            }}
+            replaySignal={replaySignal}
+          />
+
+          <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-white/8 bg-white/[0.02] px-4 py-3">
+            <div className="flex items-center gap-2 text-[11px] text-white/40">
+              <Headphones className="h-3.5 w-3.5 text-punch" />
+              {isChallenge
+                ? "全曲庫挑戰不計分：盲聽、揭曉、完成度就是成績。"
+                : "只聽得到聲音。按下 REVEAL 前，答案不會出現在畫面上。"}
+            </div>
+            <div className="flex items-center gap-3">
+              <span className={cn("inline-flex items-center gap-1.5 text-[10px] font-semibold", playing ? "text-acid" : "text-white/35")}>
+                <span className={cn("h-1.5 w-1.5 rounded-full", playing ? "animate-pulse bg-acid" : "bg-white/25")} />
+                {playing ? "音訊播放中" : started ? "已暫停" : "等待播放"}
+              </span>
+              <button
+                type="button"
+                onClick={() => setMuted((value) => !value)}
+                className="text-white/35 transition hover:text-cream"
+                aria-label={muted ? "取消靜音" : "靜音"}
+              >
+                {muted ? <VolumeX className="h-4 w-4" /> : <Volume2 className="h-4 w-4" />}
+              </button>
+            </div>
+          </div>
+
+          <div className="hidden items-center justify-between rounded-2xl border border-white/8 bg-white/[0.02] px-4 py-2.5 lg:flex">
+            <div className="flex items-center gap-2">
+              <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-white/25">Shortcuts</span>
+              {(isChallenge
+                ? [
+                    ["R", "揭曉答案"],
+                    ["N", "下一首"],
+                  ]
+                : [
+                    ["R", "揭曉答案"],
+                    ["1 / 2", "自我評分"],
+                    ["N", "下一首"],
+                  ]
+              ).map(([key, label]) => (
+                <span key={key} className="inline-flex items-center gap-1.5 text-[10px] text-white/35">
+                  <kbd className="rounded border border-white/10 bg-white/[0.04] px-1.5 py-0.5 font-mono text-[9px] text-white/55">{key}</kbd>
+                  {label}
+                </span>
+              ))}
+            </div>
+            <button
+              type="button"
+              onClick={onQuit}
+              className="text-[10px] font-semibold text-white/30 transition hover:text-cream"
+            >
+              {isChallenge ? "結束並結算" : "結束這一局"}
+            </button>
+          </div>
+        </div>
+
+        {/* Guess panel */}
+        <div className="lg:sticky lg:top-24">
+          <div className="overflow-hidden rounded-[26px] border border-white/10 bg-[#1f1812]/90 shadow-[0_30px_80px_-50px_rgba(0,0,0,1)] backdrop-blur">
+            <div className="flex items-center justify-between gap-4 border-b border-white/10 p-5">
+              <div>
+                <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-punch">
+                  {revealed ? "Answer revealed" : "What's this song?"}
+                </p>
+                <h2 className="mt-1.5 font-display text-2xl font-black text-cream">
+                  {revealed ? "答案揭曉" : "盲聽中"}
+                </h2>
+              </div>
+              <div className="relative h-[84px] w-[84px] shrink-0">
+                <svg viewBox="0 0 84 84" className="h-full w-full -rotate-90">
+                  <circle cx="42" cy="42" r="34" fill="none" stroke="rgba(255,255,255,0.08)" strokeWidth="6" />
+                  <circle
+                    cx="42"
+                    cy="42"
+                    r="34"
+                    fill="none"
+                    stroke={urgent ? "#e4572e" : "#e9b44c"}
+                    strokeWidth="6"
+                    strokeLinecap="round"
+                    strokeDasharray={2 * Math.PI * 34}
+                    strokeDashoffset={2 * Math.PI * 34 * (1 - timeRatio)}
+                    className="transition-[stroke-dashoffset,stroke] duration-700"
+                  />
+                </svg>
+                <div className="absolute inset-0 flex flex-col items-center justify-center">
+                  {settings.timer === 0 ? (
+                    <span className="text-lg font-bold text-cream">∞</span>
+                  ) : (
+                    <motion.span
+                      key={timeLeft}
+                      initial={{ scale: 1.18, opacity: 0.6 }}
+                      animate={{ scale: 1, opacity: 1 }}
+                      className={cn("font-mono text-2xl font-bold leading-none", urgent ? "text-punch" : "text-cream")}
+                    >
+                      {timeLeft}
+                    </motion.span>
+                  )}
+                  <span className="mt-0.5 text-[8px] uppercase tracking-[0.16em] text-white/30">
+                    {settings.timer === 0 ? "no timer" : "seconds"}
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div className="p-5">
+              <div className="mb-4 flex flex-wrap items-center gap-2">
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.03] px-2.5 py-1 text-[10px] font-semibold text-white/50">
+                  <Music2 className="h-3 w-3" style={{ color: language.dot }} /> {song.languageLabel} · {language.english}
+                </span>
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-white/10 px-2.5 py-1 text-[10px] font-semibold text-white/40">
+                  <Sparkles className="h-3 w-3 text-violet" />
+                  {isChallenge ? "不計分 · 完成度就是成績" : "猜中 +時間 × 8"}
+                </span>
+              </div>
+
+              <AnimatePresence mode="wait">
+                {!revealed ? (
+                  <motion.div key="guess-actions" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
+                    <button
+                      type="button"
+                      onClick={reveal}
+                      className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl border border-punch/30 bg-punch/[0.08] px-4 py-3 text-sm font-semibold text-punch transition hover:border-punch/60 hover:bg-punch/[0.14]"
+                    >
+                      <Lightbulb className="h-4 w-4" />
+                      REVEAL · 揭曉答案
+                    </button>
+                    <p className="mt-2 text-center text-[10px] text-white/30">
+                      {isChallenge
+                        ? "152 首挑戰不計分，揭曉就算完成一首。"
+                        : "揭曉後自己回答有沒有猜中，剩餘秒數越多分越高。"}
+                    </p>
+                  </motion.div>
+                ) : (
+                  <motion.div
+                    key="revealed-actions"
+                    initial={{ opacity: 0, y: 10 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, transition: { duration: 0.15 } }}
+                    transition={{ delay: 0.25, duration: 0.4 }}
+                    className="mt-4"
+                  >
+                    <div className="rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.06] to-transparent p-4">
+                      <div className="flex items-start justify-between gap-3">
+                        <div className="min-w-0">
+                          <div className="flex items-center gap-2">
+                            {gradeResult === true ? (
+                              <span className="inline-flex items-center gap-1 rounded-full bg-acid px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider text-ink">
+                                <Check className="h-3 w-3" /> 猜中
+                              </span>
+                            ) : (
+                              <span className="inline-flex items-center gap-1 rounded-full border border-white/15 px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider text-white/45">
+                                {revealCause === "timeout" ? "時間到" : "已揭曉"}
+                              </span>
+                            )}
+                            <span className="text-[9px] uppercase tracking-wider text-white/30">{song.languageLabel}</span>
+                          </div>
+                          <h3 className="mt-2 font-display text-2xl font-black leading-tight text-cream">{song.title}</h3>
+                          <p className="mt-1 text-sm text-white/55">{song.artist}</p>
+                          <p className="mt-2 line-clamp-2 text-[10px] leading-relaxed text-white/30">{song.videoTitle}</p>
+                        </div>
+                        {gradeResult === true && points > 0 && (
+                          <motion.div
+                            initial={{ scale: 0.5, rotate: -8, opacity: 0 }}
+                            animate={{ scale: 1, rotate: 0, opacity: 1 }}
+                            className="shrink-0 rounded-xl bg-acid/15 px-3 py-2 text-center"
+                          >
+                            <p className="font-mono text-lg font-black leading-none text-acid">+{points}</p>
+                            <p className="mt-0.5 text-[8px] uppercase tracking-wider text-acid/60">points</p>
+                          </motion.div>
+                        )}
+                      </div>
+
+                      <div className="mt-3 flex flex-wrap items-center gap-2">
+                        <span className="inline-flex items-center gap-1.5 rounded-full border border-acid/25 bg-acid/[0.06] px-2.5 py-1 text-[10px] font-semibold text-acid">
+                          <Clock3 className="h-3 w-3" /> 副歌 {formatTime(song.chorusStartTime)}
+                        </span>
+                        <span className="inline-flex items-center gap-1.5 rounded-full border border-white/10 px-2.5 py-1 text-[10px] text-white/40">
+                          {confidenceLabel(song.confidence)} · {precision}
+                        </span>
+                      </div>
+
+                      <div className="mt-3 flex gap-2">
+                        <button
+                          type="button"
+                          onClick={() => setReplaySignal((value) => value + 1)}
+                          className="inline-flex items-center gap-1.5 rounded-lg border border-white/12 px-2.5 py-1.5 text-[10px] font-semibold text-white/55 transition hover:border-white/25 hover:text-cream"
+                        >
+                          <RotateCcw className="h-3 w-3" /> 再聽副歌
+                        </button>
+                        <a
+                          href={song.youtubeUrl}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="inline-flex items-center gap-1.5 rounded-lg border border-white/12 px-2.5 py-1.5 text-[10px] font-semibold text-white/55 transition hover:border-white/25 hover:text-cream"
+                        >
+                          YouTube <ExternalLink className="h-3 w-3" />
+                        </a>
+                      </div>
+                    </div>
+
+                    {waitingForGrade ? (
+                      <motion.div
+                        key="grading"
+                        initial={{ opacity: 0, y: 8 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ delay: 0.15, duration: 0.35 }}
+                        className="mt-3 rounded-2xl border border-white/10 bg-white/[0.03] p-4"
+                      >
+                        <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-punch">Honest check</p>
+                        <h4 className="mt-1.5 font-display text-lg font-black text-cream">你剛剛有猜到嗎？</h4>
+                        <div className="mt-3 grid grid-cols-2 gap-2.5">
+                          <button
+                            type="button"
+                            onClick={() => grade(true)}
+                            className="flex items-center justify-center gap-2 rounded-xl bg-acid px-4 py-3 text-sm font-bold text-ink transition hover:bg-[#f2c96e]"
+                          >
+                            <Check className="h-4 w-4" /> 猜中了
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() => grade(false)}
+                            className="flex items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/[0.03] px-4 py-3 text-sm font-semibold text-white/70 transition hover:border-white/30 hover:text-cream"
+                          >
+                            <X className="h-4 w-4" /> 沒有
+                          </button>
+                        </div>
+                        <p className="mt-2.5 flex items-center justify-center gap-1.5 text-[10px] text-white/30">
+                          <kbd className="rounded border border-white/10 bg-white/[0.04] px-1.5 py-0.5 font-mono text-[9px] text-white/55">1</kbd>
+                          猜中 ·
+                          <kbd className="rounded border border-white/10 bg-white/[0.04] px-1.5 py-0.5 font-mono text-[9px] text-white/55">2</kbd>
+                          沒有
+                        </p>
+                      </motion.div>
+                    ) : (
+                      <>
+                        <button
+                          type="button"
+                          onClick={onNext}
+                          className="group mt-3 flex w-full items-center justify-center gap-2 rounded-xl bg-acid px-4 py-3.5 text-sm font-bold text-ink transition hover:bg-[#f2c96e]"
+                        >
+                          {index + 1 >= total
+                            ? isChallenge
+                              ? "查看挑戰成績"
+                              : "查看本局成績"
+                            : "下一首"}
+                          <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                        </button>
+                        <p className="mt-2 text-center text-[10px] text-white/25">
+                          按下 NEXT 後會重新套用 18px 模糊，答案立即隱藏。
+                        </p>
+                      </>
+                    )}
+                  </motion.div>
+                )}
+              </AnimatePresence>
+            </div>
+
+            <div className="flex items-center justify-between border-t border-white/8 px-5 py-3">
+              <span className="flex items-center gap-1.5 text-[10px] text-white/25">
+                <Clock3 className="h-3 w-3" /> 副歌時間軸已鎖定
+              </span>
+              <button
+                type="button"
+                onClick={() => setMuted((value) => !value)}
+                className="text-[10px] text-white/25 transition hover:text-white/55"
+              >
+                {muted ? "開啟音訊" : "靜音模式"}
+              </button>
+            </div>
+          </div>
+
+          <div className="mt-3 hidden items-center justify-center gap-1.5 text-[10px] text-white/20 lg:flex">
+            {LANGUAGES.find((item) => item.code === song.languageCode)?.english ?? song.language}
+            <span>·</span>
+            <span>所有影片皆為實際 YouTube 收錄</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
