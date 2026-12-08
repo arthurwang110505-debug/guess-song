@@ -1,0 +1,3962 @@
+[
+  {
+    "id": 1,
+    "title": "牧羊座的浪漫",
+    "artist": "C.Y",
+    "videoId": "xlDw1Bv4VtY",
+    "videoTitle": "牡羊座的浪漫",
+    "channel": "C.Y - Topic",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 42,
+    "previewStartTime": 20,
+    "duration": 181,
+    "lyricsMatched": "牡羊座的浪漫 — C.Y",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "xlDw1Bv4VtY",
+        "title": "牡羊座的浪漫",
+        "channel": "C.Y - Topic",
+        "duration": 181,
+        "score": 62,
+        "embeddable": true,
+        "oembedTitle": "牡羊座的浪漫"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "玻璃",
+    "artist": "Gareth.T",
+    "videoId": "3noFPtplNsU",
+    "videoTitle": "《玻璃》｜汤令山 Gareth.T｜Official Audio｜歌词版",
+    "channel": "Lim Hong Jun",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 23,
+    "previewStartTime": 8,
+    "duration": 186,
+    "lyricsMatched": "玻璃 — Gareth.T",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "3noFPtplNsU",
+        "title": "《玻璃》｜汤令山 Gareth.T｜Official Audio｜歌词版",
+        "channel": "Lim Hong Jun",
+        "duration": 186,
+        "score": 134,
+        "embeddable": true,
+        "oembedTitle": "《玻璃》｜汤令山 Gareth.T｜Official Audio｜歌词版"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "茱麗葉",
+    "artist": "INHON",
+    "videoId": "qJfAkmbYPGw",
+    "videoTitle": "INHON胤宏【​⁠茱麗葉Juliet】(Official Music video)",
+    "channel": "INHON",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 27,
+    "previewStartTime": 8,
+    "duration": 147,
+    "lyricsMatched": "茱麗葉 — INHON / 與修SHU",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "qJfAkmbYPGw",
+        "title": "INHON胤宏【​⁠茱麗葉Juliet】(Official Music video)",
+        "channel": "INHON",
+        "duration": 147,
+        "score": 100,
+        "embeddable": true,
+        "oembedTitle": "INHON胤宏【​⁠茱麗葉Juliet】(Official Music video)"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "一萬公里外的你",
+    "artist": "Juice Boy",
+    "videoId": "TNz8jlk3VsE",
+    "videoTitle": "一萬公里外的你 (ten thousand miles) - Juice Boy【歌词】Lyrics",
+    "channel": "TRPH Music",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 85,
+    "previewStartTime": 61,
+    "duration": 254,
+    "lyricsMatched": "Ten Thousand Miles — Juice Boy",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "TNz8jlk3VsE",
+        "title": "一萬公里外的你 (ten thousand miles) - Juice Boy【歌词】Lyrics",
+        "channel": "TRPH Music",
+        "duration": 254,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "一萬公里外的你 (ten thousand miles) - Juice Boy【歌词】Lyrics"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "瓶中信",
+    "artist": "PIZZALI",
+    "videoId": "nYt_uRIVKpU",
+    "videoTitle": "PIZZALI【瓶中信】Official M/V",
+    "channel": "PIZZALI",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 24,
+    "previewStartTime": 8,
+    "duration": 211,
+    "lyricsMatched": "瓶中信 — PIZZALI",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "nYt_uRIVKpU",
+        "title": "PIZZALI【瓶中信】Official M/V",
+        "channel": "PIZZALI",
+        "duration": 211,
+        "score": 88,
+        "embeddable": true,
+        "oembedTitle": "PIZZALI【瓶中信】Official M/V"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "最後一班車",
+    "artist": "PPlin",
+    "videoId": "X5qcnzTozJ0",
+    "videoTitle": "PPlin - 最後一班車 [ 歌詞 ]",
+    "channel": "TWKchannel",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 51,
+    "previewStartTime": 28,
+    "duration": 216,
+    "lyricsMatched": "最后一班车 — PPlin 林芃逸",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "X5qcnzTozJ0",
+        "title": "PPlin - 最後一班車 [ 歌詞 ]",
+        "channel": "TWKchannel",
+        "duration": 216,
+        "score": 112,
+        "embeddable": true,
+        "oembedTitle": "PPlin - 最後一班車 [ 歌詞 ]"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "我想我又想你了",
+    "artist": "PPlin",
+    "videoId": "iFGRt1nwda4",
+    "videoTitle": "PPLin林芃逸 - 我想我又想你了 Lyrcis《你留下了這 最熟悉的味道 我期盼寫下來的未來 是真的 我因為愛 才能夠變堅強勇敢》",
+    "channel": "Vibe Lyrics Channel",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 22,
+    "previewStartTime": 8,
+    "duration": 190,
+    "lyricsMatched": "我想我又想你了 — PPlin 林芃逸",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "iFGRt1nwda4",
+        "title": "PPLin林芃逸 - 我想我又想你了 Lyrcis《你留下了這 最熟悉的味道 我期盼寫下來的未來 是真的 我因為愛 才能夠變堅強勇敢》",
+        "channel": "Vibe Lyrics Channel",
+        "duration": 190,
+        "score": 112,
+        "embeddable": true,
+        "oembedTitle": "PPLin林芃逸 - 我想我又想你了 Lyrcis《你留下了這 最熟悉的味道 我期盼寫下來的未來 是真的 我因為愛 才能夠變堅強勇敢》"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "明信片",
+    "artist": "PPlin",
+    "videoId": "Vjnfvpa4a0U",
+    "videoTitle": "PPLIN 林芃逸 x TIAB - 明信片(Official Music Video)",
+    "channel": "PPlin 林芃逸",
+    "timingSource": "structure-estimate",
+    "confidence": "estimated",
+    "chorusStartTime": 93,
+    "previewStartTime": 42,
+    "duration": 301,
+    "lyricsMatched": null,
+    "candidateCount": 17,
+    "candidates": [
+      {
+        "videoId": "Vjnfvpa4a0U",
+        "title": "PPLIN 林芃逸 x TIAB - 明信片(Official Music Video)",
+        "channel": "PPlin 林芃逸",
+        "duration": 301,
+        "score": 70,
+        "embeddable": true,
+        "oembedTitle": "PPLIN 林芃逸 x TIAB - 明信片(Official Music Video)"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "零距離的思念",
+    "artist": "tiny7",
+    "videoId": "vNhdJKecNQI",
+    "videoTitle": "TINY7 - 零距離的思念『沒改變偶爾爭吵直到世界都睡去』【Lyrics Video】",
+    "channel": "Boba Beats",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 94,
+    "previewStartTime": 69,
+    "duration": 188,
+    "lyricsMatched": "零距離的思念 — TINY7",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "vNhdJKecNQI",
+        "title": "TINY7 - 零距離的思念『沒改變偶爾爭吵直到世界都睡去』【Lyrics Video】",
+        "channel": "Boba Beats",
+        "duration": 188,
+        "score": 112,
+        "embeddable": true,
+        "oembedTitle": "TINY7 - 零距離的思念『沒改變偶爾爭吵直到世界都睡去』【Lyrics Video】"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "消散對白",
+    "artist": "丁禹兮",
+    "videoId": "1Er-KUSKm78",
+    "videoTitle": "消散對白-丁禹兮 歌詞字幕版",
+    "channel": "MuSiC CC",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 55,
+    "previewStartTime": 33,
+    "duration": 212,
+    "lyricsMatched": "消散對白 — 丁禹兮",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "1Er-KUSKm78",
+        "title": "消散對白-丁禹兮 歌詞字幕版",
+        "channel": "MuSiC CC",
+        "duration": 212,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "消散對白-丁禹兮 歌詞字幕版"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "人質寶貝",
+    "artist": "丁程鑫",
+    "videoId": "p5Pxbw_ZjTo",
+    "videoTitle": "【TNT 時代少年團 丁程鑫】EP先行曲《人質寶貝》音源上線｜丁程鑫個人EP『代號：329』✨CC字幕【Ding ChengXin】",
+    "channel": "TNT 時代少年團【丁程鑫】個人頻道 Ding Cheng Xin",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 35,
+    "previewStartTime": 15,
+    "duration": 189,
+    "lyricsMatched": "人造神 — 丁程鑫",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "p5Pxbw_ZjTo",
+        "title": "【TNT 時代少年團 丁程鑫】EP先行曲《人質寶貝》音源上線｜丁程鑫個人EP『代號：329』✨CC字幕【Ding ChengXin】",
+        "channel": "TNT 時代少年團【丁程鑫】個人頻道 Ding Cheng Xin",
+        "duration": 189,
+        "score": 104,
+        "embeddable": true,
+        "oembedTitle": "【TNT 時代少年團 丁程鑫】EP先行曲《人質寶貝》音源上線｜丁程鑫個人EP『代號：329』✨CC字幕【Ding ChengXin】"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "蝴蝶飛呀",
+    "artist": "小虎隊",
+    "videoId": "RFMisY8lEyw",
+    "videoTitle": "蝴蝶飛啊！- 小虎隊【蝴蝶飛呀！就像童年在風裡跑 感覺年少的彩虹 比海更遠 比天還要高】(動態歌詞)",
+    "channel": "🎧平淡的一生Music Make 🎵",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 121,
+    "previewStartTime": 97,
+    "duration": 277,
+    "lyricsMatched": "蝴蝶飛呀 — 小虎隊",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "AR8F7ZT2SUU",
+        "title": "【 官方伴唱字幕 】小虎隊：蝴蝶飛呀 MV - 480P",
+        "channel": "電視懷舊台",
+        "duration": 270,
+        "score": 118,
+        "embeddable": false
+      },
+      {
+        "videoId": "RFMisY8lEyw",
+        "title": "蝴蝶飛啊！- 小虎隊【蝴蝶飛呀！就像童年在風裡跑 感覺年少的彩虹 比海更遠 比天還要高】(動態歌詞)",
+        "channel": "🎧平淡的一生Music Make 🎵",
+        "duration": 277,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "蝴蝶飛啊！- 小虎隊【蝴蝶飛呀！就像童年在風裡跑 感覺年少的彩虹 比海更遠 比天還要高】(動態歌詞)"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "突然好想你",
+    "artist": "五月天",
+    "videoId": "r6r6kP26Kbo",
+    "videoTitle": "突然好想你 - 五月天 - 『超高无损音質』【動態歌詞Lyrics】",
+    "channel": "POP MusicChannel",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 67,
+    "previewStartTime": 47,
+    "duration": 259,
+    "lyricsMatched": "突然好想你 — 五月天",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "r6r6kP26Kbo",
+        "title": "突然好想你 - 五月天 - 『超高无损音質』【動態歌詞Lyrics】",
+        "channel": "POP MusicChannel",
+        "duration": 259,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "突然好想你 - 五月天 - 『超高无损音質』【動態歌詞Lyrics】"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "任性",
+    "artist": "五月天",
+    "videoId": "772zeY6qa3U",
+    "videoTitle": "任性-五月天 歌詞字幕版",
+    "channel": "MuSiC CC",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 48,
+    "previewStartTime": 27,
+    "duration": 266,
+    "lyricsMatched": "任性 — 五月天",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "772zeY6qa3U",
+        "title": "任性-五月天 歌詞字幕版",
+        "channel": "MuSiC CC",
+        "duration": 266,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "任性-五月天 歌詞字幕版"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "如願",
+    "artist": "王菲",
+    "videoId": "4zuF9ydZqpk",
+    "videoTitle": "Faye Wong 王菲 - 如願【字幕歌詞】Chinese Pinyin Lyrics  I  電影《我和我的父輩》的主題推廣曲  I  2021年單曲發行",
+    "channel": "NKstudio73",
+    "timingSource": "qqmusic-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 60,
+    "previewStartTime": 40,
+    "duration": 267,
+    "lyricsMatched": "如愿 — 王菲",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "4zuF9ydZqpk",
+        "title": "Faye Wong 王菲 - 如願【字幕歌詞】Chinese Pinyin Lyrics  I  電影《我和我的父輩》的主題推廣曲  I  2021年單曲發行",
+        "channel": "NKstudio73",
+        "duration": 267,
+        "score": 112,
+        "embeddable": true,
+        "oembedTitle": "Faye Wong 王菲 - 如願【字幕歌詞】Chinese Pinyin Lyrics  I  電影《我和我的父輩》的主題推廣曲  I  2021年單曲發行"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "隱形人",
+    "artist": "白敬亭",
+    "videoId": "aXFjovL1nOI",
+    "videoTitle": "白敬亭 - 隱形人(電視劇《難哄》等待曲)『多想化成隱形的人 掩飾我傷痕，給你我的體溫 好幫你驅走寒冷，看不見也能感受心疼。』【動態歌詞MV】",
+    "channel": "JN Music",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 79,
+    "previewStartTime": 57,
+    "duration": 286,
+    "lyricsMatched": "隱形人(電視劇<<難哄>>等待曲) — 白敬亭",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "aXFjovL1nOI",
+        "title": "白敬亭 - 隱形人(電視劇《難哄》等待曲)『多想化成隱形的人 掩飾我傷痕，給你我的體溫 好幫你驅走寒冷，看不見也能感受心疼。』【動態歌詞MV】",
+        "channel": "JN Music",
+        "duration": 286,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "白敬亭 - 隱形人(電視劇《難哄》等待曲)『多想化成隱形的人 掩飾我傷痕，給你我的體溫 好幫你驅走寒冷，看不見也能感受心疼。』【動態歌詞MV】"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "童話",
+    "artist": "光良",
+    "videoId": "_KJMuuaaFiw",
+    "videoTitle": "光良 Michael Wong / 童話【歌詞】",
+    "channel": "HISMUSICS",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 76,
+    "previewStartTime": 56,
+    "duration": 245,
+    "lyricsMatched": "童話 — 光良",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "_KJMuuaaFiw",
+        "title": "光良 Michael Wong / 童話【歌詞】",
+        "channel": "HISMUSICS",
+        "duration": 245,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "光良 Michael Wong / 童話【歌詞】"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "暮色回響",
+    "artist": "吉星出租",
+    "videoId": "z3__lXoneQY",
+    "videoTitle": "吉星出租 - 暮色回響『神啊可不可以讓我感受一下，看在我們對彼此都放心不下。』【動態歌詞 | Pinyin Lyrics】【PENGUIN MUSIC】",
+    "channel": "Pen Q Music",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 57,
+    "previewStartTime": 34,
+    "duration": 178,
+    "lyricsMatched": "暮色回响 — 吉星出租",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "z3__lXoneQY",
+        "title": "吉星出租 - 暮色回響『神啊可不可以讓我感受一下，看在我們對彼此都放心不下。』【動態歌詞 | Pinyin Lyrics】【PENGUIN MUSIC】",
+        "channel": "Pen Q Music",
+        "duration": 178,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "吉星出租 - 暮色回響『神啊可不可以讓我感受一下，看在我們對彼此都放心不下。』【動態歌詞 | Pinyin Lyrics】【PENGUIN MUSIC】"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "不愛就不愛",
+    "artist": "艾薇 Ivy",
+    "videoId": "C_8kVdI_AY0",
+    "videoTitle": "艾薇Ivy - 不愛就不愛 歌詞【太逞強的愛 不是的 那些都不是愛 打敗 依賴 不愛就不愛】升Key版  Lyrics Video",
+    "channel": "Cheng Lyrics Video",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 36,
+    "previewStartTime": 13,
+    "duration": 198,
+    "lyricsMatched": "不愛就不愛 — 艾薇 Ivy",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "C_8kVdI_AY0",
+        "title": "艾薇Ivy - 不愛就不愛 歌詞【太逞強的愛 不是的 那些都不是愛 打敗 依賴 不愛就不愛】升Key版  Lyrics Video",
+        "channel": "Cheng Lyrics Video",
+        "duration": 198,
+        "score": 112,
+        "embeddable": true,
+        "oembedTitle": "艾薇Ivy - 不愛就不愛 歌詞【太逞強的愛 不是的 那些都不是愛 打敗 依賴 不愛就不愛】升Key版  Lyrics Video"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "title": "追光者",
+    "artist": "岑寧兒",
+    "videoId": "gBV7BlRCADc",
+    "videoTitle": "岑寧兒 Yoyo Sham《追光者》【夏至未至 Rush To The Dead Summer OST 電視劇插曲】Official Lyric Video",
+    "channel": "YOYOROCK 滾石移動",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 61,
+    "previewStartTime": 38,
+    "duration": 236,
+    "lyricsMatched": "追光者 — 岑宁儿",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "gBV7BlRCADc",
+        "title": "岑寧兒 Yoyo Sham《追光者》【夏至未至 Rush To The Dead Summer OST 電視劇插曲】Official Lyric Video",
+        "channel": "YOYOROCK 滾石移動",
+        "duration": 236,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "岑寧兒 Yoyo Sham《追光者》【夏至未至 Rush To The Dead Summer OST 電視劇插曲】Official Lyric Video"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "title": "甲乙丙丁",
+    "artist": "李佳薇",
+    "videoId": "YacpC7sUXMM",
+    "videoTitle": "李佳薇 Jess Lee〈甲乙丙丁 Strangers〉Official Lyric Video",
+    "channel": "Sony Music China索尼音樂中國",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 60,
+    "previewStartTime": 39,
+    "duration": 211,
+    "lyricsMatched": "甲乙丙丁 — 李佳薇",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "YacpC7sUXMM",
+        "title": "李佳薇 Jess Lee〈甲乙丙丁 Strangers〉Official Lyric Video",
+        "channel": "Sony Music China索尼音樂中國",
+        "duration": 211,
+        "score": 129,
+        "embeddable": true,
+        "oembedTitle": "李佳薇 Jess Lee〈甲乙丙丁 Strangers〉Official Lyric Video"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "title": "只為你著迷",
+    "artist": "李秉成",
+    "videoId": "c6wUv6MejD8",
+    "videoTitle": "李秉成 - 只為你著迷『如果我的未來沒有你，多委屈。』【動態歌詞Lyrics】",
+    "channel": "EHPMusicChannel",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 53,
+    "previewStartTime": 31,
+    "duration": 242,
+    "lyricsMatched": "只为你着迷 (烟嗓版) — 李秉成",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "c6wUv6MejD8",
+        "title": "李秉成 - 只為你著迷『如果我的未來沒有你，多委屈。』【動態歌詞Lyrics】",
+        "channel": "EHPMusicChannel",
+        "duration": 242,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "李秉成 - 只為你著迷『如果我的未來沒有你，多委屈。』【動態歌詞Lyrics】"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Crush on",
+    "artist": "李浩瑋",
+    "videoId": "yyB6KKDINYQ",
+    "videoTitle": "李浩瑋 Howard Lee - Crush On (Lyrics Music Video)",
+    "channel": "愛音樂 love music",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 80,
+    "previewStartTime": 57,
+    "duration": 184,
+    "lyricsMatched": "Crush On — 李浩瑋 Howard Lee",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "yyB6KKDINYQ",
+        "title": "李浩瑋 Howard Lee - Crush On (Lyrics Music Video)",
+        "channel": "愛音樂 love music",
+        "duration": 184,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "李浩瑋 Howard Lee - Crush On (Lyrics Music Video)"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "title": "對等關係",
+    "artist": "李榮浩/張惠妹",
+    "videoId": "c7JfqYNMUsE",
+    "videoTitle": "李榮浩【 對等關係 Equivalence Relation 】(ft. 張惠妹 aMEI) Audio",
+    "channel": "昭昭不昭 Music Lyrics",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 141,
+    "previewStartTime": 120,
+    "duration": 328,
+    "lyricsMatched": "对等关系 — 李荣浩 / 张惠妹",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "c7JfqYNMUsE",
+        "title": "李榮浩【 對等關係 Equivalence Relation 】(ft. 張惠妹 aMEI) Audio",
+        "channel": "昭昭不昭 Music Lyrics",
+        "duration": 328,
+        "score": 123,
+        "embeddable": true,
+        "oembedTitle": "李榮浩【 對等關係 Equivalence Relation 】(ft. 張惠妹 aMEI) Audio"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "title": "像晴天又像雨天",
+    "artist": "汪蘇瀧",
+    "videoId": "PJDLeQVH_00",
+    "videoTitle": "汪蘇瀧 - 像晴天像雨天 (電視劇《難哄》心動曲) 『好喜歡你 像春天的花朵盛開在夏夜裡，像微風吹過雨後泥土的香氣，像迷途的旅人到達了目的地，像飛舞蝴蝶被絢爛色彩吸引。』【動態歌詞MV】",
+    "channel": "EHPMusicChannel",
+    "timingSource": "qqmusic-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 68,
+    "previewStartTime": 46,
+    "duration": 237,
+    "lyricsMatched": "像晴天像雨天 — 汪苏泷",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "PJDLeQVH_00",
+        "title": "汪蘇瀧 - 像晴天像雨天 (電視劇《難哄》心動曲) 『好喜歡你 像春天的花朵盛開在夏夜裡，像微風吹過雨後泥土的香氣，像迷途的旅人到達了目的地，像飛舞蝴蝶被絢爛色彩吸引。』【動態歌詞MV】",
+        "channel": "EHPMusicChannel",
+        "duration": 237,
+        "score": 51,
+        "embeddable": true,
+        "oembedTitle": "汪蘇瀧 - 像晴天像雨天 (電視劇《難哄》心動曲) 『好喜歡你 像春天的花朵盛開在夏夜裡，像微風吹過雨後泥土的香氣，像迷途的旅人到達了目的地，像飛舞蝴蝶被絢爛色彩吸引。』【動態歌詞MV】"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "title": "半島鐵盒",
+    "artist": "周杰倫",
+    "videoId": "mU8wiwuuLa0",
+    "videoTitle": "周杰倫 Jay Chou【半島鐵盒 Peninsula Ironbox】Official MV [4K]",
+    "channel": "杰威爾歌詞MV頻道JVR Lyric MV",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 75,
+    "previewStartTime": 55,
+    "duration": 320,
+    "lyricsMatched": "半島鐵盒 — 周杰倫",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "mU8wiwuuLa0",
+        "title": "周杰倫 Jay Chou【半島鐵盒 Peninsula Ironbox】Official MV [4K]",
+        "channel": "杰威爾歌詞MV頻道JVR Lyric MV",
+        "duration": 320,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "周杰倫 Jay Chou【半島鐵盒 Peninsula Ironbox】Official MV [4K]"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "title": "簡單愛",
+    "artist": "周杰倫",
+    "videoId": "yfidpUKvR7E",
+    "videoTitle": "周杰倫 Jay Chou / 簡單愛【歌詞】",
+    "channel": "HISMUSICS",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 67,
+    "previewStartTime": 43,
+    "duration": 272,
+    "lyricsMatched": "簡單愛 — 周杰倫",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "yfidpUKvR7E",
+        "title": "周杰倫 Jay Chou / 簡單愛【歌詞】",
+        "channel": "HISMUSICS",
+        "duration": 272,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "周杰倫 Jay Chou / 簡單愛【歌詞】"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "title": "珊瑚海",
+    "artist": "周杰倫/梁心頤",
+    "videoId": "cg71FnuT6i4",
+    "videoTitle": "周杰倫 梁心頤   珊瑚海 無損音樂FLAC 歌詞LYRICS 純享",
+    "channel": "MusicDelta",
+    "timingSource": "qqmusic-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 93,
+    "previewStartTime": 73,
+    "duration": 256,
+    "lyricsMatched": "珊瑚海 — 周杰伦 / Lara梁心颐",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "cg71FnuT6i4",
+        "title": "周杰倫 梁心頤   珊瑚海 無損音樂FLAC 歌詞LYRICS 純享",
+        "channel": "MusicDelta",
+        "duration": 256,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "周杰倫 梁心頤   珊瑚海 無損音樂FLAC 歌詞LYRICS 純享"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "title": "不該",
+    "artist": "周杰倫/張惠妹",
+    "videoId": "tXidN6DGy2A",
+    "videoTitle": "張惠妹&周杰倫 - 不該(歌詞版)",
+    "channel": "华语歌曲频道",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 108,
+    "previewStartTime": 86,
+    "duration": 291,
+    "lyricsMatched": "不該 — 周杰倫",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "tXidN6DGy2A",
+        "title": "張惠妹&周杰倫 - 不該(歌詞版)",
+        "channel": "华语歌曲频道",
+        "duration": 291,
+        "score": 112,
+        "embeddable": true,
+        "oembedTitle": "張惠妹&周杰倫 - 不該(歌詞版)"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "title": "不能說的秘密",
+    "artist": "周杰倫",
+    "videoId": "Quj22JplB8k",
+    "videoTitle": "周杰倫  不能說的秘密《歌詞》",
+    "channel": "璃之歌詞天地 (⊙ꇴ⊙)",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 56,
+    "previewStartTime": 32,
+    "duration": 292,
+    "lyricsMatched": "不能說的秘密 — 周杰倫",
+    "candidateCount": 18,
+    "candidates": [
+      {
+        "videoId": "Quj22JplB8k",
+        "title": "周杰倫  不能說的秘密《歌詞》",
+        "channel": "璃之歌詞天地 (⊙ꇴ⊙)",
+        "duration": 292,
+        "score": 104,
+        "embeddable": true,
+        "oembedTitle": "周杰倫  不能說的秘密《歌詞》"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "title": "晴天",
+    "artist": "周杰倫",
+    "videoId": "dllBY_Hdd88",
+    "videoTitle": "周杰倫   晴天 無損音樂FLAC 歌詞LYRICS 純享",
+    "channel": "MusicDelta",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 85,
+    "previewStartTime": 64,
+    "duration": 270,
+    "lyricsMatched": "晴天 — 周杰倫",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "dllBY_Hdd88",
+        "title": "周杰倫   晴天 無損音樂FLAC 歌詞LYRICS 純享",
+        "channel": "MusicDelta",
+        "duration": 270,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "周杰倫   晴天 無損音樂FLAC 歌詞LYRICS 純享"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "title": "手寫的從前",
+    "artist": "周杰倫",
+    "videoId": "zLC3bO7yNcY",
+    "videoTitle": "周杰倫 手寫的從前【歌詞版】",
+    "channel": "Hermit Music",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 73,
+    "previewStartTime": 53,
+    "duration": 295,
+    "lyricsMatched": "手寫的從前 — 周杰倫",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "zLC3bO7yNcY",
+        "title": "周杰倫 手寫的從前【歌詞版】",
+        "channel": "Hermit Music",
+        "duration": 295,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "周杰倫 手寫的從前【歌詞版】"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "title": "暗號",
+    "artist": "周杰倫",
+    "videoId": "dLgIfz0YYeU",
+    "videoTitle": "周杰倫 Jay Chou【暗號 Secret Code】－中文／eng lyrics",
+    "channel": "Yura's music lyrics channel",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 62,
+    "previewStartTime": 39,
+    "duration": 267,
+    "lyricsMatched": "暗號 — 周杰倫",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "dLgIfz0YYeU",
+        "title": "周杰倫 Jay Chou【暗號 Secret Code】－中文／eng lyrics",
+        "channel": "Yura's music lyrics channel",
+        "duration": 267,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "周杰倫 Jay Chou【暗號 Secret Code】－中文／eng lyrics"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "title": "青花瓷",
+    "artist": "周杰倫",
+    "videoId": "uf8HHCcbpFc",
+    "videoTitle": "周杰倫 青花瓷 歌詞",
+    "channel": "陳歆",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 56,
+    "previewStartTime": 34,
+    "duration": 236,
+    "lyricsMatched": "青花瓷 (女版) — 余不不",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "uf8HHCcbpFc",
+        "title": "周杰倫 青花瓷 歌詞",
+        "channel": "陳歆",
+        "duration": 236,
+        "score": 112,
+        "embeddable": true,
+        "oembedTitle": "周杰倫 青花瓷 歌詞"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "title": "退後",
+    "artist": "周杰倫",
+    "videoId": "dS1t79HQ3x4",
+    "videoTitle": "周杰倫 退後 歌詞（繁體中文）",
+    "channel": "Stanirt Music",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 80,
+    "previewStartTime": 60,
+    "duration": 262,
+    "lyricsMatched": "退後 — Jay Chou (周杰倫)",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "dS1t79HQ3x4",
+        "title": "周杰倫 退後 歌詞（繁體中文）",
+        "channel": "Stanirt Music",
+        "duration": 262,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "周杰倫 退後 歌詞（繁體中文）"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "title": "藉口",
+    "artist": "周杰倫",
+    "videoId": "wTzkWpmcILk",
+    "videoTitle": "周杰倫   藉口 無損音樂FLAC 歌詞LYRICS 純享",
+    "channel": "MusicDelta",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 56,
+    "previewStartTime": 32,
+    "duration": 261,
+    "lyricsMatched": "藉口 — Jay Chou (周杰倫)",
+    "candidateCount": 18,
+    "candidates": [
+      {
+        "videoId": "wTzkWpmcILk",
+        "title": "周杰倫   藉口 無損音樂FLAC 歌詞LYRICS 純享",
+        "channel": "MusicDelta",
+        "duration": 261,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "周杰倫   藉口 無損音樂FLAC 歌詞LYRICS 純享"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "title": "說好的幸福呢",
+    "artist": "周杰倫",
+    "videoId": "fIaey1f9lOk",
+    "videoTitle": "周杰倫   說好的幸福呢【歌詞】",
+    "channel": "Just Music",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 72,
+    "previewStartTime": 48,
+    "duration": 253,
+    "lyricsMatched": "说好的幸福呢 — Jason Chen",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "fIaey1f9lOk",
+        "title": "周杰倫   說好的幸福呢【歌詞】",
+        "channel": "Just Music",
+        "duration": 253,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "周杰倫   說好的幸福呢【歌詞】"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "title": "安靜",
+    "artist": "周杰倫",
+    "videoId": "yPZlBzXl-VU",
+    "videoTitle": "周杰倫   安靜 無損音樂FLAC 歌詞LYRICS 純享",
+    "channel": "MusicDelta",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 82,
+    "previewStartTime": 61,
+    "duration": 335,
+    "lyricsMatched": "安靜 — 周杰倫",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "yPZlBzXl-VU",
+        "title": "周杰倫   安靜 無損音樂FLAC 歌詞LYRICS 純享",
+        "channel": "MusicDelta",
+        "duration": 335,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "周杰倫   安靜 無損音樂FLAC 歌詞LYRICS 純享"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "title": "七里香",
+    "artist": "周杰倫",
+    "videoId": "QsXO-TsX6j0",
+    "videoTitle": "周杰倫   七里香 無損音樂FLAC 歌詞LYRICS 純享",
+    "channel": "MusicDelta",
+    "timingSource": "qqmusic-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 80,
+    "previewStartTime": 57,
+    "duration": 297,
+    "lyricsMatched": "七里香 — 周杰伦",
+    "candidateCount": 18,
+    "candidates": [
+      {
+        "videoId": "QsXO-TsX6j0",
+        "title": "周杰倫   七里香 無損音樂FLAC 歌詞LYRICS 純享",
+        "channel": "MusicDelta",
+        "duration": 297,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "周杰倫   七里香 無損音樂FLAC 歌詞LYRICS 純享"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "title": "白色風車",
+    "artist": "周杰倫",
+    "videoId": "dMSJW0fD1kY",
+    "videoTitle": "周杰倫 白色風車 歌詞（繁體中文）",
+    "channel": "Stanirt Music",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 57,
+    "previewStartTime": 33,
+    "duration": 271,
+    "lyricsMatched": "白色風車 — 周杰倫",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "dMSJW0fD1kY",
+        "title": "周杰倫 白色風車 歌詞（繁體中文）",
+        "channel": "Stanirt Music",
+        "duration": 271,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "周杰倫 白色風車 歌詞（繁體中文）"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "title": "蒲公英的約定",
+    "artist": "周杰倫",
+    "videoId": "GzSpLFqpXnE",
+    "videoTitle": "周杰倫   蒲公英的約定 無損音樂FLAC 歌詞LYRICS 純享",
+    "channel": "MusicDelta",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 85,
+    "previewStartTime": 64,
+    "duration": 248,
+    "lyricsMatched": "蒲公英的約定 — 周杰倫",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "GzSpLFqpXnE",
+        "title": "周杰倫   蒲公英的約定 無損音樂FLAC 歌詞LYRICS 純享",
+        "channel": "MusicDelta",
+        "duration": 248,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "周杰倫   蒲公英的約定 無損音樂FLAC 歌詞LYRICS 純享"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "title": "楓",
+    "artist": "周杰倫",
+    "videoId": "TQns0OIlQag",
+    "videoTitle": "周杰倫 Jay Chou《楓》歌詞版",
+    "channel": "Pine Music",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 76,
+    "previewStartTime": 54,
+    "duration": 278,
+    "lyricsMatched": "楓 — 周杰倫",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "TQns0OIlQag",
+        "title": "周杰倫 Jay Chou《楓》歌詞版",
+        "channel": "Pine Music",
+        "duration": 278,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "周杰倫 Jay Chou《楓》歌詞版"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "title": "等你下課",
+    "artist": "周杰倫",
+    "videoId": "7-Oy_AtkgW0",
+    "videoTitle": "周杰倫 等你下課 歌詞",
+    "channel": "中国音乐Chinese music",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 66,
+    "previewStartTime": 42,
+    "duration": 270,
+    "lyricsMatched": "等你下課 — 周杰倫 & 楊瑞代",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "7-Oy_AtkgW0",
+        "title": "周杰倫 等你下課 歌詞",
+        "channel": "中国音乐Chinese music",
+        "duration": 270,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "周杰倫 等你下課 歌詞"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "title": "聽見下雨的聲音",
+    "artist": "周杰倫",
+    "videoId": "weCcF0WWbXg",
+    "videoTitle": "周杰倫   聽見下雨的聲音 無損音樂FLAC 歌詞LYRICS 純享",
+    "channel": "MusicDelta",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 82,
+    "previewStartTime": 59,
+    "duration": 280,
+    "lyricsMatched": "聽見下雨的聲音 — Jay Chou (周杰倫)",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "weCcF0WWbXg",
+        "title": "周杰倫   聽見下雨的聲音 無損音樂FLAC 歌詞LYRICS 純享",
+        "channel": "MusicDelta",
+        "duration": 280,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "周杰倫   聽見下雨的聲音 無損音樂FLAC 歌詞LYRICS 純享"
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "title": "畫沙",
+    "artist": "周杰倫/袁詠琳",
+    "videoId": "DMxTYOXz8To",
+    "videoTitle": "Cindy袁詠琳【畫沙 Sand Painting】Official MV ft  @周杰倫 Jay Chou  [4K]",
+    "channel": "杰威爾歌詞MV頻道JVR Lyric MV",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 73,
+    "previewStartTime": 52,
+    "duration": 273,
+    "lyricsMatched": "画沙 — 袁咏琳 / 周杰伦",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "DMxTYOXz8To",
+        "title": "Cindy袁詠琳【畫沙 Sand Painting】Official MV ft  @周杰倫 Jay Chou  [4K]",
+        "channel": "杰威爾歌詞MV頻道JVR Lyric MV",
+        "duration": 273,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "Cindy袁詠琳【畫沙 Sand Painting】Official MV ft  @周杰倫 Jay Chou  [4K]"
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "title": "告白氣球",
+    "artist": "周杰倫",
+    "videoId": "G9UQ63tWIqA",
+    "videoTitle": "周杰倫 - 告白氣球 歌詞",
+    "channel": "音樂歌詞MusicLyrics",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 76,
+    "previewStartTime": 54,
+    "duration": 216,
+    "lyricsMatched": "告白氣球 — 周杰倫",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "G9UQ63tWIqA",
+        "title": "周杰倫 - 告白氣球 歌詞",
+        "channel": "音樂歌詞MusicLyrics",
+        "duration": 216,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "周杰倫 - 告白氣球 歌詞"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "title": "夜曲",
+    "artist": "周杰倫",
+    "videoId": "CqScROgdl8Q",
+    "videoTitle": "周杰倫 Jay Chou - 夜曲 [無損版]（雙語字幕· 動態歌詞·lyric）",
+    "channel": "KK·MUSIC CAR",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 88,
+    "previewStartTime": 67,
+    "duration": 225,
+    "lyricsMatched": "夜曲 — 文文乐道",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "CqScROgdl8Q",
+        "title": "周杰倫 Jay Chou - 夜曲 [無損版]（雙語字幕· 動態歌詞·lyric）",
+        "channel": "KK·MUSIC CAR",
+        "duration": 225,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "周杰倫 Jay Chou - 夜曲 [無損版]（雙語字幕· 動態歌詞·lyric）"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "title": "黑色毛衣",
+    "artist": "周杰倫",
+    "videoId": "hdqFPphcHg8",
+    "videoTitle": "周杰倫 Jay Chou【黑色毛衣 Black Sweater】- Official Music Video [4K]",
+    "channel": "杰威爾歌詞MV頻道JVR Lyric MV",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 61,
+    "previewStartTime": 39,
+    "duration": 254,
+    "lyricsMatched": "黑色毛衣 — 周杰倫",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "hdqFPphcHg8",
+        "title": "周杰倫 Jay Chou【黑色毛衣 Black Sweater】- Official Music Video [4K]",
+        "channel": "杰威爾歌詞MV頻道JVR Lyric MV",
+        "duration": 254,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "周杰倫 Jay Chou【黑色毛衣 Black Sweater】- Official Music Video [4K]"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "title": "一路向北",
+    "artist": "周杰倫",
+    "videoId": "34ggXlgXuxE",
+    "videoTitle": "周杰倫   一路向北 無損音樂FLAC 歌詞LYRICS 純享",
+    "channel": "MusicDelta",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 47,
+    "previewStartTime": 27,
+    "duration": 295,
+    "lyricsMatched": "一路向北 — Jay Chou 周杰倫",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "34ggXlgXuxE",
+        "title": "周杰倫   一路向北 無損音樂FLAC 歌詞LYRICS 純享",
+        "channel": "MusicDelta",
+        "duration": 295,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "周杰倫   一路向北 無損音樂FLAC 歌詞LYRICS 純享"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "title": "最長的電影",
+    "artist": "周杰倫",
+    "videoId": "D47sF5eWKbk",
+    "videoTitle": "周杰倫 最長的電影【歌詞版】",
+    "channel": "Hermit Music",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 79,
+    "previewStartTime": 55,
+    "duration": 233,
+    "lyricsMatched": "最長的電影 — 周杰倫",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "D47sF5eWKbk",
+        "title": "周杰倫 最長的電影【歌詞版】",
+        "channel": "Hermit Music",
+        "duration": 233,
+        "score": 85,
+        "embeddable": true,
+        "oembedTitle": "周杰倫 最長的電影【歌詞版】"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "title": "摯友",
+    "artist": "周興哲",
+    "videoId": "6IR5EmMrYk4",
+    "videoTitle": "周興哲 《摯友》歌詞版",
+    "channel": "supergold",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 81,
+    "previewStartTime": 57,
+    "duration": 312,
+    "lyricsMatched": "摯友 — 周興哲",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "6IR5EmMrYk4",
+        "title": "周興哲 《摯友》歌詞版",
+        "channel": "supergold",
+        "duration": 312,
+        "score": 112,
+        "embeddable": true,
+        "oembedTitle": "周興哲 《摯友》歌詞版"
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "title": "想念你想我",
+    "artist": "周興哲",
+    "videoId": "TvGZx0Md31o",
+    "videoTitle": "想念你想我-周興哲 歌詞字幕版",
+    "channel": "MuSiC CC",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 69,
+    "previewStartTime": 48,
+    "duration": 244,
+    "lyricsMatched": "想念你想我 - When you missed me — 周興哲 - Eric Chou",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "TvGZx0Md31o",
+        "title": "想念你想我-周興哲 歌詞字幕版",
+        "channel": "MuSiC CC",
+        "duration": 244,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "想念你想我-周興哲 歌詞字幕版"
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "title": "離開你以後",
+    "artist": "周興哲",
+    "videoId": "2EbD_oODu0E",
+    "videoTitle": "Eric周興哲【 離開你以後 Leaving You 】( 電影 你的婚禮 插曲 ) Audio",
+    "channel": "昭昭不昭 Music Lyrics",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 69,
+    "previewStartTime": 49,
+    "duration": 310,
+    "lyricsMatched": "怎么了 — 周兴哲",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "2EbD_oODu0E",
+        "title": "Eric周興哲【 離開你以後 Leaving You 】( 電影 你的婚禮 插曲 ) Audio",
+        "channel": "昭昭不昭 Music Lyrics",
+        "duration": 310,
+        "score": 123,
+        "embeddable": true,
+        "oembedTitle": "Eric周興哲【 離開你以後 Leaving You 】( 電影 你的婚禮 插曲 ) Audio"
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "title": "我很快樂",
+    "artist": "周興哲",
+    "videoId": "br5hmg0C_Yo",
+    "videoTitle": "周興哲Eric - 我很快樂 【說真的 我很快樂 為你流淚】【動態歌詞】",
+    "channel": "Pineapple Music",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 90,
+    "previewStartTime": 70,
+    "duration": 294,
+    "lyricsMatched": "我很快樂 — 周興哲",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "br5hmg0C_Yo",
+        "title": "周興哲Eric - 我很快樂 【說真的 我很快樂 為你流淚】【動態歌詞】",
+        "channel": "Pineapple Music",
+        "duration": 294,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "周興哲Eric - 我很快樂 【說真的 我很快樂 為你流淚】【動態歌詞】"
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "title": "如果雨之後",
+    "artist": "周興哲",
+    "videoId": "Adpi2-uenbw",
+    "videoTitle": "周興哲 如果雨之後 歌詞（繁體中文）",
+    "channel": "Stanirt Music",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 85,
+    "previewStartTime": 61,
+    "duration": 271,
+    "lyricsMatched": "如果雨之後 — 周興哲",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "Adpi2-uenbw",
+        "title": "周興哲 如果雨之後 歌詞（繁體中文）",
+        "channel": "Stanirt Music",
+        "duration": 271,
+        "score": 107,
+        "embeddable": true,
+        "oembedTitle": "周興哲 如果雨之後 歌詞（繁體中文）"
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "title": "怎麼了",
+    "artist": "周興哲",
+    "videoId": "JmYs1nWLK4M",
+    "videoTitle": "周興哲-【怎麼了】歌詞",
+    "channel": "XiaoYang小楊",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 71,
+    "previewStartTime": 50,
+    "duration": 313,
+    "lyricsMatched": "怎麼了 — 周興哲",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "JmYs1nWLK4M",
+        "title": "周興哲-【怎麼了】歌詞",
+        "channel": "XiaoYang小楊",
+        "duration": 313,
+        "score": 112,
+        "embeddable": true,
+        "oembedTitle": "周興哲-【怎麼了】歌詞"
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "title": "最後一堂課",
+    "artist": "周興哲",
+    "videoId": "DQuMbl6NjKU",
+    "videoTitle": "周興哲 (Eric Chou) - 最後一堂課 (Graduation) Lyrics pinyin with English Translation",
+    "channel": "StarLightMusicChannel",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 91,
+    "previewStartTime": 67,
+    "duration": 275,
+    "lyricsMatched": "最後一堂課 — 周興哲",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "DQuMbl6NjKU",
+        "title": "周興哲 (Eric Chou) - 最後一堂課 (Graduation) Lyrics pinyin with English Translation",
+        "channel": "StarLightMusicChannel",
+        "duration": 275,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "周興哲 (Eric Chou) - 最後一堂課 (Graduation) Lyrics pinyin with English Translation"
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "title": "在同一片氣候裡相愛",
+    "artist": "房東的貓",
+    "videoId": "QN7yCNgkP4I",
+    "videoTitle": "房東的貓 - 在同一片氣候裡相愛『原來躲在你燦爛背後，也有潮濕脆弱。』【高音質HD|動態歌詞Lyrics】♫《今天是太陽雨》影視劇片尾曲",
+    "channel": "4K Music Make",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 59,
+    "previewStartTime": 36,
+    "duration": 252,
+    "lyricsMatched": "在同一片气候里相爱 — 房东的猫",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "QN7yCNgkP4I",
+        "title": "房東的貓 - 在同一片氣候裡相愛『原來躲在你燦爛背後，也有潮濕脆弱。』【高音質HD|動態歌詞Lyrics】♫《今天是太陽雨》影視劇片尾曲",
+        "channel": "4K Music Make",
+        "duration": 252,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "房東的貓 - 在同一片氣候裡相愛『原來躲在你燦爛背後，也有潮濕脆弱。』【高音質HD|動態歌詞Lyrics】♫《今天是太陽雨》影視劇片尾曲"
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "title": "不值得不適合",
+    "artist": "承桓",
+    "videoId": "oJobzMgGSS4",
+    "videoTitle": "承桓 - 不值得不適合『你認為我們還是 不適合不適合，或許我真的不是你的最佳選擇。』【高音質|動態歌詞Lyrics】♫",
+    "channel": "4K Music Make",
+    "timingSource": "qqmusic-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 74,
+    "previewStartTime": 53,
+    "duration": 220,
+    "lyricsMatched": "不值得不适合 — 承桓",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "oJobzMgGSS4",
+        "title": "承桓 - 不值得不適合『你認為我們還是 不適合不適合，或許我真的不是你的最佳選擇。』【高音質|動態歌詞Lyrics】♫",
+        "channel": "4K Music Make",
+        "duration": 220,
+        "score": 85,
+        "embeddable": true,
+        "oembedTitle": "承桓 - 不值得不適合『你認為我們還是 不適合不適合，或許我真的不是你的最佳選擇。』【高音質|動態歌詞Lyrics】♫"
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "title": "我對緣分小心翼翼",
+    "artist": "林俊傑",
+    "videoId": "Pci8LE2qF1M",
+    "videoTitle": "林俊傑 JJ Lin《我對緣分小心翼翼 Careful with Fate》《逐玉》主題曲【高音質4K 動態歌詞 Lyrics Video】",
+    "channel": "BlueWave Music",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 81,
+    "previewStartTime": 60,
+    "duration": 283,
+    "lyricsMatched": "我對緣分小心翼翼 (劇集《逐玉》主題曲) — 林俊傑",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "Pci8LE2qF1M",
+        "title": "林俊傑 JJ Lin《我對緣分小心翼翼 Careful with Fate》《逐玉》主題曲【高音質4K 動態歌詞 Lyrics Video】",
+        "channel": "BlueWave Music",
+        "duration": 283,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "林俊傑 JJ Lin《我對緣分小心翼翼 Careful with Fate》《逐玉》主題曲【高音質4K 動態歌詞 Lyrics Video】"
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "title": "修煉愛情",
+    "artist": "林俊傑",
+    "videoId": "9nsqDj5rsrg",
+    "videoTitle": "林俊傑   修煉愛情 無損音樂FLAC 歌詞LYRICS 純享",
+    "channel": "MusicDelta",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 89,
+    "previewStartTime": 68,
+    "duration": 287,
+    "lyricsMatched": "修煉愛情 — 林俊傑",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "9nsqDj5rsrg",
+        "title": "林俊傑   修煉愛情 無損音樂FLAC 歌詞LYRICS 純享",
+        "channel": "MusicDelta",
+        "duration": 287,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "林俊傑   修煉愛情 無損音樂FLAC 歌詞LYRICS 純享"
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "title": "喜歡",
+    "artist": "阿肆",
+    "videoId": "iyfvMgleceE",
+    "videoTitle": "喜歡 - 阿肆【卻扛不住 對你的喜歡】《動態歌詞》",
+    "channel": "Music Aftertaste",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 55,
+    "previewStartTime": 33,
+    "duration": 252,
+    "lyricsMatched": "喜欢 — 阿肆",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "iyfvMgleceE",
+        "title": "喜歡 - 阿肆【卻扛不住 對你的喜歡】《動態歌詞》",
+        "channel": "Music Aftertaste",
+        "duration": 252,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "喜歡 - 阿肆【卻扛不住 對你的喜歡】《動態歌詞》"
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "title": "關了燈",
+    "artist": "青",
+    "videoId": "b2_silr6NuQ",
+    "videoTitle": "青 -  關了燈「有些話 不是忘了問只是怕一開口 又承認還在等」【動態歌詞】♪",
+    "channel": "4Leaf Music",
+    "timingSource": "qqmusic-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 74,
+    "previewStartTime": 51,
+    "duration": 203,
+    "lyricsMatched": "关了灯 — 青",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "b2_silr6NuQ",
+        "title": "青 -  關了燈「有些話 不是忘了問只是怕一開口 又承認還在等」【動態歌詞】♪",
+        "channel": "4Leaf Music",
+        "duration": 203,
+        "score": 85,
+        "embeddable": true,
+        "oembedTitle": "青 -  關了燈「有些話 不是忘了問只是怕一開口 又承認還在等」【動態歌詞】♪"
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "title": "別戀",
+    "artist": "派偉俊",
+    "videoId": "pQNG0ClDP3A",
+    "videoTitle": "派偉俊Patrick Brasca - 別戀『為什麼你的別戀，你的謊言 你的為所欲為。』【高音質HD|動態歌詞Lyrics】♫",
+    "channel": "4K Music Make",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 66,
+    "previewStartTime": 44,
+    "duration": 196,
+    "lyricsMatched": "左转灯 (1000 Times +1) — 派伟俊 / mac ova seas",
+    "candidateCount": 18,
+    "candidates": [
+      {
+        "videoId": "pQNG0ClDP3A",
+        "title": "派偉俊Patrick Brasca - 別戀『為什麼你的別戀，你的謊言 你的為所欲為。』【高音質HD|動態歌詞Lyrics】♫",
+        "channel": "4K Music Make",
+        "duration": 196,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "派偉俊Patrick Brasca - 別戀『為什麼你的別戀，你的謊言 你的為所欲為。』【高音質HD|動態歌詞Lyrics】♫"
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "title": "左轉燈",
+    "artist": "派偉俊",
+    "videoId": "Mf3gz09tzzc",
+    "videoTitle": "派偉俊/mac ova seas - 左轉燈 (1000 Times +1)『說都說了一千遍 別再見面，卻止不住想念 一再重演，你偷走我習慣的世界怎麼還，算了 我送你我回憶裡的一半。』【動態歌詞MV】",
+    "channel": "XXL Music Channel",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 66,
+    "previewStartTime": 44,
+    "duration": 198,
+    "lyricsMatched": "左轉燈 — 派偉俊",
+    "candidateCount": 17,
+    "candidates": [
+      {
+        "videoId": "Mf3gz09tzzc",
+        "title": "派偉俊/mac ova seas - 左轉燈 (1000 Times +1)『說都說了一千遍 別再見面，卻止不住想念 一再重演，你偷走我習慣的世界怎麼還，算了 我送你我回憶裡的一半。』【動態歌詞MV】",
+        "channel": "XXL Music Channel",
+        "duration": 198,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "派偉俊/mac ova seas - 左轉燈 (1000 Times +1)『說都說了一千遍 別再見面，卻止不住想念 一再重演，你偷走我習慣的世界怎麼還，算了 我送你我回憶裡的一半。』【動態歌詞MV】"
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "title": "單程票",
+    "artist": "派偉俊",
+    "videoId": "ICdXYO5JZVk",
+    "videoTitle": "派偉俊 Patrick Brasca - 「單程票」歌詞",
+    "channel": "TRPH Music",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 66,
+    "previewStartTime": 46,
+    "duration": 223,
+    "lyricsMatched": "單程票 — 派偉俊 Patrick Brasca",
+    "candidateCount": 16,
+    "candidates": [
+      {
+        "videoId": "ICdXYO5JZVk",
+        "title": "派偉俊 Patrick Brasca - 「單程票」歌詞",
+        "channel": "TRPH Music",
+        "duration": 223,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "派偉俊 Patrick Brasca - 「單程票」歌詞"
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "title": "錯季",
+    "artist": "秋原依",
+    "videoId": "zZmtt5g4tHs",
+    "videoTitle": "秋原依 - 錯季【動態歌詞】「春的顏色不走進秋季 有些愛情就經不起季節輪替」♪",
+    "channel": "Angelic Music World",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 75,
+    "previewStartTime": 52,
+    "duration": 275,
+    "lyricsMatched": "你知道吗 — 秋原依",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "zZmtt5g4tHs",
+        "title": "秋原依 - 錯季【動態歌詞】「春的顏色不走進秋季 有些愛情就經不起季節輪替」♪",
+        "channel": "Angelic Music World",
+        "duration": 275,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "秋原依 - 錯季【動態歌詞】「春的顏色不走進秋季 有些愛情就經不起季節輪替」♪"
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "title": "去有風的地方",
+    "artist": "郁可唯",
+    "videoId": "3sQ0u_MtOmM",
+    "videoTitle": "郁可唯《去有風的地方》【歌詞】",
+    "channel": "魚魚愛音樂",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 76,
+    "previewStartTime": 54,
+    "duration": 228,
+    "lyricsMatched": "去有風的地方 — 郁可唯",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "3sQ0u_MtOmM",
+        "title": "郁可唯《去有風的地方》【歌詞】",
+        "channel": "魚魚愛音樂",
+        "duration": 228,
+        "score": 112,
+        "embeddable": true,
+        "oembedTitle": "郁可唯《去有風的地方》【歌詞】"
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "title": "我想見你一面",
+    "artist": "韋德 WADE",
+    "videoId": "z7laHOmn7hQ",
+    "videoTitle": "韋德WADE ft.齊翔XIANG - 語音鈴聲 Lyrcis《就算思念有再多可是你也不知道我把你語音 當作鈴聲 捨不得換掉》",
+    "channel": "Vibe Lyrics Channel",
+    "timingSource": "qqmusic-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 53,
+    "previewStartTime": 34,
+    "duration": 198,
+    "lyricsMatched": "我想再见你一面 — 韦德WADE",
+    "candidateCount": 14,
+    "candidates": [
+      {
+        "videoId": "z7laHOmn7hQ",
+        "title": "韋德WADE ft.齊翔XIANG - 語音鈴聲 Lyrcis《就算思念有再多可是你也不知道我把你語音 當作鈴聲 捨不得換掉》",
+        "channel": "Vibe Lyrics Channel",
+        "duration": 198,
+        "score": 48,
+        "embeddable": true,
+        "oembedTitle": "韋德WADE ft.齊翔XIANG - 語音鈴聲 Lyrcis《就算思念有再多可是你也不知道我把你語音 當作鈴聲 捨不得換掉》"
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "title": "家家酒",
+    "artist": "家家",
+    "videoId": "6ExaFMbgePk",
+    "videoTitle": "家家Jia Jia 「家家酒」歌詞版",
+    "channel": "music lyrics",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 149,
+    "previewStartTime": 126,
+    "duration": 271,
+    "lyricsMatched": "家家酒 — 家家 Jia Jia",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "6ExaFMbgePk",
+        "title": "家家Jia Jia 「家家酒」歌詞版",
+        "channel": "music lyrics",
+        "duration": 271,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "家家Jia Jia 「家家酒」歌詞版"
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "title": "膚淺",
+    "artist": "翁祥",
+    "videoId": "yk3B8cbonq4",
+    "videoTitle": "翁祥-膚淺 Surface Love （Official Lyrics Video)",
+    "channel": "翁祥",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 41,
+    "previewStartTime": 17,
+    "duration": 167,
+    "lyricsMatched": "肤浅 — 翁祥",
+    "candidateCount": 17,
+    "candidates": [
+      {
+        "videoId": "yk3B8cbonq4",
+        "title": "翁祥-膚淺 Surface Love （Official Lyrics Video)",
+        "channel": "翁祥",
+        "duration": 167,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "翁祥-膚淺 Surface Love （Official Lyrics Video)"
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "title": "海嶼你",
+    "artist": "馬也",
+    "videoId": "aGlVMnvsSio",
+    "videoTitle": "馬也_Crabbit - 海嶼你『我不知為何 瘋狂對你執著 我們之間的故事還不多』【動態歌詞MV】",
+    "channel": "Starlight Music",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 64,
+    "previewStartTime": 43,
+    "duration": 296,
+    "lyricsMatched": "海嶼你 — 馬也_Crabbit & Cole先生",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "aGlVMnvsSio",
+        "title": "馬也_Crabbit - 海嶼你『我不知為何 瘋狂對你執著 我們之間的故事還不多』【動態歌詞MV】",
+        "channel": "Starlight Music",
+        "duration": 296,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "馬也_Crabbit - 海嶼你『我不知為何 瘋狂對你執著 我們之間的故事還不多』【動態歌詞MV】"
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "title": "連名帶姓",
+    "artist": "張惠妹",
+    "videoId": "Gt9y4ZKj7nU",
+    "videoTitle": "張惠妹 —《 連名帶姓》《高清音樂》《動態歌詞Lyrics》",
+    "channel": "J&R Music Studio",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 100,
+    "previewStartTime": 76,
+    "duration": 335,
+    "lyricsMatched": "连名带姓（Cover 张惠妹） — Rosa",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "Gt9y4ZKj7nU",
+        "title": "張惠妹 —《 連名帶姓》《高清音樂》《動態歌詞Lyrics》",
+        "channel": "J&R Music Studio",
+        "duration": 335,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "張惠妹 —《 連名帶姓》《高清音樂》《動態歌詞Lyrics》"
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "title": "就讓我再陪你",
+    "artist": "8lak 張鈞",
+    "videoId": "SlugnHGGdyE",
+    "videoTitle": "8lak張鈞【就讓我再陪你】(流星雨) - [Lyrics- SubThai] แปลไทย",
+    "channel": "lovemyself",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 68,
+    "previewStartTime": 47,
+    "duration": 230,
+    "lyricsMatched": "Let me be with you — 8lak 張鈞",
+    "candidateCount": 18,
+    "candidates": [
+      {
+        "videoId": "SlugnHGGdyE",
+        "title": "8lak張鈞【就讓我再陪你】(流星雨) - [Lyrics- SubThai] แปลไทย",
+        "channel": "lovemyself",
+        "duration": 230,
+        "score": 104,
+        "embeddable": true,
+        "oembedTitle": "8lak張鈞【就讓我再陪你】(流星雨) - [Lyrics- SubThai] แปลไทย"
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "title": "壞殺手",
+    "artist": "探長",
+    "videoId": "wNGSYuLKFiM",
+    "videoTitle": "探長 - 壞殺手『親愛的你是最壞的殺手，說再見又痛又溫柔。』【高音質|動態歌詞Lyrics】♫",
+    "channel": "4K Music Make",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 80,
+    "previewStartTime": 58,
+    "duration": 242,
+    "lyricsMatched": "坏杀手 — 探长",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "wNGSYuLKFiM",
+        "title": "探長 - 壞殺手『親愛的你是最壞的殺手，說再見又痛又溫柔。』【高音質|動態歌詞Lyrics】♫",
+        "channel": "4K Music Make",
+        "duration": 242,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "探長 - 壞殺手『親愛的你是最壞的殺手，說再見又痛又溫柔。』【高音質|動態歌詞Lyrics】♫"
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "title": "失眠飛行",
+    "artist": "接個吻開一槍",
+    "videoId": "5LoWAmk7gTo",
+    "videoTitle": "接個吻，開一槍、沈以誠、薛明媛 - 失眠飛行『我想和你，一起看日出到日落天氣。』【動態歌詞Lyrics】",
+    "channel": "EHPMusicChannel",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 42,
+    "previewStartTime": 19,
+    "duration": 208,
+    "lyricsMatched": "失眠飞行 — 刘宇 / Superluckyqi",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "5LoWAmk7gTo",
+        "title": "接個吻，開一槍、沈以誠、薛明媛 - 失眠飛行『我想和你，一起看日出到日落天氣。』【動態歌詞Lyrics】",
+        "channel": "EHPMusicChannel",
+        "duration": 208,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "接個吻，開一槍、沈以誠、薛明媛 - 失眠飛行『我想和你，一起看日出到日落天氣。』【動態歌詞Lyrics】"
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "title": "慢冷",
+    "artist": "梁靜茹",
+    "videoId": "2LuW7acW9B8",
+    "videoTitle": "梁靜茹 Fish Leong - 慢冷 Slow-To-Cool-Down【慢冷的人啊，會自我折磨】[ 歌詞 ]",
+    "channel": "TWKchannel",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 69,
+    "previewStartTime": 45,
+    "duration": 290,
+    "lyricsMatched": "慢冷 — 梁静茹",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "2LuW7acW9B8",
+        "title": "梁靜茹 Fish Leong - 慢冷 Slow-To-Cool-Down【慢冷的人啊，會自我折磨】[ 歌詞 ]",
+        "channel": "TWKchannel",
+        "duration": 290,
+        "score": 112,
+        "embeddable": true,
+        "oembedTitle": "梁靜茹 Fish Leong - 慢冷 Slow-To-Cool-Down【慢冷的人啊，會自我折磨】[ 歌詞 ]"
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "title": "數到十",
+    "artist": "曾沛慈",
+    "videoId": "tqZzuU_NgF0",
+    "videoTitle": "數到十-曾沛慈 歌詞字幕版",
+    "channel": "MuSiC CC",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 54,
+    "previewStartTime": 35,
+    "duration": 229,
+    "lyricsMatched": "言不由衷 (Live) — 曾沛慈 / 张月",
+    "candidateCount": 17,
+    "candidates": [
+      {
+        "videoId": "tqZzuU_NgF0",
+        "title": "數到十-曾沛慈 歌詞字幕版",
+        "channel": "MuSiC CC",
+        "duration": 229,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "數到十-曾沛慈 歌詞字幕版"
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "title": "第五十七次取消發送",
+    "artist": "菲菲公主",
+    "videoId": "IC-vraIj_G8",
+    "videoTitle": "第57次取消发送 - 菲菲公主『我好想你在每个夜里，孤单自叙纷飞的回忆』【拼音動態歌詞 | PinYin Lyrics】",
+    "channel": "ST Music Video Channel",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 51,
+    "previewStartTime": 32,
+    "duration": 181,
+    "lyricsMatched": "白炽灯 — 菲菲公主（陆绮菲） / 邓裕兴XDar",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "IC-vraIj_G8",
+        "title": "第57次取消发送 - 菲菲公主『我好想你在每个夜里，孤单自叙纷飞的回忆』【拼音動態歌詞 | PinYin Lyrics】",
+        "channel": "ST Music Video Channel",
+        "duration": 181,
+        "score": 63,
+        "embeddable": true,
+        "oembedTitle": "第57次取消发送 - 菲菲公主『我好想你在每个夜里，孤单自叙纷飞的回忆』【拼音動態歌詞 | PinYin Lyrics】"
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "title": "一半一半",
+    "artist": "黃子弘凡",
+    "videoId": "ra-u5MYIVgc",
+    "videoTitle": "【纯享版】“破碎小狗”黄子弘凡上线！搭档原唱TopBarry演绎2026开年热单《一半一半》 清透少年音和低沉rapper嗓形成鲜明对比 将歌词中的矛盾拉扯具象化！#有歌2 EP5 20260130",
+    "channel": "浙江卫视音乐频道 ZJSTV Music Channel - 欢迎订阅 -",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 41,
+    "previewStartTime": 17,
+    "duration": 223,
+    "lyricsMatched": "一半一半 — 有三 / TizzyT",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "ra-u5MYIVgc",
+        "title": "【純享版】「破碎小狗」黃子弘凡上線！搭檔原唱TopBarry演繹2026開年熱單《一半一半》 清透少年音和低沉rapper嗓形成鮮明對比 將歌詞中的矛盾拉扯具象化！#有歌2 EP5 20260130",
+        "channel": "浙江卫视音乐频道 ZJSTV Music Channel - 欢迎订阅 -",
+        "duration": 223,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "【纯享版】“破碎小狗”黄子弘凡上线！搭档原唱TopBarry演绎2026开年热单《一半一半》 清透少年音和低沉rapper嗓形成鲜明对比 将歌词中的矛盾拉扯具象化！#有歌2 EP5 20260130"
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "title": "她",
+    "artist": "劉宇寧",
+    "videoId": "92Ooberl8_U",
+    "videoTitle": "劉宇寧 - 她 (《早春晴朗》電視劇欒念人物曲 and 片頭曲)『她 我的她 如果愛註定要分出高下，我心甘情願做你的輸家。』『動態歌詞MV』",
+    "channel": "SEEK Music Studio",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 55,
+    "previewStartTime": 35,
+    "duration": 222,
+    "lyricsMatched": "她 (《早春晴朗》电视剧栾念人物曲&片头曲) — 劉宇寧",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "92Ooberl8_U",
+        "title": "劉宇寧 - 她 (《早春晴朗》電視劇欒念人物曲 and 片頭曲)『她 我的她 如果愛註定要分出高下，我心甘情願做你的輸家。』『動態歌詞MV』",
+        "channel": "SEEK Music Studio",
+        "duration": 222,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "劉宇寧 - 她 (《早春晴朗》電視劇欒念人物曲 and 片頭曲)『她 我的她 如果愛註定要分出高下，我心甘情願做你的輸家。』『動態歌詞MV』"
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "title": "借名入局",
+    "artist": "劉宇寧",
+    "videoId": "Qb0EnpoZpoU",
+    "videoTitle": "劉宇寧《借名入局》（電視劇《嫁金釵》嬈黛·主題曲/片頭曲）官方動態歌詞版MV｜騰訊音樂發行頻道",
+    "channel": "腾讯音乐发行",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 71,
+    "previewStartTime": 47,
+    "duration": 244,
+    "lyricsMatched": "借名入局-刘宇宁 — 黑胶放映厅",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "Qb0EnpoZpoU",
+        "title": "劉宇寧《借名入局》（電視劇《嫁金釵》嬈黛·主題曲/片頭曲）官方動態歌詞版MV｜騰訊音樂發行頻道",
+        "channel": "腾讯音乐发行",
+        "duration": 244,
+        "score": 98,
+        "embeddable": true,
+        "oembedTitle": "劉宇寧《借名入局》（電視劇《嫁金釵》嬈黛·主題曲/片頭曲）官方動態歌詞版MV｜騰訊音樂發行頻道"
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "title": "幾分之幾",
+    "artist": "盧廣仲",
+    "videoId": "JmcoS5SrSfc",
+    "videoTitle": "幾分之幾 - 盧廣仲 “歌词版”",
+    "channel": "HY Beat Music",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 69,
+    "previewStartTime": 45,
+    "duration": 229,
+    "lyricsMatched": "幾分之幾 - 電影<花甲大人轉男孩>主題曲 — 盧廣仲",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "JmcoS5SrSfc",
+        "title": "幾分之幾 - 盧廣仲 “歌词版”",
+        "channel": "HY Beat Music",
+        "duration": 229,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "幾分之幾 - 盧廣仲 “歌词版”"
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "title": "天外來物",
+    "artist": "薛之謙",
+    "videoId": "YIK2E0T7UYk",
+    "videoTitle": "薛之謙《天外來物》 | 官方動態歌詞版MV [4K 60HZ超高清畫質]｜騰訊音樂雲頻道",
+    "channel": "腾讯音乐发行",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 112,
+    "previewStartTime": 88,
+    "duration": 258,
+    "lyricsMatched": "天外来物（Cover:薛之谦） — 加合君",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "YIK2E0T7UYk",
+        "title": "薛之謙《天外來物》 | 官方動態歌詞版MV [4K 60HZ超高清畫質]｜騰訊音樂雲頻道",
+        "channel": "腾讯音乐发行",
+        "duration": 258,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "薛之謙《天外來物》 | 官方動態歌詞版MV [4K 60HZ超高清畫質]｜騰訊音樂雲頻道"
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "title": "夏夜最美的煙火",
+    "artist": "顏人中",
+    "videoId": "dKoz3VCjXbg",
+    "videoTitle": "顏人中 - 夏夜最後的煙火【動態歌詞】「感謝是你 從來堅定又溫和」♪",
+    "channel": "Angelic Music World",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 70,
+    "previewStartTime": 47,
+    "duration": 280,
+    "lyricsMatched": "夏夜最美的烟火 — 冷崇文",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "dKoz3VCjXbg",
+        "title": "顏人中 - 夏夜最後的煙火【動態歌詞】「感謝是你 從來堅定又溫和」♪",
+        "channel": "Angelic Music World",
+        "duration": 280,
+        "score": 81,
+        "embeddable": true,
+        "oembedTitle": "顏人中 - 夏夜最後的煙火【動態歌詞】「感謝是你 從來堅定又溫和」♪"
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "title": "嗜好",
+    "artist": "顏人中",
+    "videoId": "e864DX_KWNo",
+    "videoTitle": "顏人中 - 嗜好【動態歌詞】「像囚禁人的監牢 我要關多久才能夠釋放」♪",
+    "channel": "Angelic Music World",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 89,
+    "previewStartTime": 67,
+    "duration": 284,
+    "lyricsMatched": "嗜好 — 顏人中",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "e864DX_KWNo",
+        "title": "顏人中 - 嗜好【動態歌詞】「像囚禁人的監牢 我要關多久才能夠釋放」♪",
+        "channel": "Angelic Music World",
+        "duration": 284,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "顏人中 - 嗜好【動態歌詞】「像囚禁人的監牢 我要關多久才能夠釋放」♪"
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "title": "晚安",
+    "artist": "顏人中",
+    "videoId": "FcyP7sIeWaE",
+    "videoTitle": "顏人中 - 晚安『迂回一句晚安，多情人卻自找難堪』【中文動態歌詞Lycris】完整版",
+    "channel": "Bunny 小兔 Music Channel",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 75,
+    "previewStartTime": 51,
+    "duration": 289,
+    "lyricsMatched": "晚安 — 顏人中",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "FcyP7sIeWaE",
+        "title": "顏人中 - 晚安『迂回一句晚安，多情人卻自找難堪』【中文動態歌詞Lycris】完整版",
+        "channel": "Bunny 小兔 Music Channel",
+        "duration": 289,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "顏人中 - 晚安『迂回一句晚安，多情人卻自找難堪』【中文動態歌詞Lycris】完整版"
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "title": "擱愛你一擺",
+    "artist": "茄子蛋",
+    "videoId": "LRZVjXje1Hk",
+    "videoTitle": "茄子蛋-閣愛妳一擺【歌詞】",
+    "channel": "dailyMusic 天天動聽",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 51,
+    "previewStartTime": 29,
+    "duration": 277,
+    "lyricsMatched": "真的爱你 — Beyond",
+    "candidateCount": 18,
+    "candidates": [
+      {
+        "videoId": "LRZVjXje1Hk",
+        "title": "茄子蛋-閣愛妳一擺【歌詞】",
+        "channel": "dailyMusic 天天動聽",
+        "duration": 277,
+        "score": 81,
+        "embeddable": true,
+        "oembedTitle": "茄子蛋-閣愛妳一擺【歌詞】"
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "title": "浪子回頭",
+    "artist": "茄子蛋",
+    "videoId": "XgSYzaR-tzU",
+    "videoTitle": "浪子回頭 - 茄子蛋【動態歌詞Lyrics/音頻可視化MV】音樂視頻 無損音質",
+    "channel": "TimesMusic時代音樂",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 93,
+    "previewStartTime": 69,
+    "duration": 260,
+    "lyricsMatched": "浪子回头 — 茄子蛋",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "XgSYzaR-tzU",
+        "title": "浪子回頭 - 茄子蛋【動態歌詞Lyrics/音頻可視化MV】音樂視頻 無損音質",
+        "channel": "TimesMusic時代音樂",
+        "duration": 260,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "浪子回頭 - 茄子蛋【動態歌詞Lyrics/音頻可視化MV】音樂視頻 無損音質"
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "title": "Faded",
+    "artist": "Alan Walker",
+    "videoId": "Mb8o-PtxRqM",
+    "videoTitle": "Alan Walker - Faded | Myanmar Subtitles ( Lyrics )",
+    "channel": "Persephone official",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 75,
+    "previewStartTime": 54,
+    "duration": 209,
+    "lyricsMatched": "Faded — Alan Walker",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "Mb8o-PtxRqM",
+        "title": "Alan Walker - Faded | Myanmar Subtitles ( Lyrics )",
+        "channel": "Persephone official",
+        "duration": 209,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "Alan Walker - Faded | Myanmar Subtitles ( Lyrics )"
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "title": "The Spectre",
+    "artist": "Alan Walker",
+    "videoId": "jAUIyvGH26Q",
+    "videoTitle": "Alan Walker - The Spectre (Lyrics) - Subtitulada Ingles y Español",
+    "channel": "I Love The Music",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 34,
+    "previewStartTime": 12,
+    "duration": 203,
+    "lyricsMatched": "The Spectre — Alan Walker",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "jAUIyvGH26Q",
+        "title": "Alan Walker - The Spectre (Lyrics) - Subtitulada Ingles y Español",
+        "channel": "I Love The Music",
+        "duration": 203,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "Alan Walker - The Spectre (Lyrics) - Subtitulada Ingles y Español"
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "title": "On My Way",
+    "artist": "Alan Walker / Sabrina Carpenter / Farruko",
+    "videoId": "6CdbeKofR7s",
+    "videoTitle": "Alan Walker - On My Way (Clean - Lyrics) ft. Sabrina Carpenter & Farruko",
+    "channel": "Polar Records",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 35,
+    "previewStartTime": 12,
+    "duration": 195,
+    "lyricsMatched": "On My Way — Alan Walker",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "6CdbeKofR7s",
+        "title": "Alan Walker - On My Way (Clean - Lyrics) ft. Sabrina Carpenter & Farruko",
+        "channel": "Polar Records",
+        "duration": 195,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "Alan Walker - On My Way (Clean - Lyrics) ft. Sabrina Carpenter & Farruko"
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "title": "Best Day of My Life",
+    "artist": "American Authors",
+    "videoId": "e0PFg_JC4SM",
+    "videoTitle": "American Authors - Best Day Of My Life (Lyrics)",
+    "channel": "MusicLyrics",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 43,
+    "previewStartTime": 22,
+    "duration": 213,
+    "lyricsMatched": "Best Day of My Life — American Authors",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "e0PFg_JC4SM",
+        "title": "American Authors - Best Day Of My Life (Lyrics)",
+        "channel": "MusicLyrics",
+        "duration": 213,
+        "score": 107,
+        "embeddable": true,
+        "oembedTitle": "American Authors - Best Day Of My Life (Lyrics)"
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "title": "The Nights",
+    "artist": "Avicii",
+    "videoId": "zSnBlJbvX1E",
+    "videoTitle": "Avicii - The Nights (Lyrics HD)",
+    "channel": "Alex 19may12",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 51,
+    "previewStartTime": 29,
+    "duration": 175,
+    "lyricsMatched": "The Nights — Avicii -, Avicii",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "zSnBlJbvX1E",
+        "title": "Avicii - The Nights (Lyrics HD)",
+        "channel": "Alex 19may12",
+        "duration": 175,
+        "score": 112,
+        "embeddable": true,
+        "oembedTitle": "Avicii - The Nights (Lyrics HD)"
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "title": "Die with a Smile",
+    "artist": "Bruno Mars / Lady Gaga",
+    "videoId": "wi-kNmAKXGI",
+    "videoTitle": "Lady Gaga, Bruno Mars - Die With A Smile // Sub Español + Lyrics // Video Oficial",
+    "channel": "BrunoTraductor Official",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 45,
+    "previewStartTime": 25,
+    "duration": 253,
+    "lyricsMatched": "Die With A Smile — Lady Gaga / Bruno Mars",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "wi-kNmAKXGI",
+        "title": "Lady Gaga, Bruno Mars - Die With A Smile // Sub Español + Lyrics // Video Oficial",
+        "channel": "BrunoTraductor Official和BrunoTraductor 2",
+        "duration": 253,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "Lady Gaga, Bruno Mars - Die With A Smile // Sub Español + Lyrics // Video Oficial"
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "title": "Just the Way You Are",
+    "artist": "Bruno Mars",
+    "videoId": "qr1ndO2PsrE",
+    "videoTitle": "Just the Way You Are (Lyrics) - Bruno Mars",
+    "channel": "Zenith Audio",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 51,
+    "previewStartTime": 30,
+    "duration": 221,
+    "lyricsMatched": "Just the way you are — Bruno Mars",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "qr1ndO2PsrE",
+        "title": "Just the Way You Are (Lyrics) - Bruno Mars",
+        "channel": "Zenith Audio",
+        "duration": 221,
+        "score": 120,
+        "embeddable": true,
+        "oembedTitle": "Just the Way You Are (Lyrics) - Bruno Mars"
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "title": "The Lazy Song",
+    "artist": "Bruno Mars",
+    "videoId": "5tP7k7HU6ms",
+    "videoTitle": "Bruno Mars - The Lazy Song // Lyrics + Español // Video Oficial",
+    "channel": "BrunoTraductor Official",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 63,
+    "previewStartTime": 41,
+    "duration": 198,
+    "lyricsMatched": "The Lazy Song — Bruno Mars",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "5tP7k7HU6ms",
+        "title": "Bruno Mars - The Lazy Song // Lyrics + Español // Video Oficial",
+        "channel": "BrunoTraductor Official",
+        "duration": 198,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "Bruno Mars - The Lazy Song // Lyrics + Español // Video Oficial"
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "title": "Leave the Door Open",
+    "artist": "Bruno Mars / Anderson.Paak / Silk Sonic",
+    "videoId": "wnUK9zvtFLg",
+    "videoTitle": "Bruno Mars, Anderson .Paak, Silk Sonic - Leave the Door Open [Official Lyric Video]",
+    "channel": "Bruno Mars",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 67,
+    "previewStartTime": 42,
+    "duration": 249,
+    "lyricsMatched": "Leave The Door Open — Bruno Mars / Anderson .Paak / Silk Sonic",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "wnUK9zvtFLg",
+        "title": "Bruno Mars, Anderson .Paak, Silk Sonic - Leave the Door Open [Official Lyric Video]",
+        "channel": "Bruno Mars",
+        "duration": 249,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "Bruno Mars, Anderson .Paak, Silk Sonic - Leave the Door Open [Official Lyric Video]"
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "title": "24K Magic",
+    "artist": "Bruno Mars",
+    "videoId": "6wyK9vekx28",
+    "videoTitle": "Bruno Mars - 24k Magic (Lyrics + Español) Video Official",
+    "channel": "BrunoTraductor Official",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 86,
+    "previewStartTime": 66,
+    "duration": 225,
+    "lyricsMatched": "24K Magic — Bruno Mars",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "6wyK9vekx28",
+        "title": "Bruno Mars - 24k Magic (Lyrics + Español) Video Official",
+        "channel": "BrunoTraductor Official和BrunoTraductor 2",
+        "duration": 225,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "Bruno Mars - 24k Magic (Lyrics + Español) Video Official"
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "title": "Count on Me",
+    "artist": "Bruno Mars",
+    "videoId": "6k8cpUkKK4c",
+    "videoTitle": "Bruno Mars - Count on Me (Official Lyric Video)",
+    "channel": "Bruno Mars",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 56,
+    "previewStartTime": 32,
+    "duration": 193,
+    "lyricsMatched": "Count on Me — Bruno Mars",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "6k8cpUkKK4c",
+        "title": "Bruno Mars - Count on Me (Official Lyric Video)",
+        "channel": "Bruno Mars",
+        "duration": 193,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "Bruno Mars - Count on Me (Official Lyric Video)"
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "title": "That's What I Like",
+    "artist": "Bruno Mars",
+    "videoId": "lqEltuan6QI",
+    "videoTitle": "Bruno Mars - That's What I Like // Lyrics + Español // Video Oficial",
+    "channel": "BrunoTraductor Official",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 50,
+    "previewStartTime": 29,
+    "duration": 210,
+    "lyricsMatched": "Bruno Mars - That’s What I Like — Bruno Mars",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "lqEltuan6QI",
+        "title": "Bruno Mars - That's What I Like // Lyrics + Español // Video Oficial",
+        "channel": "BrunoTraductor Official",
+        "duration": 210,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "Bruno Mars - That's What I Like // Lyrics + Español // Video Oficial"
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "title": "Call Me Maybe",
+    "artist": "Carly Rae Jepsen",
+    "videoId": "wuOJ5DuvGWc",
+    "videoTitle": "Carly Rae Jepsen - Call Me Maybe (Lyrics)",
+    "channel": "Vibe Music",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 47,
+    "previewStartTime": 26,
+    "duration": 194,
+    "lyricsMatched": "Call Me Maybe\u001fCall Me Maybe — Carly Rae Jepsen",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "wuOJ5DuvGWc",
+        "title": "Carly Rae Jepsen - Call Me Maybe (Lyrics)",
+        "channel": "Vibe Music",
+        "duration": 194,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "Carly Rae Jepsen - Call Me Maybe (Lyrics)"
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "title": "Hymn for the Weekend",
+    "artist": "Coldplay",
+    "videoId": "OEJHU731Z2A",
+    "videoTitle": "Coldplay - Hymn For The Weekend ft. Beyoncé // Lyrics + Español // Video Oficial",
+    "channel": "BrunoTraductor Official",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 98,
+    "previewStartTime": 76,
+    "duration": 259,
+    "lyricsMatched": "Hymn for the Weekend — Coldplay",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "OEJHU731Z2A",
+        "title": "Coldplay - Hymn For The Weekend ft. Beyoncé // Lyrics + Español // Video Oficial",
+        "channel": "BrunoTraductor Official",
+        "duration": 259,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "Coldplay - Hymn For The Weekend ft. Beyoncé // Lyrics + Español // Video Oficial"
+      }
+    ]
+  },
+  {
+    "id": 104,
+    "title": "Perfect",
+    "artist": "Ed Sheeran",
+    "videoId": "BtzE04uIDVc",
+    "videoTitle": "Ed Sheeran - Perfect // Sub Español + Lyrics // Video Oficial",
+    "channel": "BrunoTraductor Official",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 79,
+    "previewStartTime": 58,
+    "duration": 278,
+    "lyricsMatched": "Perfect — Ed Sheeran",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "BtzE04uIDVc",
+        "title": "Ed Sheeran - Perfect // Sub Español + Lyrics // Video Oficial",
+        "channel": "BrunoTraductor Official",
+        "duration": 278,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "Ed Sheeran - Perfect // Sub Español + Lyrics // Video Oficial"
+      }
+    ]
+  },
+  {
+    "id": 105,
+    "title": "November Rain",
+    "artist": "Guns N' Roses",
+    "videoId": "AxASG3EFOPY",
+    "videoTitle": "Guns N' Roses - November Rain (Lyrics)",
+    "channel": "Young Pilgrim Music",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 195,
+    "previewStartTime": 173,
+    "duration": 537,
+    "lyricsMatched": "Guns N' Roses / November Rain — Guns N' Roses",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "AxASG3EFOPY",
+        "title": "Guns N' Roses - November Rain (Lyrics)",
+        "channel": "Young Pilgrim Music",
+        "duration": 537,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "Guns N' Roses - November Rain (Lyrics)"
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "title": "Sweet Child O' Mine",
+    "artist": "Guns N' Roses",
+    "videoId": "8VSFGdwIWDE",
+    "videoTitle": "Guns n Roses - Sweet child o mine (Lyrics Video)",
+    "channel": "it's goes down",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 78,
+    "previewStartTime": 54,
+    "duration": 298,
+    "lyricsMatched": "Sweet Child O' Mine — Guns N' Roses",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "8VSFGdwIWDE",
+        "title": "Guns n Roses - Sweet child o mine (Lyrics Video)",
+        "channel": "it's goes down",
+        "duration": 298,
+        "score": 104,
+        "embeddable": true,
+        "oembedTitle": "Guns n Roses - Sweet child o mine (Lyrics Video)"
+      }
+    ]
+  },
+  {
+    "id": 107,
+    "title": "Let Me Know",
+    "artist": "Jiandro / Salako",
+    "videoId": "R2OFby6qIDk",
+    "videoTitle": "Let Me Know #JerseyClub  #edit #lyrics",
+    "channel": "MaxWay Nguyễn",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 67,
+    "previewStartTime": 45,
+    "duration": 187,
+    "lyricsMatched": "Let Me Know #JerseyClub (Slowed) — Jiandro / Salako",
+    "candidateCount": 8,
+    "candidates": [
+      {
+        "videoId": "R2OFby6qIDk",
+        "title": "Let Me Know #JerseyClub  #edit #lyrics",
+        "channel": "MaxWay Nguyễn",
+        "duration": 187,
+        "score": 94,
+        "embeddable": true,
+        "oembedTitle": "Let Me Know #JerseyClub  #edit #lyrics"
+      }
+    ]
+  },
+  {
+    "id": 108,
+    "title": "Eyes Closed",
+    "artist": "Jisoo",
+    "videoId": "TN4LP7j5cbo",
+    "videoTitle": "JISOO X ZAYN - EYES CLOSED (OFFICIAL LYRIC VIDEO)",
+    "channel": "JISOO",
+    "timingSource": "qqmusic-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 38,
+    "previewStartTime": 17,
+    "duration": 181,
+    "lyricsMatched": "EYES CLOSED — JISOO / ZAYN",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "TN4LP7j5cbo",
+        "title": "JISOO X ZAYN - EYES CLOSED (OFFICIAL LYRIC VIDEO)",
+        "channel": "JISOO",
+        "duration": 181,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "JISOO X ZAYN - EYES CLOSED (OFFICIAL LYRIC VIDEO)"
+      }
+    ]
+  },
+  {
+    "id": 109,
+    "title": "Sorry",
+    "artist": "Justin Bieber",
+    "videoId": "wKw_G0FyNLI",
+    "videoTitle": "Justin Bieber - Sorry // Lyrics + Sub Español // PURPOSE: The Movement",
+    "channel": "BrunoTraductor Official",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 66,
+    "previewStartTime": 42,
+    "duration": 206,
+    "lyricsMatched": "Justin Bieber - Sorry — Justin Bieber",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "wKw_G0FyNLI",
+        "title": "Justin Bieber - Sorry // Lyrics + Sub Español // PURPOSE: The Movement",
+        "channel": "BrunoTraductor Official",
+        "duration": 206,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "Justin Bieber - Sorry // Lyrics + Sub Español // PURPOSE: The Movement"
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "title": "That Should be Me",
+    "artist": "Justin Bieber",
+    "videoId": "P4-JNMuMrhU",
+    "videoTitle": "Justin Bieber - That should be me / mmsub ( Lyrics / Myanmar subtitles )",
+    "channel": "Persephone official",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 44,
+    "previewStartTime": 21,
+    "duration": 232,
+    "lyricsMatched": "That Should Be Me — Justin Bieber",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "P4-JNMuMrhU",
+        "title": "Justin Bieber - That should be me / mmsub ( Lyrics / Myanmar subtitles )",
+        "channel": "Persephone official",
+        "duration": 232,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "Justin Bieber - That should be me / mmsub ( Lyrics / Myanmar subtitles )"
+      }
+    ]
+  },
+  {
+    "id": 111,
+    "title": "Can't Stop the Feeling",
+    "artist": "Justin Timberlake",
+    "videoId": "mBTpl8vnOO0",
+    "videoTitle": "Justin Timberlake - Can't Stop the Feeling (Lyrics + Español) Video Official",
+    "channel": "BrunoTraductor Official",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 76,
+    "previewStartTime": 55,
+    "duration": 239,
+    "lyricsMatched": "Can't Stop the Feeling! (From \"TROLLS\") — Justin Timberlake",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "mBTpl8vnOO0",
+        "title": "Justin Timberlake - Can't Stop the Feeling (Lyrics + Español) Video Official",
+        "channel": "BrunoTraductor Official",
+        "duration": 239,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "Justin Timberlake - Can't Stop the Feeling (Lyrics + Español) Video Official"
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "title": "The One That Got Away",
+    "artist": "Katy Perry",
+    "videoId": "HxKq3q6L92Q",
+    "videoTitle": "Katy Perry - The One That Got Away (Lyrics & Sub Español) Official Video",
+    "channel": "Marco Antonio",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 68,
+    "previewStartTime": 42,
+    "duration": 291,
+    "lyricsMatched": "The One That Got Away — Katy Perry",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "HxKq3q6L92Q",
+        "title": "Katy Perry - The One That Got Away (Lyrics & Sub Español) Official Video",
+        "channel": "Marco Antonio",
+        "duration": 291,
+        "score": 98,
+        "embeddable": true,
+        "oembedTitle": "Katy Perry - The One That Got Away (Lyrics & Sub Español) Official Video"
+      }
+    ]
+  },
+  {
+    "id": 113,
+    "title": "dna",
+    "artist": "LANY",
+    "videoId": "EDOzUWDAeQA",
+    "videoTitle": "LANY - dna (official lyric video)",
+    "channel": "LANY",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 49,
+    "previewStartTime": 26,
+    "duration": 178,
+    "lyricsMatched": "dna — LANY",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "EDOzUWDAeQA",
+        "title": "LANY - dna (official lyric video)",
+        "channel": "LANY",
+        "duration": 178,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "LANY - dna (official lyric video)"
+      }
+    ]
+  },
+  {
+    "id": 114,
+    "title": "I Like Me Better",
+    "artist": "Lauv",
+    "videoId": "cQhV-PfMoh4",
+    "videoTitle": "Lauv - I Like Me Better (Lyrics / Lyric Video)",
+    "channel": "WaveMusic",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 39,
+    "previewStartTime": 19,
+    "duration": 198,
+    "lyricsMatched": "Lauv - I Like Me Better — Lauv",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "cQhV-PfMoh4",
+        "title": "Lauv - I Like Me Better (Lyrics / Lyric Video)",
+        "channel": "WaveMusic",
+        "duration": 198,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "Lauv - I Like Me Better (Lyrics / Lyric Video)"
+      }
+    ]
+  },
+  {
+    "id": 115,
+    "title": "Someone You Loved",
+    "artist": "Lewis Capaldi",
+    "videoId": "xQgRWctK_70",
+    "videoTitle": "Lewis Capaldi - Someone You Loved (Lyrics + Español) Video Official",
+    "channel": "BrunoTraductor Official",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 47,
+    "previewStartTime": 25,
+    "duration": 187,
+    "lyricsMatched": "Someone You Loved — Lewis Capaldi",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "xQgRWctK_70",
+        "title": "Lewis Capaldi - Someone You Loved (Lyrics + Español) Video Official",
+        "channel": "BrunoTraductor Official",
+        "duration": 187,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "Lewis Capaldi - Someone You Loved (Lyrics + Español) Video Official"
+      }
+    ]
+  },
+  {
+    "id": 116,
+    "title": "Free Bird",
+    "artist": "Lynyrd Skynyrd",
+    "videoId": "kgkYN3QjD5M",
+    "videoTitle": "Free Bird - Lynyrd Skynyrd (With Lyrics)",
+    "channel": "ViggoMusic",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 102,
+    "previewStartTime": 78,
+    "duration": 551,
+    "lyricsMatched": "Free Bird — Lynyrd Skynyrd",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "kgkYN3QjD5M",
+        "title": "Free Bird - Lynyrd Skynyrd (With Lyrics)",
+        "channel": "ViggoMusic",
+        "duration": 551,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "Free Bird - Lynyrd Skynyrd (With Lyrics)"
+      }
+    ]
+  },
+  {
+    "id": 117,
+    "title": "All I Want for Christmas is You",
+    "artist": "Mariah Carey",
+    "videoId": "NrGGIoDL6U4",
+    "videoTitle": "Mariah Carey - All I Want for Christmas Is You (Official Lyric Video)",
+    "channel": "MariahCareyVEVO",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 30,
+    "previewStartTime": 8,
+    "duration": 241,
+    "lyricsMatched": "All I Want For Christmas Is You — Mariah Carey",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "NrGGIoDL6U4",
+        "title": "Mariah Carey - All I Want for Christmas Is You (Official Lyric Video)",
+        "channel": "Mariah Carey",
+        "duration": 241,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "Mariah Carey - All I Want for Christmas Is You (Official Lyric Video)"
+      }
+    ]
+  },
+  {
+    "id": 118,
+    "title": "Memories",
+    "artist": "Maroon 5",
+    "videoId": "dyibmm1OQ_Y",
+    "videoTitle": "Maroon 5 - Memories // lyrics // español + official video",
+    "channel": "Gehirn",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 40,
+    "previewStartTime": 17,
+    "duration": 196,
+    "lyricsMatched": "Memories (Devault Remix) — Maroon 5 / DEVAULT",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "dyibmm1OQ_Y",
+        "title": "Maroon 5 - Memories // lyrics // español + official video",
+        "channel": "Gehirn",
+        "duration": 196,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "Maroon 5 - Memories // lyrics // español + official video"
+      }
+    ]
+  },
+  {
+    "id": 119,
+    "title": "Happier",
+    "artist": "Marshmello / Bastille",
+    "videoId": "RE87rQkXdNw",
+    "videoTitle": "Marshmello ft. Bastille - Happier (Official Lyric Video)",
+    "channel": "Marshmello",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 68,
+    "previewStartTime": 45,
+    "duration": 219,
+    "lyricsMatched": "Marshmello ft. Bastille - Happier — Marshmello",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "RE87rQkXdNw",
+        "title": "Marshmello ft. Bastille - Happier (Official Lyric Video)",
+        "channel": "Marshmello",
+        "duration": 219,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "Marshmello ft. Bastille - Happier (Official Lyric Video)"
+      }
+    ]
+  },
+  {
+    "id": 120,
+    "title": "Come as You Are",
+    "artist": "Nirvana",
+    "videoId": "9I9c20LHmzY",
+    "videoTitle": "Nirvana - Come As You Are (Lyrics)",
+    "channel": "7clouds Rock",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 104,
+    "previewStartTime": 80,
+    "duration": 219,
+    "lyricsMatched": "Come as You Are — Nirvana",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "9I9c20LHmzY",
+        "title": "Nirvana - Come As You Are (Lyrics)",
+        "channel": "7clouds Rock",
+        "duration": 219,
+        "score": 112,
+        "embeddable": true,
+        "oembedTitle": "Nirvana - Come As You Are (Lyrics)"
+      }
+    ]
+  },
+  {
+    "id": 121,
+    "title": "Wyw My Sweetie",
+    "artist": "nissi / 25Hzz",
+    "videoId": "5NBkkuxSLEA",
+    "videoTitle": "wyw my sweetie - Nissi, 25Hzz (Lyrics)",
+    "channel": "Kmusic!",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 25,
+    "previewStartTime": 8,
+    "duration": 95,
+    "lyricsMatched": "Wyw my sweetie #JerseyClub (Slowed) — nissi / 25Hzz",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "5NBkkuxSLEA",
+        "title": "wyw my sweetie - Nissi, 25Hzz (Lyrics)",
+        "channel": "Kmusic!",
+        "duration": 95,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "wyw my sweetie - Nissi, 25Hzz (Lyrics)"
+      }
+    ]
+  },
+  {
+    "id": 122,
+    "title": "Wonderwall",
+    "artist": "Oasis",
+    "videoId": "R3UKfOBNcio",
+    "videoTitle": "Oasis - Wonderwall (England national team song) // Sub Español + Lyrics // Video Oficial / FIFA 2026",
+    "channel": "BrunoTraductor Official",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 108,
+    "previewStartTime": 87,
+    "duration": 278,
+    "lyricsMatched": "Wonderwall — Oasis",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "R3UKfOBNcio",
+        "title": "Oasis - Wonderwall (England national team song) // Sub Español + Lyrics // Video Oficial / FIFA 2026",
+        "channel": "BrunoTraductor Official",
+        "duration": 278,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "Oasis - Wonderwall (England national team song) // Sub Español + Lyrics // Video Oficial / FIFA 2026"
+      }
+    ]
+  },
+  {
+    "id": 123,
+    "title": "drivers license",
+    "artist": "Olivia Rodrigo",
+    "videoId": "VhNvIzWEfPQ",
+    "videoTitle": "Olivia Rodrigo - drivers license (Official Video) || Sub. Español + Lyrics",
+    "channel": "tivs14",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 68,
+    "previewStartTime": 47,
+    "duration": 270,
+    "lyricsMatched": "drivers license / Malibu Nights — 虞海游Shadow / Joseph James / Olivia Rodrigo / LANY",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "VhNvIzWEfPQ",
+        "title": "Olivia Rodrigo - drivers license (Official Video) || Sub. Español + Lyrics",
+        "channel": "tivs14",
+        "duration": 270,
+        "score": 118,
+        "embeddable": true,
+        "oembedTitle": "Olivia Rodrigo - drivers license (Official Video) || Sub. Español + Lyrics"
+      }
+    ]
+  },
+  {
+    "id": 124,
+    "title": "drop dead",
+    "artist": "Olivia Rodrigo",
+    "videoId": "gMF0bb28NAI",
+    "videoTitle": "Olivia Rodrigo - drop dead // Sub Español + Lyrics // Video Oficial",
+    "channel": "BrunoTraductor Official",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 46,
+    "previewStartTime": 23,
+    "duration": 251,
+    "lyricsMatched": "drop dead — Olivia Rodrigo",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "gMF0bb28NAI",
+        "title": "Olivia Rodrigo - drop dead // Sub Español + Lyrics // Video Oficial",
+        "channel": "BrunoTraductor Official和BrunoTraductor 2",
+        "duration": 251,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "Olivia Rodrigo - drop dead // Sub Español + Lyrics // Video Oficial"
+      }
+    ]
+  },
+  {
+    "id": 125,
+    "title": "What Makes You Beautiful",
+    "artist": "One Direction",
+    "videoId": "eFiv0MoISb0",
+    "videoTitle": "One Direction - What Makes You Beautiful - Lyrics",
+    "channel": "Lyrics4VEVOs",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 34,
+    "previewStartTime": 11,
+    "duration": 207,
+    "lyricsMatched": "What Makes You Beautiful — One Direction",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "eFiv0MoISb0",
+        "title": "One Direction - What Makes You Beautiful - Lyrics",
+        "channel": "Lyrics4VEVOs",
+        "duration": 207,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "One Direction - What Makes You Beautiful - Lyrics"
+      }
+    ]
+  },
+  {
+    "id": 126,
+    "title": "Stateside",
+    "artist": "PinkPantheress",
+    "videoId": "577KLifYNc0",
+    "videoTitle": "PinkPantheress - Stateside (Official Lyric Video)",
+    "channel": "Pinkpantheress",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 47,
+    "previewStartTime": 25,
+    "duration": 169,
+    "lyricsMatched": "Stateside + Kylie Minogue — PinkPantheress / Kylie Minogue",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "577KLifYNc0",
+        "title": "PinkPantheress - Stateside (Official Lyric Video)",
+        "channel": "Pinkpantheress",
+        "duration": 169,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "PinkPantheress - Stateside (Official Lyric Video)"
+      }
+    ]
+  },
+  {
+    "id": 127,
+    "title": "Forever Has Always Been",
+    "artist": "Redoor",
+    "videoId": "rM06i3rQf8A",
+    "videoTitle": "Redoor — Forever Has Always Been｜繁體中文歌詞",
+    "channel": "EMBRASEA Music Entertainment",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 50,
+    "previewStartTime": 26,
+    "duration": 238,
+    "lyricsMatched": "Forever Has Always Been — Redoor 리도어",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "rM06i3rQf8A",
+        "title": "Redoor — Forever Has Always Been｜繁體中文歌詞",
+        "channel": "EMBRASEA Music Entertainment",
+        "duration": 238,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "Redoor — Forever Has Always Been｜繁體中文歌詞"
+      }
+    ]
+  },
+  {
+    "id": 128,
+    "title": "Never Gonna Give You Up",
+    "artist": "Rick Astley",
+    "videoId": "YEzjD-qvIhQ",
+    "videoTitle": "Rick Astley - Never Gonna Give You Up // Sub Español + Lyrics // Video Oficial",
+    "channel": "BrunoTraductor Official",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 44,
+    "previewStartTime": 23,
+    "duration": 213,
+    "lyricsMatched": "Never Gonna Give You Up — Rick Astley, Rick Astley",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "YEzjD-qvIhQ",
+        "title": "Rick Astley - Never Gonna Give You Up // Sub Español + Lyrics // Video Oficial",
+        "channel": "BrunoTraductor Official",
+        "duration": 213,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "Rick Astley - Never Gonna Give You Up // Sub Español + Lyrics // Video Oficial"
+      }
+    ]
+  },
+  {
+    "id": 129,
+    "title": "number one girl",
+    "artist": "Rosé",
+    "videoId": "ELvny1h28m4",
+    "videoTitle": "ROSÉ - number one girl (Lyrics)",
+    "channel": "Vibe Music",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 44,
+    "previewStartTime": 21,
+    "duration": 218,
+    "lyricsMatched": "number one girl — ROSÉ",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "ELvny1h28m4",
+        "title": "ROSÉ - number one girl (Lyrics)",
+        "channel": "Vibe Music",
+        "duration": 218,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "ROSÉ - number one girl (Lyrics)"
+      }
+    ]
+  },
+  {
+    "id": 130,
+    "title": "toxic till the end",
+    "artist": "Rosé",
+    "videoId": "bl_AY20QKUA",
+    "videoTitle": "ROSÉ - toxic till the end (Lyrics)",
+    "channel": "Vibe Music",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 29,
+    "previewStartTime": 6,
+    "duration": 157,
+    "lyricsMatched": "toxic till the end — Rosé",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "bl_AY20QKUA",
+        "title": "ROSÉ - toxic till the end (Lyrics)",
+        "channel": "Vibe Music",
+        "duration": 157,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "ROSÉ - toxic till the end (Lyrics)"
+      }
+    ]
+  },
+  {
+    "id": 131,
+    "title": "Good Enough",
+    "artist": "Sasha Alex Sloan",
+    "videoId": "dQLko44Sqdc",
+    "videoTitle": "Good Enough - Sasha Alex Sloan / FULL SONG LYRICS",
+    "channel": "Music For You",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 49,
+    "previewStartTime": 27,
+    "duration": 196,
+    "lyricsMatched": "Good Enough — Sasha Alex Sloan",
+    "candidateCount": 18,
+    "candidates": [
+      {
+        "videoId": "dQLko44Sqdc",
+        "title": "Good Enough - Sasha Alex Sloan / FULL SONG LYRICS",
+        "channel": "Music For You",
+        "duration": 196,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "Good Enough - Sasha Alex Sloan / FULL SONG LYRICS"
+      }
+    ]
+  },
+  {
+    "id": 132,
+    "title": "Back to Friends",
+    "artist": "sombr",
+    "videoId": "JxQ1_u9XYo4",
+    "videoTitle": "sombr - back to friends (Lyrics)",
+    "channel": "7clouds",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 55,
+    "previewStartTime": 34,
+    "duration": 200,
+    "lyricsMatched": "back to friends — sombr",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "JxQ1_u9XYo4",
+        "title": "sombr - back to friends (Lyrics)",
+        "channel": "7clouds",
+        "duration": 200,
+        "score": 112,
+        "embeddable": true,
+        "oembedTitle": "sombr - back to friends (Lyrics)"
+      }
+    ]
+  },
+  {
+    "id": 133,
+    "title": "Cruel Summer",
+    "artist": "Taylor Swift",
+    "videoId": "ApQMPPqdsb0",
+    "videoTitle": "Cruel Summer 殘忍的夏日- Taylor Swift 泰勒絲 中英歌詞 中文字幕 | Liya Music Land",
+    "channel": "Liya Music Land",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 31,
+    "previewStartTime": 8,
+    "duration": 180,
+    "lyricsMatched": "Cruel Summer — Taylor Swift",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "ApQMPPqdsb0",
+        "title": "Cruel Summer 殘忍的夏日- Taylor Swift 泰勒絲 中英歌詞 中文字幕 | Liya Music Land",
+        "channel": "Liya Music Land",
+        "duration": 180,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "Cruel Summer 殘忍的夏日- Taylor Swift 泰勒絲 中英歌詞 中文字幕 | Liya Music Land"
+      }
+    ]
+  },
+  {
+    "id": 134,
+    "title": "Nevada",
+    "artist": "Vicetone",
+    "videoId": "DxFckqN3Pak",
+    "videoTitle": "Vicetone - Nevada (Lyrics) feat. Cozi Zuehlsdorff",
+    "channel": "WaveMusic",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 30,
+    "previewStartTime": 10,
+    "duration": 209,
+    "lyricsMatched": "Nevada — Vicetone",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "DxFckqN3Pak",
+        "title": "Vicetone - Nevada (Lyrics) feat. Cozi Zuehlsdorff",
+        "channel": "WaveMusic",
+        "duration": 209,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "Vicetone - Nevada (Lyrics) feat. Cozi Zuehlsdorff"
+      }
+    ]
+  },
+  {
+    "id": 135,
+    "title": "5th",
+    "artist": "石衍愷",
+    "videoId": "h3nnVI37ozk",
+    "videoTitle": "5th - 石衍愷『It drags me down and makes me want you more』【動態歌詞MV】",
+    "channel": "AH MUSIC",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 90,
+    "previewStartTime": 68,
+    "duration": 206,
+    "lyricsMatched": "5th — 石衍恺",
+    "candidateCount": 17,
+    "candidates": [
+      {
+        "videoId": "h3nnVI37ozk",
+        "title": "5th - 石衍愷『It drags me down and makes me want you more』【動態歌詞MV】",
+        "channel": "AH MUSIC",
+        "duration": 206,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "5th - 石衍愷『It drags me down and makes me want you more』【動態歌詞MV】"
+      }
+    ]
+  },
+  {
+    "id": 136,
+    "title": "新時代",
+    "artist": "Ado",
+    "videoId": "miJxB6bK_v4",
+    "videoTitle": "新時代 - Ado 歌詞付き ウタ from ONE PIECE FILM RED",
+    "channel": "high_note Music Lounge",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 74,
+    "previewStartTime": 50,
+    "duration": 226,
+    "lyricsMatched": "新時代 — Ado",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "miJxB6bK_v4",
+        "title": "新時代 - Ado 歌詞付き ウタ from ONE PIECE FILM RED",
+        "channel": "high_note Music Lounge",
+        "duration": 226,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "新時代 - Ado 歌詞付き ウタ from ONE PIECE FILM RED"
+      }
+    ]
+  },
+  {
+    "id": 137,
+    "title": "Connect",
+    "artist": "ClariS",
+    "videoId": "g1vw9ftAWSc",
+    "videoTitle": "ClariS - Connect ( Ost Puella Madoka Magica ) Lyric + English Translation",
+    "channel": "Darkprince VSGaming",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 65,
+    "previewStartTime": 44,
+    "duration": 267,
+    "lyricsMatched": "Connect — Claris",
+    "candidateCount": 18,
+    "candidates": [
+      {
+        "videoId": "g1vw9ftAWSc",
+        "title": "ClariS - Connect ( Ost Puella Madoka Magica ) Lyric + English Translation",
+        "channel": "Darkprince VSGaming",
+        "duration": 267,
+        "score": 112,
+        "embeddable": true,
+        "oembedTitle": "ClariS - Connect ( Ost Puella Madoka Magica ) Lyric + English Translation"
+      }
+    ]
+  },
+  {
+    "id": 138,
+    "title": "GHOST",
+    "artist": "星街すいせい",
+    "videoId": "wpf4qIRlMD0",
+    "videoTitle": "星街すいせい－GHOST ( 中文歌詞 )",
+    "channel": "Yen_ユキハネ",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 75,
+    "previewStartTime": 52,
+    "duration": 282,
+    "lyricsMatched": "GHOST — 星街すいせい",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "wpf4qIRlMD0",
+        "title": "星街すいせい－GHOST ( 中文歌詞 )",
+        "channel": "Yen_ユキハネ",
+        "duration": 282,
+        "score": 112,
+        "embeddable": true,
+        "oembedTitle": "星街すいせい－GHOST ( 中文歌詞 )"
+      }
+    ]
+  },
+  {
+    "id": 139,
+    "title": "Echoes of Longing",
+    "artist": "Mitsukiyo",
+    "videoId": "8CA0sGDI7L0",
+    "videoTitle": "十字神名篇 Ending Song『憧れの残響/憧憬的殘響/Echoes of Longing』 官方字幕版【蔚藍檔案 Blue Archive】",
+    "channel": "日步美教祭司",
+    "timingSource": "structure-estimate",
+    "confidence": "estimated",
+    "chorusStartTime": 87,
+    "previewStartTime": 39,
+    "duration": 280,
+    "lyricsMatched": null,
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "8CA0sGDI7L0",
+        "title": "十字神名篇 Ending Song『憧れの残響/憧憬的殘響/Echoes of Longing』 官方字幕版【蔚藍檔案 Blue Archive】",
+        "channel": "日步美教祭司",
+        "duration": 280,
+        "score": 78,
+        "embeddable": true,
+        "oembedTitle": "十字神名篇 Ending Song『憧れの残響/憧憬的殘響/Echoes of Longing』 官方字幕版【蔚藍檔案 Blue Archive】"
+      }
+    ]
+  },
+  {
+    "id": 140,
+    "title": "花の塔",
+    "artist": "Sayuri",
+    "videoId": "ACY35dqLlAs",
+    "videoTitle": "Sayuri - Hana no Tou「花の塔」Lyrics",
+    "channel": "Hinozuka Bara Ch.",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 44,
+    "previewStartTime": 23,
+    "duration": 277,
+    "lyricsMatched": "花の塔 — Sayuri",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "ACY35dqLlAs",
+        "title": "Sayuri - Hana no Tou「花の塔」Lyrics",
+        "channel": "Hinozuka Bara Ch.",
+        "duration": 277,
+        "score": 112,
+        "embeddable": true,
+        "oembedTitle": "Sayuri - Hana no Tou「花の塔」Lyrics"
+      }
+    ]
+  },
+  {
+    "id": 141,
+    "title": "晚餐歌",
+    "artist": "tuki.",
+    "videoId": "co6sPwP8mVk",
+    "videoTitle": "【tuki｜晚餐歌】中日羅馬歌詞",
+    "channel": "馬路日語",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 36,
+    "previewStartTime": 11,
+    "duration": 225,
+    "lyricsMatched": "晚餐歌 inst-tuki. — Noraneco",
+    "candidateCount": 17,
+    "candidates": [
+      {
+        "videoId": "co6sPwP8mVk",
+        "title": "【tuki｜晚餐歌】中日羅馬歌詞",
+        "channel": "馬路日語",
+        "duration": 225,
+        "score": 104,
+        "embeddable": true,
+        "oembedTitle": "【tuki｜晚餐歌】中日羅馬歌詞"
+      }
+    ]
+  },
+  {
+    "id": 142,
+    "title": "祝福",
+    "artist": "YOASOBI",
+    "videoId": "Yy4_Gd-sPF4",
+    "videoTitle": "【歌詞付き】祝福/YOASOBI【高音質】",
+    "channel": "Ne MUSIC",
+    "timingSource": "structure-estimate",
+    "confidence": "estimated",
+    "chorusStartTime": 60,
+    "previewStartTime": 27,
+    "duration": 195,
+    "lyricsMatched": "祝福 — YOASOBI",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "Yy4_Gd-sPF4",
+        "title": "【歌詞付き】祝福/YOASOBI【高音質】",
+        "channel": "Ne MUSIC",
+        "duration": 195,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "【歌詞付き】祝福/YOASOBI【高音質】"
+      }
+    ]
+  },
+  {
+    "id": 143,
+    "title": "空耳",
+    "artist": "ナナツカゼ",
+    "videoId": "ikXsVRR0GrM",
+    "videoTitle": "「空耳」 Soramimi( Lyrics+Vietsub)| Nanatsukaze",
+    "channel": "We Stolen and Vietsub",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "medium",
+    "chorusStartTime": 36,
+    "previewStartTime": 13,
+    "duration": 163,
+    "lyricsMatched": "空耳 — ナナツカゼ",
+    "candidateCount": 14,
+    "candidates": [
+      {
+        "videoId": "ikXsVRR0GrM",
+        "title": "「空耳」 Soramimi( Lyrics+Vietsub)| Nanatsukaze",
+        "channel": "We Stolen and Vietsub",
+        "duration": 163,
+        "score": 94,
+        "embeddable": true,
+        "oembedTitle": "「空耳」 Soramimi( Lyrics+Vietsub)| Nanatsukaze"
+      }
+    ]
+  },
+  {
+    "id": 144,
+    "title": "May Cat",
+    "artist": "ナナツカゼ",
+    "videoId": "7nZeOkT3F5s",
+    "videoTitle": "ナナツカゼ - 五月猫 ピアノ(May Cat - Nanatsukaze piano)",
+    "channel": "Shui_piano",
+    "timingSource": "structure-estimate",
+    "confidence": "estimated",
+    "chorusStartTime": 66,
+    "previewStartTime": 30,
+    "duration": 213,
+    "lyricsMatched": "五月猫 — ナナツカゼ",
+    "candidateCount": 13,
+    "candidates": [
+      {
+        "videoId": "7nZeOkT3F5s",
+        "title": "ナナツカゼ - 五月猫 ピアノ(May Cat - Nanatsukaze piano)",
+        "channel": "Shui_piano",
+        "duration": 213,
+        "score": 74,
+        "embeddable": true,
+        "oembedTitle": "ナナツカゼ - 五月猫 ピアノ(May Cat - Nanatsukaze piano)"
+      }
+    ]
+  },
+  {
+    "id": 145,
+    "title": "Dream Gravity",
+    "artist": "ナナツカゼ",
+    "videoId": "GM-baQgVQ9A",
+    "videoTitle": "Nanatsukaze (PIKASONIC & nakotanmaru) - Dream Gravity / 夢重力  [lyrics Romaji & English]",
+    "channel": "SHiROiBARA",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 41,
+    "previewStartTime": 21,
+    "duration": 183,
+    "lyricsMatched": "夢重力 — ナナツカゼ / PIKASONIC / なこたんまる",
+    "candidateCount": 16,
+    "candidates": [
+      {
+        "videoId": "GM-baQgVQ9A",
+        "title": "Nanatsukaze (PIKASONIC & nakotanmaru) - Dream Gravity / 夢重力  [lyrics Romaji & English]",
+        "channel": "SHiROiBARA",
+        "duration": 183,
+        "score": 94,
+        "embeddable": true,
+        "oembedTitle": "Nanatsukaze (PIKASONIC & nakotanmaru) - Dream Gravity / 夢重力  [lyrics Romaji & English]"
+      }
+    ]
+  },
+  {
+    "id": 146,
+    "title": "言って",
+    "artist": "ヨルシカ",
+    "videoId": "upluxXA0xWM",
+    "videoTitle": "Yorushika ヨルシカ - Itte  / 言って。[Video Lyrics]",
+    "channel": "TRPH Music",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "medium",
+    "chorusStartTime": 82,
+    "previewStartTime": 61,
+    "duration": 244,
+    "lyricsMatched": "言って。 — ヨルシカ",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "upluxXA0xWM",
+        "title": "Yorushika ヨルシカ - Itte  / 言って。[Video Lyrics]",
+        "channel": "TRPH Music",
+        "duration": 244,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "Yorushika ヨルシカ - Itte  / 言って。[Video Lyrics]"
+      }
+    ]
+  },
+  {
+    "id": 147,
+    "title": "春泥棒",
+    "artist": "ヨルシカ",
+    "videoId": "X6zDxsWhPlQ",
+    "videoTitle": "ヨルシカ - 春泥棒(Spring Thief)【 | Romaji | 中文 | Japanese | English |】Lyric",
+    "channel": "X Music List",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "medium",
+    "chorusStartTime": 50,
+    "previewStartTime": 27,
+    "duration": 289,
+    "lyricsMatched": "春泥棒 — ヨルシカ",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "X6zDxsWhPlQ",
+        "title": "ヨルシカ - 春泥棒(Spring Thief)【 | Romaji | 中文 | Japanese | English |】Lyric",
+        "channel": "X Music List",
+        "duration": 289,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "ヨルシカ - 春泥棒(Spring Thief)【 | Romaji | 中文 | Japanese | English |】Lyric"
+      }
+    ]
+  },
+  {
+    "id": 148,
+    "title": "Clear Morning",
+    "artist": "小倉唯",
+    "videoId": "kG-wiW2hgWo",
+    "videoTitle": "【Lyrics】小倉 唯 - Clear morning",
+    "channel": "SoqIMAGY Lyrics",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 47,
+    "previewStartTime": 23,
+    "duration": 275,
+    "lyricsMatched": "Clear Morning — 小倉唯",
+    "candidateCount": 17,
+    "candidates": [
+      {
+        "videoId": "kG-wiW2hgWo",
+        "title": "【Lyrics】小倉 唯 - Clear morning",
+        "channel": "SoqIMAGY Lyrics",
+        "duration": 275,
+        "score": 112,
+        "embeddable": true,
+        "oembedTitle": "【Lyrics】小倉 唯 - Clear morning"
+      }
+    ]
+  },
+  {
+    "id": 149,
+    "title": "無重力で(ね!)",
+    "artist": "惑世いと",
+    "videoId": "UmSQgsqDb5g",
+    "videoTitle": "無重力で（ね！）- 惑世いと (Music Video)",
+    "channel": "惑世いと - wakuse ito",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "medium",
+    "chorusStartTime": 44,
+    "previewStartTime": 24,
+    "duration": 194,
+    "lyricsMatched": "無重力で（ね！） — 惑世いと / 可ラッカ",
+    "candidateCount": 16,
+    "candidates": [
+      {
+        "videoId": "UmSQgsqDb5g",
+        "title": "無重力で（ね！）- 惑世いと (Music Video)",
+        "channel": "惑世いと - wakuse ito",
+        "duration": 194,
+        "score": 70,
+        "embeddable": true,
+        "oembedTitle": "無重力で（ね！）- 惑世いと (Music Video)"
+      }
+    ]
+  },
+  {
+    "id": 150,
+    "title": "Deserve",
+    "artist": "BABYMONSTER",
+    "videoId": "ptnp-OFR82w",
+    "videoTitle": "BABYMONSTER 'DESERVE' Official Easy Lyrics",
+    "channel": "K<mi_Love_Kpop",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 47,
+    "previewStartTime": 25,
+    "duration": 190,
+    "lyricsMatched": "DESERVE — BABYMONSTER",
+    "candidateCount": 20,
+    "candidates": [
+      {
+        "videoId": "ptnp-OFR82w",
+        "title": "BABYMONSTER 'DESERVE' Official Easy Lyrics",
+        "channel": "K<mi_Love_Kpop",
+        "duration": 190,
+        "score": 126,
+        "embeddable": true,
+        "oembedTitle": "BABYMONSTER 'DESERVE' Official Easy Lyrics"
+      }
+    ]
+  },
+  {
+    "id": 151,
+    "title": "Pink Venom",
+    "artist": "BLACKPINK",
+    "videoId": "wcEIo-PE9Ho",
+    "videoTitle": "BLACKPINK - Pink Venom (Lyrics)",
+    "channel": "7clouds",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 59,
+    "previewStartTime": 39,
+    "duration": 187,
+    "lyricsMatched": "Pink Venom — BLACKPINK",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "wcEIo-PE9Ho",
+        "title": "BLACKPINK - Pink Venom (Lyrics)",
+        "channel": "7clouds",
+        "duration": 187,
+        "score": 112,
+        "embeddable": true,
+        "oembedTitle": "BLACKPINK - Pink Venom (Lyrics)"
+      }
+    ]
+  },
+  {
+    "id": 152,
+    "title": "Dear my crazy soulmate",
+    "artist": "IU",
+    "videoId": "0y8rQyn8mIA",
+    "videoTitle": "IU 'Dear my crazy soulmate' Lyrics (아이유 Dear my crazy soulmate 가사) [Color Coded Han_Rom_Eng]",
+    "channel": "ShadowByYoongi",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 51,
+    "previewStartTime": 29,
+    "duration": 159,
+    "lyricsMatched": "Dear my crazy soulmate — IU",
+    "candidateCount": 19,
+    "candidates": [
+      {
+        "videoId": "0y8rQyn8mIA",
+        "title": "IU 'Dear my crazy soulmate' Lyrics (아이유 Dear my crazy soulmate 가사) [Color Coded Han_Rom_Eng]",
+        "channel": "ShadowByYoongi",
+        "duration": 159,
+        "score": 112,
+        "embeddable": true,
+        "oembedTitle": "IU 'Dear my crazy soulmate' Lyrics (아이유 Dear my crazy soulmate 가사) [Color Coded Han_Rom_Eng]"
+      }
+    ]
+  }
+]
