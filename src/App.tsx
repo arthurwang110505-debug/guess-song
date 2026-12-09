@@ -9,7 +9,6 @@ import {
   Menu,
   RotateCcw,
   Sparkles,
-  Trophy,
   X,
 } from "lucide-react";
 import { HomeScreen } from "@/components/HomeScreen";
@@ -107,7 +106,7 @@ export default function App() {
       score: 0,
       streak: 0,
       bestStreak: 0,
-      kind: isChallenge ? "challenge" : "classic",
+      kind: isChallenge ? "challenge" : "party",
     });
     setNewBest(false);
     setIndex(0);
@@ -128,16 +127,22 @@ export default function App() {
       streak: nextStreak,
       bestStreak: Math.max(session.bestStreak, nextStreak),
     });
-    setProgress((current) => ({
-      ...current,
-      playedIds: current.playedIds.includes(record.songId)
-        ? current.playedIds
-        : [...current.playedIds, record.songId],
-      totalScore: current.totalScore + record.points,
-      correct: current.correct + (record.correct ? 1 : 0),
-      revealed: current.revealed + (record.correct ? 0 : 1),
-      bestStreak: Math.max(current.bestStreak, nextStreak),
-    }));
+    setProgress((current) => {
+      const next = {
+        ...current,
+        playedIds: current.playedIds.includes(record.songId)
+          ? current.playedIds
+          : [...current.playedIds, record.songId],
+      };
+      if (session.kind === "party") return next;
+      return {
+        ...next,
+        totalScore: current.totalScore + record.points,
+        correct: current.correct + (record.correct ? 1 : 0),
+        revealed: current.revealed + (record.correct ? 0 : 1),
+        bestStreak: Math.max(current.bestStreak, nextStreak),
+      };
+    });
   };
 
   const handleNext = () => {
@@ -273,10 +278,6 @@ export default function App() {
             </nav>
 
             <div className="flex items-center gap-2">
-              <span className="hidden items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.03] px-3 py-2 font-mono text-[11px] font-semibold text-white/55 sm:inline-flex">
-                <Trophy className="h-3.5 w-3.5 text-acid" />
-                {progress.totalScore.toLocaleString()}
-              </span>
               <button
                 type="button"
                 onClick={start}
@@ -355,8 +356,6 @@ export default function App() {
                 onStart={start}
                 onOpenLibrary={() => openScreen("library")}
                 playedCount={progress.playedIds.length}
-                bestStreak={progress.bestStreak}
-                totalScore={progress.totalScore}
                 onResetProgress={resetProgress}
               />
             )}

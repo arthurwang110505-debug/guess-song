@@ -258,8 +258,8 @@ export function YouTubeStage({
                 ))}
               </div>
               <div>
-                <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-white/55">
-                  Audio only · Video hidden
+                <p className="text-sm font-bold tracking-wide text-acid">
+                  畫面已模糊 · 大家一起聽
                 </p>
                 <h2 className="mt-2 font-display text-2xl font-black text-cream sm:text-3xl">
                   這是哪一首歌？
@@ -273,10 +273,10 @@ export function YouTubeStage({
         <div className="pointer-events-none absolute inset-x-0 top-0 flex items-start justify-between p-4 sm:p-5">
           <span className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-black/45 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.18em] text-white/75 backdrop-blur-md">
             <ScanEye className="h-3.5 w-3.5 text-punch" />
-            {revealed ? "Revealed" : "Blurred · 18px"}
+            {revealed ? "答案已揭曉" : "盲聽中 · 畫面已模糊"}
           </span>
           <span className="rounded-full border border-white/15 bg-black/45 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.18em] text-white/70 backdrop-blur-md">
-            {revealed ? "Chorus unlocked" : `Preview · ${formatTime(song.previewStartTime)}`}
+            {revealed ? "副歌播放中" : `前奏 · ${formatTime(song.previewStartTime)}`}
           </span>
         </div>
 
@@ -290,7 +290,7 @@ export function YouTubeStage({
               className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/95 via-black/65 to-transparent p-5 pt-20 sm:p-6 sm:pt-24"
             >
               <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-acid">
-                Now playing · chorus
+                副歌播放中
               </p>
               <h2 className="mt-1.5 font-display text-2xl font-black leading-tight text-white sm:text-4xl">
                 {song.title}

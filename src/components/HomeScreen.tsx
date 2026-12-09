@@ -6,7 +6,6 @@ import {
   Check,
   Disc3,
   Eye,
-  Flame,
   Headphones,
   Library,
   Play,
@@ -25,8 +24,6 @@ interface HomeScreenProps {
   onStart: () => void;
   onOpenLibrary: () => void;
   playedCount: number;
-  bestStreak: number;
-  totalScore: number;
   onResetProgress: () => void;
 }
 
@@ -51,8 +48,6 @@ export function HomeScreen({
   onStart,
   onOpenLibrary,
   playedCount,
-  bestStreak,
-  totalScore,
   onResetProgress,
 }: HomeScreenProps) {
   const counts = languageCounts(SONGS);
@@ -104,8 +99,7 @@ export function HomeScreen({
             </h1>
 
             <p className="mt-7 max-w-lg text-[15px] leading-relaxed text-white/58 sm:text-base">
-              152 首歌，5 種語言。螢幕被 18px 模糊蓋住，只留下聲音——
-              你能在副歌揭曉前，認出這是哪一首歌嗎？
+              152 首歌，5 種語言。全班一起聽前奏、舉手搶答；主持人揭曉答案，分數寫在黑板上。
             </p>
 
             <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
@@ -115,7 +109,7 @@ export function HomeScreen({
                 className="group inline-flex items-center justify-center gap-3 rounded-full bg-acid px-7 py-4 text-[15px] font-bold text-ink shadow-[0_14px_45px_-12px_rgba(233,180,76,0.65)] transition hover:-translate-y-0.5 hover:bg-[#f2c96e] active:translate-y-0"
               >
                 <Play className="h-5 w-5 fill-ink" />
-                開始今晚的派對
+                開始班級猜歌
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
               </button>
               <button
@@ -250,15 +244,15 @@ export function HomeScreen({
               你的派對配方。
             </h2>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-white/50">
-              選擇想聽的語言與回合長度。設定會自動存進瀏覽器，下次回來直接續攤。
+              選擇歌單和每題倒數，接上投影與教室喇叭就能開始。分數由主持人記在黑板，不需要大家拿手機。
             </p>
-            <div className="mt-8 hidden items-center gap-3 lg:flex">
-              <span className="flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/[0.03] text-acid">
-                <Flame className="h-5 w-5" />
+            <div className="mt-8 hidden max-w-md items-start gap-3 rounded-2xl border border-acid/20 bg-acid/[0.06] p-4 lg:flex">
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-acid/10 text-acid">
+                <Headphones className="h-5 w-5" />
               </span>
-              <div className="text-xs text-white/40">
-                <p>最高連猜 <span className="font-semibold text-cream">{bestStreak}</span> 首</p>
-                <p className="mt-0.5">累積 <span className="font-semibold text-cream">{totalScore.toLocaleString()}</span> 分 · 已抽過 {playedCount}/152</p>
+              <div className="text-sm leading-relaxed text-white/65">
+                <p className="font-bold text-cream">不用拿手機，也不用登入</p>
+                <p className="mt-1 text-xs text-white/45">同一個投影畫面出題，全班舉手搶答；主持人負責揭曉與黑板計分。</p>
               </div>
             </div>
           </div>
@@ -269,7 +263,7 @@ export function HomeScreen({
                 <span className="h-2 w-2 rounded-full bg-acid" />
                 <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-white/45">Deck settings</span>
               </div>
-              <span className="rounded-full border border-white/10 px-2.5 py-1 text-[10px] font-medium text-white/40">自動儲存</span>
+              <span className="rounded-full border border-white/10 px-2.5 py-1 text-[10px] font-medium text-white/40">設定存在這台電腦</span>
             </div>
 
             <div className="mt-6">
@@ -381,7 +375,7 @@ export function HomeScreen({
             </div>
             {playedCount > 0 && (
               <div className="mt-4 flex items-center justify-between rounded-xl border border-white/8 bg-white/[0.02] px-3 py-2.5">
-                <p className="text-[10px] text-white/35">已抽過 {playedCount} 首，下一局會從剩下的歌出題。</p>
+                <p className="text-[10px] text-white/35">這台電腦已播過 {playedCount} 首；下一輪會優先抽未播歌曲。</p>
                 <button
                   type="button"
                   onClick={onResetProgress}
@@ -403,7 +397,7 @@ export function HomeScreen({
             <h2 className="mt-3 font-display text-3xl font-black text-cream sm:text-4xl">只靠耳朵，玩完一整局。</h2>
           </div>
           <p className="max-w-sm text-xs leading-relaxed text-white/35">
-            YouTube 播放器在畫面底層播放；我們只用 CSS 模糊影像，不影響音訊。揭曉時一鍵跳進副歌。
+            主持人用電腦操作投影，大家聽歌舉手；揭曉時會跳到副歌，現場分數由主持人記在黑板。
           </p>
         </div>
 
@@ -428,8 +422,8 @@ export function HomeScreen({
             {
               number: "03",
               icon: Trophy,
-              title: "越快，分數越高",
-              body: "聽出答案就按 REVEAL，自己回答有沒有猜中——剩餘秒數越多、連勝越長，分數越高。全曲庫挑戰不計分，完成度就是成績。",
+              title: "舉手搶答，黑板計分",
+              body: "主持人揭曉歌名與歌手，再依班上的規則記分。網站不會要求個人評分，也不會和黑板分數混在一起。",
               tint: "from-violet/15",
               iconColor: "text-violet",
             },
