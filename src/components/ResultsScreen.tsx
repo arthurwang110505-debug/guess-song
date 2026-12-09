@@ -42,22 +42,22 @@ export function ResultsScreen({ session, allSongs, isNewBest, onReplay, onHome, 
   const languageSpread = new Set(answerSongs.map((song) => song.languageCode)).size;
   const minutesPlayed = Math.round(answerSongs.reduce((sum, song) => sum + song.duration, 0) / 60);
   const verdict = isParty
-    ? { title: "這輪派對完成！", note: "大家舉手搶答的分數，由主持人記在黑板上。" }
+    ? { title: "計分方式", note: "分數依主持人記錄在黑板上的結果為準。" }
     : isChallenge
       ? completedPct >= 100
-        ? { title: "全曲庫制霸", note: "整批唱片都聽過一輪了。" }
+        ? { title: "全曲庫挑戰已完成", note: "所有歌曲都已播放。" }
         : completedPct >= 50
-          ? { title: "挑戰過半", note: "這批唱片已經聽過一大半。" }
+          ? { title: "已完成過半", note: "本次挑戰已完成一半以上。" }
           : completedPct >= 15
-            ? { title: "挑戰有成", note: "完成幾首算幾首，隨時可以再來一輪。" }
-            : { title: "開了個頭", note: "先歇口氣，下次再戰這批唱片。" }
+            ? { title: "已完成部分歌曲", note: "可以返回首頁開始新一輪。" }
+            : { title: "挑戰已結束", note: "下次可以從其他歌曲開始。" }
       : accuracy >= 90
-        ? { title: "絕對音感級派對動物", note: "副歌才剛下，你已經寫完答案。" }
+        ? { title: "答對率很高", note: "本輪大多數歌曲都猜對了。" }
         : accuracy >= 70
-          ? { title: "今晚的派對 MVP", note: "耳朵很利，歌單很對你的胃口。" }
+          ? { title: "答對率不錯", note: "本輪猜對了不少歌曲。" }
           : accuracy >= 40
-            ? { title: "副歌偵探養成中", note: "再多聽幾輪，你會開始預判前奏。" }
-            : { title: "明天再戰一局", note: "至少畫面已經不再模糊了，對吧？" };
+            ? { title: "本輪已完成", note: "可以再玩一輪熟悉歌曲。" }
+            : { title: "本輪已結束", note: "再試一輪看看。" };
   const resultPercent = isParty || isChallenge ? completedPct : accuracy;
 
   return (
@@ -75,34 +75,34 @@ export function ResultsScreen({ session, allSongs, isNewBest, onReplay, onHome, 
           <div>
             <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.22em] text-white/45">
               <Sparkles className="h-3 w-3 text-acid" />
-              {isParty ? "班級派對結束" : isChallenge ? "Challenge settled" : "Session complete"}
+              {isParty ? "班級猜歌" : isChallenge ? "全曲庫挑戰" : "猜歌結果"}
             </div>
             <h1 className="mt-4 font-display text-4xl font-black leading-[1.1] text-cream sm:text-5xl">
               {isParty ? (
                 <>
-                  這輪猜歌，
+                  班級猜歌，
                   <br />
-                  <span className="text-acid">大家辛苦了！</span>
+                  <span className="text-acid">本輪完成</span>
                 </>
               ) : isChallenge ? (
                 completedPct >= 100 ? (
                   <>
-                    這批唱片，
+                    全曲庫挑戰，
                     <br />
-                    <span className="text-acid">全部聽完。</span>
+                    <span className="text-acid">已完成</span>
                   </>
                 ) : (
                   <>
-                    挑戰先到這，
+                    全曲庫挑戰，
                     <br />
-                    <span className="text-acid">下次繼續。</span>
+                    <span className="text-acid">本次結束</span>
                   </>
                 )
               ) : (
                 <>
-                  今晚的耳朵，
+                  猜歌遊戲，
                   <br />
-                  <span className="text-acid">很可以。</span>
+                  <span className="text-acid">本輪完成</span>
                 </>
               )}
             </h1>
@@ -136,7 +136,7 @@ export function ResultsScreen({ session, allSongs, isNewBest, onReplay, onHome, 
                 {resultPercent}%
               </span>
               <span className="mt-0.5 text-[9px] uppercase tracking-[0.18em] text-white/35">
-                {isParty ? "已揭曉" : isChallenge ? "completed" : "accuracy"}
+                {isParty ? "已揭曉" : isChallenge ? "完成進度" : "答對率"}
               </span>
             </div>
           </div>

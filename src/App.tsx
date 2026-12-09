@@ -413,7 +413,7 @@ export default function App() {
                 <span className="rounded-full bg-white/8 px-2 py-0.5 text-[8px] font-semibold uppercase tracking-wider text-white/40">Beta</span>
               </div>
               <p className="mt-3 max-w-xs text-[11px] leading-relaxed text-white/35">
-                一個不需要登入、沒有後端的猜歌派對。152 首歌，5 種語言，一次只想讓你靠耳朵贏一局。
+                適合班級活動的猜歌遊戲。共收錄 152 首歌曲、5 種語言，由主持人操作播放與揭曉。
               </p>
               <p className="mt-4 flex items-center gap-1.5 text-[10px] text-white/20">
                 <RotateCcw className="h-3 w-3" /> 設定與進度儲存在此瀏覽器
