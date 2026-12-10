@@ -1507,5 +1507,75 @@
         "oembedTitle": "CORTIS (코르티스) 'GO!' Official MV"
       }
     ]
+  },
+  {
+    "id": 46,
+    "title": "達拉崩吧",
+    "artist": "ilem",
+    "language": "Mandarin",
+    "languageLabel": "中文",
+    "languageCode": "中",
+    "genre": "C-POP",
+    "youtubeVideoId": "RRss5tRfkck",
+    "youtubeUrl": "https://www.youtube.com/watch?v=RRss5tRfkck",
+    "previewStartTime": 20,
+    "chorusStartTime": 42,
+    "status": "verified",
+    "duration": 208,
+    "videoTitle": "【洛天依，言和】 原创《达拉崩吧》——ilem",
+    "channel": "洛天依·言和·乐正绫 bilibili二次元原创曲",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "lyricsApi": "netease",
+    "lyricsMatched": "达拉崩吧 — ilem / 洛天依Official / 言和",
+    "candidateCount": 1,
+    "originalVocalists": [
+      "洛天依",
+      "言和"
+    ],
+    "candidates": [
+      {
+        "videoId": "RRss5tRfkck",
+        "title": "【洛天依，言和】 原创《达拉崩吧》——ilem",
+        "channel": "洛天依·言和·乐正绫 bilibili二次元原创曲",
+        "duration": 208,
+        "score": 48,
+        "embeddable": true,
+        "oembedTitle": "【洛天依，言和】 原创《达拉崩吧》——ilem"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "title": "江南",
+    "artist": "林俊傑",
+    "language": "Mandarin",
+    "languageLabel": "中文",
+    "languageCode": "中",
+    "genre": "C-POP",
+    "youtubeVideoId": "G97_rOdHcnY",
+    "youtubeUrl": "https://www.youtube.com/watch?v=G97_rOdHcnY",
+    "previewStartTime": 61,
+    "chorusStartTime": 84,
+    "status": "verified",
+    "duration": 264,
+    "videoTitle": "林俊傑 JJ Lin【江南 River South】官方完整版 MV",
+    "channel": "太合音樂 Taihe Music-精選",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "lyricsApi": "lrclib",
+    "lyricsMatched": "江南 — 林俊傑",
+    "candidateCount": 1,
+    "candidates": [
+      {
+        "videoId": "G97_rOdHcnY",
+        "title": "林俊傑 JJ Lin【江南 River South】官方完整版 MV",
+        "channel": "太合音樂 Taihe Music-精選",
+        "duration": 264,
+        "score": 103,
+        "embeddable": true,
+        "oembedTitle": "林俊傑 JJ Lin【江南 River South】官方完整版 MV"
+      }
+    ]
   }
 ]

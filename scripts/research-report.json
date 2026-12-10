@@ -1196,5 +1196,59 @@
         "oembedTitle": "CORTIS (코르티스) 'GO!' Official MV"
       }
     ]
+  },
+  {
+    "id": 46,
+    "lang": "中",
+    "title": "達拉崩吧",
+    "artist": "ilem",
+    "videoId": "RRss5tRfkck",
+    "videoTitle": "【洛天依，言和】 原创《达拉崩吧》——ilem",
+    "channel": "洛天依·言和·乐正绫 bilibili二次元原创曲",
+    "timingSource": "netease-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 42,
+    "previewStartTime": 20,
+    "duration": 208,
+    "lyricsMatched": "达拉崩吧 — ilem / 洛天依Official / 言和",
+    "candidateCount": 1,
+    "candidates": [
+      {
+        "videoId": "RRss5tRfkck",
+        "title": "【洛天依，言和】 原创《达拉崩吧》——ilem",
+        "channel": "洛天依·言和·乐正绫 bilibili二次元原创曲",
+        "duration": 208,
+        "score": 48,
+        "embeddable": true,
+        "oembedTitle": "【洛天依，言和】 原创《达拉崩吧》——ilem"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "lang": "中",
+    "title": "江南",
+    "artist": "林俊傑",
+    "videoId": "G97_rOdHcnY",
+    "videoTitle": "林俊傑 JJ Lin【江南 River South】官方完整版 MV",
+    "channel": "太合音樂 Taihe Music-精選",
+    "timingSource": "lrclib-synced-lyrics",
+    "confidence": "high",
+    "chorusStartTime": 84,
+    "previewStartTime": 61,
+    "duration": 264,
+    "lyricsMatched": "江南 — 林俊傑",
+    "candidateCount": 1,
+    "candidates": [
+      {
+        "videoId": "G97_rOdHcnY",
+        "title": "林俊傑 JJ Lin【江南 River South】官方完整版 MV",
+        "channel": "太合音樂 Taihe Music-精選",
+        "duration": 264,
+        "score": 103,
+        "embeddable": true,
+        "oembedTitle": "林俊傑 JJ Lin【江南 River South】官方完整版 MV"
+      }
+    ]
   }
 ]
