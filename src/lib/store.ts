@@ -40,6 +40,7 @@ export const DEFAULT_PROGRESS: GameProgress = {
 const SETTINGS_KEY = "songparty.settings.v1";
 const PROGRESS_KEY = "songparty.progress.v1";
 const OVERRIDES_KEY = "songparty.video-overrides.v1";
+const EXCLUDED_SONGS_KEY = "songparty.excluded-songs.v1";
 
 function read<T>(key: string, fallback: T): T {
   if (typeof window === "undefined") return fallback;
@@ -104,6 +105,23 @@ export function loadOverrides(): Record<string, VideoOverride> {
 
 export function saveOverrides(overrides: Record<string, VideoOverride>) {
   write(OVERRIDES_KEY, overrides);
+}
+
+export function loadExcludedSongIds(): number[] {
+  if (typeof window === "undefined") return [];
+  try {
+    const raw = window.localStorage.getItem(EXCLUDED_SONGS_KEY);
+    if (!raw) return [];
+    const parsed: unknown = JSON.parse(raw);
+    if (!Array.isArray(parsed)) return [];
+    return [...new Set(parsed.filter((id): id is number => Number.isInteger(id)))];
+  } catch {
+    return [];
+  }
+}
+
+export function saveExcludedSongIds(ids: number[]) {
+  write(EXCLUDED_SONGS_KEY, [...new Set(ids)]);
 }
 
 /** Merge locally verified replacement videos into the researched database. */
@@ -188,17 +206,24 @@ export interface StartGameResult {
 }
 
 /**
- * Picks only songs that haven't been used yet. Once every song in the selected
- * language set has been played, that language's history is reset.
+ * Picks only enabled songs that haven't been used yet. Once every enabled song
+ * in the selected language set has been played, that language's history resets.
  */
 export function startGame(
   songs: Song[],
   settings: Settings,
   progress: GameProgress,
-  options?: { includeAll?: boolean }
+  options?: { includeAll?: boolean; excludedIds?: number[] }
 ): StartGameResult {
   const languages = settings.languages.length ? settings.languages : LANGUAGE_CODES;
-  const filtered = songs.filter((song) => languages.includes(song.languageCode));
+  const excluded = new Set(options?.excludedIds ?? []);
+  const filtered = songs.filter(
+    (song) => languages.includes(song.languageCode) && !excluded.has(song.id)
+  );
+  if (!filtered.length) {
+    return { sessionSongs: [], progress, poolExhausted: false };
+  }
+
   const played = new Set(progress.playedIds);
   // 全曲庫挑戰：忽略聽過紀錄，把整批歌單完整交出來。
   let pool = options?.includeAll
