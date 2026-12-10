@@ -118,7 +118,7 @@ export function LibraryScreen({
       <div className="mt-6 flex flex-wrap items-end justify-between gap-5">
         <div>
           <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.22em] text-white/45">
-            <Database className="h-3 w-3 text-acid" /> 152-track database
+            <Database className="h-3 w-3 text-acid" /> {songs.length}-track database
           </div>
           <h1 className="mt-4 font-display text-4xl font-black leading-tight text-cream sm:text-5xl">
             歌曲資料庫
@@ -238,6 +238,9 @@ export function LibraryScreen({
                   {original && <span className="shrink-0 rounded bg-punch/15 px-1 py-0.5 text-[8px] font-semibold text-punch">本機已替換</span>}
                 </div>
                 <p className="truncate text-[10px] text-white/35">{song.artist} · {song.languageLabel}</p>
+                {song.originalVocalists?.length ? (
+                  <p className="mt-0.5 truncate text-[9px] text-acid/45">原唱：{song.originalVocalists.join("、")}</p>
+                ) : null}
               </div>
 
               <div className="col-span-3 min-w-0 sm:col-span-1">
@@ -424,7 +427,7 @@ export function LibraryScreen({
               </div>
               <p className="mt-3 flex items-start gap-1.5 text-[9px] leading-relaxed text-white/25">
                 <Info className="mt-0.5 h-3 w-3 shrink-0" />
-                替代影片只會存在這台裝置的 LocalStorage，不會修改專案內的 152 首原始研究資料。時間軸仍沿用原研究結果；若替代版本長度不同，可在遊戲中直接對照副歌。
+                替代影片只會存在這台裝置的 LocalStorage，不會修改專案內的原始歌單與研究資料。時間軸仍沿用原研究結果；若替代版本長度不同，可在遊戲中直接對照副歌。
               </p>
             </motion.div>
           </motion.div>

@@ -14,6 +14,7 @@ export interface Song {
   id: number;
   title: string;
   artist: string;
+  originalVocalists?: string[];
   language: string;
   languageLabel: string;
   languageCode: LanguageCode;

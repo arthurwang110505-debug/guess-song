@@ -1,8 +1,8 @@
 # Song Party 唱猜派對
 
-一個為班級派對設計的 **152 首歌曲盲聽猜歌網站**。主持人用電腦連接投影與教室喇叭，全班一起聽歌、舉手搶答；答案揭曉後由主持人把分數寫在黑板上。沒有後端、不需要登入，也不需要玩家拿手機。
+一個為班級派對設計的 **45 首歌曲盲聽猜歌網站**。主持人用電腦連接投影與教室喇叭，全班一起聽歌、舉手搶答；答案揭曉後由主持人把分數寫在黑板上。沒有後端、不需要登入，也不需要玩家拿手機。
 
-畫面用 **18px CSS blur** 蓋住 YouTube 播放器（音訊照常播放）。主持人按下「揭曉答案」後，播放器會跳到副歌並解除模糊，顯示歌名與歌手；按「下一首」繼續。遊戲提供 10／20 題班級派對，以及 **全曲庫挑戰（預設 152 首）**。歌曲資料庫可勾選「不出題」，被排除的歌曲不會加入任何新遊戲。標準派對模式不做個人評分或網站計分，避免與黑板分數混淆；遊戲畫面支援全螢幕投影。
+畫面用 **18px CSS blur** 蓋住 YouTube 播放器（音訊照常播放）。主持人按下「揭曉答案」後，播放器會跳到副歌並解除模糊，顯示歌名與歌手；按「下一首」繼續。遊戲提供 10／20 題班級派對，以及 **全曲庫挑戰（預設 45 首）**。歌曲資料庫可勾選「不出題」，被排除的歌曲不會加入任何新遊戲。標準派對模式不做個人評分或網站計分，避免與黑板分數混淆；遊戲畫面支援全螢幕投影。
 
 ---
 
@@ -17,11 +17,11 @@ npm run build     # production build，輸出 dist/
 npm run preview   # 預覽 production build
 ```
 
-`npm run build` 使用 `vite-plugin-singlefile`，會把所有 CSS/JS（含 152 首資料）內嵌成單一 `dist/index.html`。直接把這個檔案放到任何靜態伺服器即可；YouTube IFrame API 與 Google Fonts 仍需要網路。
+`npm run build` 使用 `vite-plugin-singlefile`，會把所有 CSS/JS（含 45 首資料）內嵌成單一 `dist/index.html`。直接把這個檔案放到任何靜態伺服器即可；YouTube IFrame API 與 Google Fonts 仍需要網路。
 
 ### 操作
 
-- 首頁選擇語言、回合長度（10 題／20 題／全曲庫挑戰）與倒數（20／30／45 秒或無限）；全曲庫預設 152 首。
+- 首頁選擇語言、回合長度（10 題／20 題／全曲庫挑戰）與倒數（20／30／45 秒或無限）；全曲庫預設收錄的 45 首。
 - 到歌曲資料庫勾選每首歌旁的「不出題」，可排除不適合班級播放的歌曲；勾選狀態存在這台電腦。
 - 盲聽後由主持人按「揭曉答案」（快捷鍵 `R`）跳到副歌；倒數結束也會自動揭曉。
 - **班級派對（10／20 題）**：全班舉手搶答，主持人依現場規則把分數寫在黑板上；網站不要求自我評分、不顯示個人得分。
@@ -40,46 +40,44 @@ npm run preview   # 預覽 production build
 
 ## 歌曲資料
 
-- 資料檔：`src/data/songs.json`
-- 共 **152 首、152 個不重複的真實 YouTube Video ID**
-- 語言分布：中文 87、台語 2、英文 46、日文 14、韓文 3
+- 歌單來源：`scripts/song-list.json`（順序、語言碼、歌名、歌手）；資料檔：`src/data/songs.json`
+- 共 **45 首、45 個不重複的 YouTube Video ID**
+- **ID #6：最後一班車 — PPlin**（依清單中的 ID 指定）
+- 語言分布：中文 11、台語 1、英文 11、日文 11、韓文 11
 - 每筆資料欄位（另有研究輔助欄位）：
 
 ```json
 {
   "id": 1,
-  "title": "牧羊座的浪漫",
-  "artist": "C.Y",
+  "title": "一萬公里外的你",
+  "artist": "Juice Boy",
   "language": "Mandarin",
   "languageLabel": "中文",
   "languageCode": "中",
-  "youtubeVideoId": "xlDw1Bv4VtY",
-  "youtubeUrl": "https://www.youtube.com/watch?v=xlDw1Bv4VtY",
-  "previewStartTime": 11,
-  "chorusStartTime": 31,
+  "genre": "C-POP",
+  "youtubeVideoId": "TNz8jlk3VsE",
+  "youtubeUrl": "https://www.youtube.com/watch?v=TNz8jlk3VsE",
+  "previewStartTime": 61,
+  "chorusStartTime": 85,
   "status": "verified",
-  "duration": 181,
-  "timingSource": "netease-synced-lyrics",
+  "duration": 254,
+  "timingSource": "lrclib-synced-lyrics",
   "confidence": "high",
   "candidates": []
 }
 ```
 
-`previewStartTime` 是副歌前的一段歌詞／前奏時間，`chorusStartTime` 是演算法定位到的副歌開始。時間以秒為單位。
+`previewStartTime` 是副歌前的一段歌詞／前奏時間，`chorusStartTime` 是副歌開始時間。時間以秒為單位；版本差異較大的歌曲會標示人工覆核。
 
 ### 副歌時間信心
 
 | 信心 | 數量 | 判定方式 |
 | --- | ---: | --- |
-| `high` | 143 | 同步歌詞中重複次數最多、歌詞量足夠的段落；取第一次出現位置 |
-| `medium` | 6 | 單行重複／跨版本等比例映射／人工依同步歌詞段落定位 |
-| `estimated` | 3 | 找不到正確歌手的同步歌詞，使用曲式比例估算並明確標記 |
+| `high` | 39 | 同步歌詞與已選影片的時間軸可直接比對 |
+| `medium` | 6 | 結構定位、時間軸版本差異或人工覆核；建議實際播放確認 |
+| `estimated` | 0 | 本批歌單沒有標為純曲式估算的資料 |
 
-3 首估算歌曲（皆可在資料庫看到「估算」標籤）：
-
-`#8 明信片 / PPlin`、`#139 Echoes of Longing / Mitsukiyo`、`#144 May Cat / ナナツカゼ`。
-
-> 這 3 首不是隨機亂數，而是依照歌曲總長套用「第一次副歌約落在 31%」的曲式規則；但沒有正確歌手的同步歌詞就無法保證精準，因此不標示為高信心。若你有更準確的時間，可直接修改 `songs.json`。
+所有 45 首都保留影片、候選及時間軸來源欄位。播放器版本／時長與歌詞來源差異較大的歌曲標示為中信心，不應把歌詞來源時間當成已在每個裝置實際播放測試。
 
 ---
 
@@ -107,9 +105,9 @@ npm run preview   # 預覽 production build
 
 ```bash
 # 分段執行（含進度快取，可重複執行）
-node scripts/research.mjs --from=1 --to=40
-node scripts/research.mjs --from=41 --to=80
-node scripts/research.mjs --from=81 --to=152
+node scripts/research.mjs --from=1 --to=15
+node scripts/research.mjs --from=16 --to=30
+node scripts/research.mjs --from=31 --to=45
 
 # 只重跑被標記為 estimated 的歌曲（會重新搜尋影片）
 node scripts/research.mjs --retry-estimated
@@ -125,27 +123,27 @@ node scripts/research.mjs --from=1 --to=0
 node scripts/validate.mjs
 ```
 
-目前驗證結果：**152 / 152 筆、152 個不重複 Video ID、0 錯誤**。最後一次交付前，已再對全部 152 個 Video ID 逐一呼叫 YouTube oEmbed，**152/152 通過、0 失敗**。時間軸來源：LRCLIB 94 首、網易雲 47 首、QQ 音樂 7 首；其餘 4 首為曲式估算（其中 #142 已人工改為中信心）。
+目前資料檢查結果：**45 / 45 筆符合 `scripts/song-list.json`、45 個不重複 Video ID、0 項結構錯誤**。`node scripts/validate.mjs` 驗證歌單順序、語言碼、歌名、歌手、必填欄位、時間範圍與 ID 唯一性；它不會即時呼叫 YouTube，因此不把結構驗證描述成每個影片都經本機播放測試。時間軸來源與人工覆核理由記錄在 `scripts/research-report.json`、`scripts/manual-overrides.json`。
 
 ### 人工覆核的 6 首
 
 | # | 歌曲 | 原因與處理 |
 | ---: | --- | --- |
-| 31 | 晴天 / 周杰倫 | 自動重複段落評分落在 pre-chorus；人工核對同步歌詞後，副歌「從前從前有個人愛你很久」改從 1:52 開始。 |
-| 69 | 我想見你一面 / 韋德 WADE | 自動比對抓到同歌手另一首歌《語音鈴聲》；改用官方 MV，副歌以網易雲同步歌詞計算。 |
-| 80 | 一半一半 / 黃子弘凡 | 歌單指定黃子弘凡演出，該曲公開版本多為節目演唱；改用含雙方掛名與歌詞字幕的版本，時間依同步歌詞映射。 |
-| 107 | Let Me Know / Jiandro / Salako | 自動結果是 edit 版；改用歌手官方 Topic 音源，時間由同步歌詞版本換算。 |
-| 142 | 祝福 / YOASOBI | 同步歌詞沒有完全相同的重複段落；人工依 A 段／B 段／副歌結構定位，副歌從 2:14 開始。 |
-| 144 | May Cat / ナナツカゼ | 自動結果是鋼琴翻奏；改用藝術家官方影片，時間改標為估算。 |
+| 4 | 晴天 / 周杰倫 | 沿用人工核對的同步歌詞段落，副歌「從前從前有個人愛你很久」從 1:52 開始。 |
+| 26 | 祝福 / YOASOBI | 同步歌詞沒有完全相同的重複段落；依 A 段／B 段／副歌結構定位，副歌從 2:14 開始。 |
+| 27 | アイドル (Idol) / YOASOBI | 依 LRCLIB 同步歌詞，採首段副歌約 0:55、預聽約 0:35；副歌段落非完全重複，標為中信心。 |
+| 31 | 紅蓮華 / LiSA | LRCLIB 長版條目有約 59 秒偏移，與所選官方 MUSIC CLIP 不同；按剪輯段落定位首副歌約 1:04，標為中信心。 |
+| 32 | 炎 / LiSA | 同步歌詞音源與官方 MUSIC CLIP 時長不同；按影片／音源長度比例映射首段副歌，標為中信心。 |
+| 43 | Bad / ATEEZ | LRCLIB 條目長 2:36、所選 MV 約 3:45，差異超出安全比例；採同步歌詞首副歌約 0:38，標為中信心，建議實際播放覆核。 |
 
 ---
 
 ## 遊戲與介面
 
-- **首頁**：班級派對設定、152 首歌統計、玩法說明與專輯縮圖拼貼。
+- **首頁**：班級派對設定、45 首歌統計、玩法說明與專輯縮圖拼貼。
 - **遊戲畫面**：適合投影的大字題號與倒數、18px blur、揭曉／下一首、全螢幕投影、音量與鍵盤快捷鍵。
 - **結算畫面**：派對模式顯示已揭曉題數與歌單；不呈現個人正確率或網站分數。
-- **歌曲資料庫**：搜尋 152 首歌、語言／信心篩選、勾選歌曲是否參與遊戲、影片與頻道、副歌時間、時間軸來源、YouTube 外連與本機替換影片。
+- **歌曲資料庫**：搜尋 45 首歌、語言／信心篩選、勾選歌曲是否參與遊戲、影片與頻道、副歌時間、時間軸來源、YouTube 外連與本機替換影片。
 - **研究說明**：從首頁導覽開啟，說明資料來源、過濾規則、信心分布與限制。
 
 ### 影片無法播放怎麼辦？
@@ -160,9 +158,11 @@ YouTube 的嵌入授權由權利人與地區決定，日後可能變更。網站
 | Key | 內容 |
 | --- | --- |
 | `songparty.settings.v1` | 語言、回合、倒數、音量 |
-| `songparty.progress.v1` | 抽歌紀錄與已完成局數；保留舊版分數欄位以相容既有瀏覽器資料 |
-| `songparty.video-overrides.v1` | 本機替換的 YouTube Video ID |
-| `songparty.excluded-songs.v1` | 已勾選「不出題」的歌曲 ID；不加入一般回合或全曲庫挑戰 |
+| `songparty.progress.v2` | 新歌單的抽歌紀錄與已完成局數；舊歌單的 ID 索引紀錄不沿用 |
+| `songparty.video-overrides.v2` | 本機替換的 YouTube Video ID（對應新歌單 ID） |
+| `songparty.excluded-songs.v2` | 已勾選「不出題」的歌曲 ID；不加入一般回合或全曲庫挑戰 |
+
+更換歌單後，抽歌紀錄、排除清單及本機影片替換改用 v2 key，避免舊歌曲清單的 ID 被套用到不同歌曲；遊戲設定仍沿用原 key。
 
 ---
 
@@ -176,19 +176,20 @@ src/
 │   ├── GameScreen.tsx       # 模糊播放、倒數、揭曉／下一首與全螢幕投影
 │   ├── YouTubeStage.tsx     # YouTube IFrame Player API 封裝
 │   ├── ResultsScreen.tsx    # 結算
-│   ├── LibraryScreen.tsx    # 152 首資料庫與影片替換
+│   ├── LibraryScreen.tsx    # 歌曲資料庫與影片替換
 │   └── ResearchModal.tsx    # 研究方法與資料來源
-├── data/songs.json          # 152 首交付資料
+├── data/songs.json          # 45 首交付資料
 ├── lib/
 │   ├── store.ts             # 資料型別、抽歌、LocalStorage
 │   └── youtube.ts           # IFrame API loader
 ├── index.css                # 視覺主題、字型、動畫
 └── types.ts
 scripts/
+├── song-list.json           # 使用者指定的 45 首歌單與語言碼
 ├── research.mjs             # 批次研究（快取、搜尋、歌詞、副歌）
 ├── manual-overrides.json    # 人工覆核
 ├── research-report.json     # 研究報告（每首候選與來源）
-└── validate.mjs             # 資料驗證
+└── validate.mjs             # 歌單與資料驗證
 ```
 
 ## 技術

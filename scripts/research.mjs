@@ -2,7 +2,7 @@
 /**
  * Song Party research pipeline.
  *
- * For every track in the supplied 152-song set this script:
+ * For every track in scripts/song-list.json this script:
  *  1. Searches YouTube and collects several real candidates (video id, title, channel, duration).
  *  2. Filters out covers / remixes / live / karaoke / reaction / unrelated videos.
  *  3. Verifies the candidate through YouTube's oEmbed endpoint (real + embeddable).
@@ -21,160 +21,7 @@ const CACHE_FILE = path.join(ROOT, "scripts/.research-cache.json");
 const OUT_FILE = path.join(ROOT, "src/data/songs.json");
 const REPORT_FILE = path.join(ROOT, "scripts/research-report.json");
 
-export const SONGS = [
-  ["中", "牧羊座的浪漫", "C.Y"],
-  ["中", "玻璃", "Gareth.T"],
-  ["中", "茱麗葉", "INHON"],
-  ["中", "一萬公里外的你", "Juice Boy"],
-  ["中", "瓶中信", "PIZZALI"],
-  ["中", "最後一班車", "PPlin"],
-  ["中", "我想我又想你了", "PPlin"],
-  ["中", "明信片", "PPlin"],
-  ["中", "零距離的思念", "tiny7"],
-  ["中", "消散對白", "丁禹兮"],
-  ["中", "人質寶貝", "丁程鑫"],
-  ["中", "蝴蝶飛呀", "小虎隊"],
-  ["中", "突然好想你", "五月天"],
-  ["中", "任性", "五月天"],
-  ["中", "如願", "王菲"],
-  ["中", "隱形人", "白敬亭"],
-  ["中", "童話", "光良"],
-  ["中", "暮色回響", "吉星出租"],
-  ["中", "不愛就不愛", "艾薇 Ivy"],
-  ["中", "追光者", "岑寧兒"],
-  ["中", "甲乙丙丁", "李佳薇"],
-  ["中", "只為你著迷", "李秉成"],
-  ["中", "Crush on", "李浩瑋"],
-  ["中", "對等關係", "李榮浩/張惠妹"],
-  ["中", "像晴天又像雨天", "汪蘇瀧"],
-  ["中", "半島鐵盒", "周杰倫"],
-  ["中", "簡單愛", "周杰倫"],
-  ["中", "珊瑚海", "周杰倫/梁心頤"],
-  ["中", "不該", "周杰倫/張惠妹"],
-  ["中", "不能說的秘密", "周杰倫"],
-  ["中", "晴天", "周杰倫"],
-  ["中", "手寫的從前", "周杰倫"],
-  ["中", "暗號", "周杰倫"],
-  ["中", "青花瓷", "周杰倫"],
-  ["中", "退後", "周杰倫"],
-  ["中", "藉口", "周杰倫"],
-  ["中", "說好的幸福呢", "周杰倫"],
-  ["中", "安靜", "周杰倫"],
-  ["中", "七里香", "周杰倫"],
-  ["中", "白色風車", "周杰倫"],
-  ["中", "蒲公英的約定", "周杰倫"],
-  ["中", "楓", "周杰倫"],
-  ["中", "等你下課", "周杰倫"],
-  ["中", "聽見下雨的聲音", "周杰倫"],
-  ["中", "畫沙", "周杰倫/袁詠琳"],
-  ["中", "告白氣球", "周杰倫"],
-  ["中", "夜曲", "周杰倫"],
-  ["中", "黑色毛衣", "周杰倫"],
-  ["中", "一路向北", "周杰倫"],
-  ["中", "最長的電影", "周杰倫"],
-  ["中", "摯友", "周興哲"],
-  ["中", "想念你想我", "周興哲"],
-  ["中", "離開你以後", "周興哲"],
-  ["中", "我很快樂", "周興哲"],
-  ["中", "如果雨之後", "周興哲"],
-  ["中", "怎麼了", "周興哲"],
-  ["中", "最後一堂課", "周興哲"],
-  ["中", "在同一片氣候裡相愛", "房東的貓"],
-  ["中", "不值得不適合", "承桓"],
-  ["中", "我對緣分小心翼翼", "林俊傑"],
-  ["中", "修煉愛情", "林俊傑"],
-  ["中", "喜歡", "阿肆"],
-  ["中", "關了燈", "青"],
-  ["中", "別戀", "派偉俊"],
-  ["中", "左轉燈", "派偉俊"],
-  ["中", "單程票", "派偉俊"],
-  ["中", "錯季", "秋原依"],
-  ["中", "去有風的地方", "郁可唯"],
-  ["中", "我想見你一面", "韋德 WADE"],
-  ["中", "家家酒", "家家"],
-  ["中", "膚淺", "翁祥"],
-  ["中", "海嶼你", "馬也"],
-  ["中", "連名帶姓", "張惠妹"],
-  ["中", "就讓我再陪你", "8lak 張鈞"],
-  ["中", "壞殺手", "探長"],
-  ["中", "失眠飛行", "接個吻開一槍"],
-  ["中", "慢冷", "梁靜茹"],
-  ["中", "數到十", "曾沛慈"],
-  ["中", "第五十七次取消發送", "菲菲公主"],
-  ["中", "一半一半", "黃子弘凡"],
-  ["中", "她", "劉宇寧"],
-  ["中", "借名入局", "劉宇寧"],
-  ["中", "幾分之幾", "盧廣仲"],
-  ["中", "天外來物", "薛之謙"],
-  ["中", "夏夜最美的煙火", "顏人中"],
-  ["中", "嗜好", "顏人中"],
-  ["中", "晚安", "顏人中"],
-  ["台", "擱愛你一擺", "茄子蛋"],
-  ["台", "浪子回頭", "茄子蛋"],
-  ["英", "Faded", "Alan Walker"],
-  ["英", "The Spectre", "Alan Walker"],
-  ["英", "On My Way", "Alan Walker / Sabrina Carpenter / Farruko"],
-  ["英", "Best Day of My Life", "American Authors"],
-  ["英", "The Nights", "Avicii"],
-  ["英", "Die with a Smile", "Bruno Mars / Lady Gaga"],
-  ["英", "Just the Way You Are", "Bruno Mars"],
-  ["英", "The Lazy Song", "Bruno Mars"],
-  ["英", "Leave the Door Open", "Bruno Mars / Anderson.Paak / Silk Sonic"],
-  ["英", "24K Magic", "Bruno Mars"],
-  ["英", "Count on Me", "Bruno Mars"],
-  ["英", "That's What I Like", "Bruno Mars"],
-  ["英", "Call Me Maybe", "Carly Rae Jepsen"],
-  ["英", "Hymn for the Weekend", "Coldplay"],
-  ["英", "Perfect", "Ed Sheeran"],
-  ["英", "November Rain", "Guns N' Roses"],
-  ["英", "Sweet Child O' Mine", "Guns N' Roses"],
-  ["英", "Let Me Know", "Jiandro / Salako"],
-  ["英", "Eyes Closed", "Jisoo"],
-  ["英", "Sorry", "Justin Bieber"],
-  ["英", "That Should be Me", "Justin Bieber"],
-  ["英", "Can't Stop the Feeling", "Justin Timberlake"],
-  ["英", "The One That Got Away", "Katy Perry"],
-  ["英", "dna", "LANY"],
-  ["英", "I Like Me Better", "Lauv"],
-  ["英", "Someone You Loved", "Lewis Capaldi"],
-  ["英", "Free Bird", "Lynyrd Skynyrd"],
-  ["英", "All I Want for Christmas is You", "Mariah Carey"],
-  ["英", "Memories", "Maroon 5"],
-  ["英", "Happier", "Marshmello / Bastille"],
-  ["英", "Come as You Are", "Nirvana"],
-  ["英", "Wyw My Sweetie", "nissi / 25Hzz"],
-  ["英", "Wonderwall", "Oasis"],
-  ["英", "drivers license", "Olivia Rodrigo"],
-  ["英", "drop dead", "Olivia Rodrigo"],
-  ["英", "What Makes You Beautiful", "One Direction"],
-  ["英", "Stateside", "PinkPantheress"],
-  ["英", "Forever Has Always Been", "Redoor"],
-  ["英", "Never Gonna Give You Up", "Rick Astley"],
-  ["英", "number one girl", "Rosé"],
-  ["英", "toxic till the end", "Rosé"],
-  ["英", "Good Enough", "Sasha Alex Sloan"],
-  ["英", "Back to Friends", "sombr"],
-  ["英", "Cruel Summer", "Taylor Swift"],
-  ["英", "Nevada", "Vicetone"],
-  ["英", "5th", "石衍愷"],
-  ["日", "新時代", "Ado"],
-  ["日", "Connect", "ClariS"],
-  ["日", "GHOST", "星街すいせい"],
-  ["日", "Echoes of Longing", "Mitsukiyo"],
-  ["日", "花の塔", "Sayuri"],
-  ["日", "晚餐歌", "tuki."],
-  ["日", "祝福", "YOASOBI"],
-  ["日", "空耳", "ナナツカゼ"],
-  ["日", "May Cat", "ナナツカゼ"],
-  ["日", "Dream Gravity", "ナナツカゼ"],
-  ["日", "言って", "ヨルシカ"],
-  ["日", "春泥棒", "ヨルシカ"],
-  ["日", "Clear Morning", "小倉唯"],
-  ["日", "無重力で(ね!)", "惑世いと"],
-  ["韓", "Deserve", "BABYMONSTER"],
-  ["韓", "Pink Venom", "BLACKPINK"],
-  ["韓", "Dear my crazy soulmate", "IU"],
-];
+export const SONGS = JSON.parse(fs.readFileSync(path.join(ROOT, "scripts/song-list.json"), "utf8"));
 
 const LANG = {
   中: { english: "Mandarin", label: "中文", tag: "C-POP" },
@@ -669,7 +516,19 @@ async function collectLyrics(title, artist, approxDuration) {
 
 function readCache() {
   try {
-    return JSON.parse(fs.readFileSync(CACHE_FILE, "utf8"));
+    const cached = JSON.parse(fs.readFileSync(CACHE_FILE, "utf8"));
+    return Object.fromEntries(
+      Object.entries(cached).filter(([id, entry]) => {
+        const expected = SONGS[Number(id) - 1];
+        return (
+          expected &&
+          entry &&
+          entry.title === expected[1] &&
+          entry.artist === expected[2] &&
+          (entry.lang ?? entry.languageCode) === expected[0]
+        );
+      })
+    );
   } catch {
     return {};
   }

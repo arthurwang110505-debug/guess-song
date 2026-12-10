@@ -266,7 +266,7 @@ export default function App() {
               </span>
               <span className="text-left">
                 <span className="block text-[13px] font-bold tracking-[0.18em] text-cream">SONG PARTY</span>
-                <span className="block text-[9px] font-medium tracking-[0.2em] text-white/35">唱猜派對 · 152</span>
+                <span className="block text-[9px] font-medium tracking-[0.2em] text-white/35">唱猜派對 · {SONGS.length}</span>
               </span>
             </button>
 
@@ -435,7 +435,7 @@ export default function App() {
                 <span className="rounded-full bg-white/8 px-2 py-0.5 text-[8px] font-semibold uppercase tracking-wider text-white/40">Beta</span>
               </div>
               <p className="mt-3 max-w-xs text-[11px] leading-relaxed text-white/35">
-                適合班級活動的猜歌遊戲。共收錄 152 首歌曲、5 種語言，由主持人操作播放與揭曉。
+                適合班級活動的猜歌遊戲。共收錄 {SONGS.length} 首歌曲、{new Set(SONGS.map((song) => song.languageCode)).size} 種語言，由主持人操作播放與揭曉。
               </p>
               <p className="mt-4 flex items-center gap-1.5 text-[10px] text-white/20">
                 <RotateCcw className="h-3 w-3" /> 設定與進度儲存在此瀏覽器
@@ -445,7 +445,7 @@ export default function App() {
               <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-white/35">Explore</p>
               <div className="mt-3 space-y-2">
                 <button onClick={() => setScreen("home")} className="block text-[11px] text-white/45 transition hover:text-cream">派對首頁</button>
-                <button onClick={() => setScreen("library")} className="block text-[11px] text-white/45 transition hover:text-cream">152 首歌曲資料庫</button>
+                <button onClick={() => setScreen("library")} className="block text-[11px] text-white/45 transition hover:text-cream">{SONGS.length} 首歌曲資料庫</button>
                 <button onClick={() => setResearchOpen(true)} className="block text-[11px] text-white/45 transition hover:text-cream">影片與副歌研究方法</button>
               </div>
             </div>
@@ -461,7 +461,7 @@ export default function App() {
           <div className="border-t border-white/5">
             <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-4 py-4 text-[9px] text-white/20 sm:px-8">
               <span>© 2026 Song Party. A locally-run guessing game.</span>
-              <span className="flex items-center gap-1">152 songs · 5 languages · 18px blur <ArrowUpRight className="h-2.5 w-2.5" /></span>
+              <span className="flex items-center gap-1">{SONGS.length} songs · {new Set(SONGS.map((song) => song.languageCode)).size} languages · 18px blur <ArrowUpRight className="h-2.5 w-2.5" /></span>
             </div>
           </div>
         </footer>
