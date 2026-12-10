@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import {
   ArrowLeft,
+  Ban,
   Check,
   ChevronRight,
   Clock3,
@@ -31,6 +32,8 @@ import { cn } from "@/utils/cn";
 interface LibraryScreenProps {
   songs: Song[];
   overrides: Record<string, VideoOverride>;
+  excludedSongIds: number[];
+  onToggleExcluded: (songId: number, excluded: boolean) => void;
   onSaveOverride: (songId: number, videoId: string) => void;
   onRemoveOverride: (songId: number) => void;
   onBack: () => void;
@@ -42,6 +45,8 @@ type ConfidenceFilter = "all" | "verified" | "review";
 export function LibraryScreen({
   songs,
   overrides,
+  excludedSongIds,
+  onToggleExcluded,
   onSaveOverride,
   onRemoveOverride,
   onBack,
@@ -80,6 +85,7 @@ export function LibraryScreen({
   const highCount = songs.filter((song) => song.confidence === "high").length;
   const reviewCount = songs.length - highCount;
   const overrideCount = Object.keys(overrides).length;
+  const excludedCount = songs.filter((song) => excludedSongIds.includes(song.id)).length;
 
   const openEditor = (song: Song) => {
     setSelected(song);
@@ -120,6 +126,7 @@ export function LibraryScreen({
           <p className="mt-3 max-w-2xl text-sm leading-relaxed text-white/45">
             每一首都是實際的 YouTube 影片，透過搜尋與 oEmbed 驗證後寫入。
             副歌時間由同步歌詞的重複段落推算，少數無同步歌詞者標記為「估算」，不會隱藏來源。
+            勾選「不出題」可將歌曲排除於之後的新遊戲，設定只保存在這台電腦。
           </p>
         </div>
         <button
@@ -131,11 +138,12 @@ export function LibraryScreen({
         </button>
       </div>
 
-      <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
+      <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 xl:grid-cols-5">
         {[
-          { label: "收錄歌曲", value: `${songs.length}`, caption: "Unique songs", icon: Database },
+          { label: "收錄歌曲", value: `${songs.length}`, caption: "歌曲總數", icon: Database },
           { label: "高信心時間軸", value: `${highCount}`, caption: "同步歌詞判定", icon: ShieldCheck },
           { label: "需覆核／估算", value: `${reviewCount}`, caption: "已標示來源", icon: Info },
+          { label: "已排除出題", value: `${excludedCount}`, caption: "不加入新遊戲", icon: Ban },
           { label: "本機替代影片", value: `${overrideCount}`, caption: "儲存在此瀏覽器", icon: Wand2 },
         ].map((stat) => (
           <div key={stat.label} className="rounded-2xl border border-white/8 bg-white/[0.025] p-4">
@@ -197,13 +205,19 @@ export function LibraryScreen({
       <div className="mt-2 space-y-2">
         {filtered.map((song) => {
           const original = overrides[String(song.id)];
+          const isExcluded = excludedSongIds.includes(song.id);
           return (
             <motion.div
               key={song.id}
               layout="position"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
-              className="group grid grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-3 rounded-2xl border border-white/8 bg-white/[0.018] p-2.5 transition hover:border-white/15 hover:bg-white/[0.035] sm:grid-cols-[auto_minmax(0,1.1fr)_minmax(0,1fr)_auto_auto] sm:gap-4 sm:p-3"
+              className={cn(
+                "group grid grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-3 rounded-2xl border p-2.5 transition sm:grid-cols-[auto_minmax(0,1.1fr)_minmax(0,1fr)_auto_auto] sm:gap-4 sm:p-3",
+                isExcluded
+                  ? "border-white/5 bg-white/[0.01] opacity-55"
+                  : "border-white/8 bg-white/[0.018] hover:border-white/15 hover:bg-white/[0.035]"
+              )}
             >
               <div className="flex items-center gap-3">
                 <span className="hidden w-7 text-right font-mono text-[10px] text-white/22 sm:block">
@@ -220,6 +234,7 @@ export function LibraryScreen({
               <div className="min-w-0">
                 <div className="flex items-center gap-1.5">
                   <p className="truncate text-[13px] font-semibold text-cream">{song.title}</p>
+                  {isExcluded && <span className="shrink-0 rounded bg-white/10 px-1.5 py-0.5 text-[9px] font-semibold text-white/65">不參與遊戲</span>}
                   {original && <span className="shrink-0 rounded bg-punch/15 px-1 py-0.5 text-[8px] font-semibold text-punch">本機已替換</span>}
                 </div>
                 <p className="truncate text-[10px] text-white/35">{song.artist} · {song.languageLabel}</p>
@@ -253,6 +268,16 @@ export function LibraryScreen({
               </div>
 
               <div className="flex items-center gap-1">
+                <label className="inline-flex cursor-pointer items-center gap-1.5 rounded-lg px-1.5 py-2 text-[10px] font-semibold text-white/55 transition hover:bg-white/5 hover:text-cream">
+                  <input
+                    type="checkbox"
+                    checked={isExcluded}
+                    onChange={(event) => onToggleExcluded(song.id, event.target.checked)}
+                    aria-label={`不讓《${song.title}》參與遊戲`}
+                    className="h-4 w-4 cursor-pointer rounded border-white/20 bg-white/5 accent-acid focus-visible:outline-2 focus-visible:outline-acid"
+                  />
+                  <span>不出題</span>
+                </label>
                 <button
                   type="button"
                   onClick={() => openEditor(song)}

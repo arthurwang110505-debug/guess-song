@@ -21,9 +21,11 @@ import {
   applyOverrides,
   DEFAULT_PROGRESS,
   loadOverrides,
+  loadExcludedSongIds,
   loadProgress,
   loadSettings,
   saveOverrides,
+  saveExcludedSongIds,
   saveProgress,
   saveSettings,
   startGame,
@@ -43,6 +45,7 @@ export default function App() {
   const [settings, setSettings] = useState<Settings>(() => loadSettings());
   const [progress, setProgress] = useState<GameProgress>(() => loadProgress());
   const [overrides, setOverrides] = useState<Record<string, VideoOverride>>(() => loadOverrides());
+  const [excludedSongIds, setExcludedSongIds] = useState<number[]>(() => loadExcludedSongIds());
   const [screen, setScreen] = useState<Screen>("home");
   const [session, setSession] = useState<GameSession | null>(null);
   const [index, setIndex] = useState(0);
@@ -67,6 +70,10 @@ export default function App() {
   }, [overrides]);
 
   useEffect(() => {
+    saveExcludedSongIds(excludedSongIds);
+  }, [excludedSongIds]);
+
+  useEffect(() => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   }, [screen, index]);
 
@@ -85,9 +92,12 @@ export default function App() {
 
   const start = () => {
     const isChallenge = settings.rounds === 0;
-    const result = startGame(songs, settings, progress, { includeAll: isChallenge });
+    const result = startGame(songs, settings, progress, {
+      includeAll: isChallenge,
+      excludedIds: excludedSongIds,
+    });
     if (!result.sessionSongs.length) {
-      setToast("目前選取的語言沒有可用歌曲，請調整篩選。");
+      setToast("目前選取語言的歌曲都已排除出題，請到歌曲資料庫調整。");
       return;
     }
     if (isChallenge) {
@@ -189,6 +199,16 @@ export default function App() {
   const resetProgress = () => {
     setProgress(DEFAULT_PROGRESS);
     setToast("已重設聽歌進度與累積分數。");
+  };
+
+  const toggleSongExcluded = (songId: number, excluded: boolean) => {
+    setExcludedSongIds((current) =>
+      excluded
+        ? current.includes(songId)
+          ? current
+          : [...current, songId]
+        : current.filter((id) => id !== songId)
+    );
   };
 
   const saveOverride = (songId: number, videoId: string) => {
@@ -393,6 +413,8 @@ export default function App() {
               <LibraryScreen
                 songs={songs}
                 overrides={overrides}
+                excludedSongIds={excludedSongIds}
+                onToggleExcluded={toggleSongExcluded}
                 onSaveOverride={saveOverride}
                 onRemoveOverride={removeOverride}
                 onBack={() => setScreen("home")}
