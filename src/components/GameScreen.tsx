@@ -419,7 +419,7 @@ export function GameScreen({
                       {isParty
                         ? "猜到就舉手，主持人會把分數記在黑板上。"
                         : isChallenge
-                          ? "152 首挑戰不計分，揭曉就算完成一首。"
+                          ? `${total} 首挑戰不計分，揭曉就算完成一首。`
                           : "揭曉後自行評分，剩餘秒數越多分數越高。"}
                     </p>
                   </motion.div>
@@ -449,6 +449,9 @@ export function GameScreen({
                           </div>
                           <h3 className={cn("mt-2 font-display font-black leading-tight text-cream", isParty ? "text-4xl sm:text-5xl" : "text-2xl")}>{song.title}</h3>
                           <p className={cn("mt-1 text-white/70", isParty ? "text-xl sm:text-2xl" : "text-sm text-white/55")}>{song.artist}</p>
+                          {song.originalVocalists?.length ? (
+                            <p className="mt-1 text-[10px] text-white/40">原唱：{song.originalVocalists.join("、")}</p>
+                          ) : null}
                           {!isParty && <p className="mt-2 line-clamp-2 text-[10px] leading-relaxed text-white/30">{song.videoTitle}</p>}
                         </div>
                         {gradeResult === true && points > 0 && (

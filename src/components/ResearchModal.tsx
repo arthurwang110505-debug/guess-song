@@ -81,7 +81,7 @@ export function ResearchModal({ open, onClose, songs }: ResearchModalProps) {
                 <div className="inline-flex items-center gap-2 rounded-full border border-acid/20 bg-acid/[0.06] px-2.5 py-1 text-[9px] font-semibold uppercase tracking-[0.2em] text-acid">
                   <FileSearch className="h-3 w-3" /> Research notes
                 </div>
-                <h2 className="mt-3 font-display text-3xl font-black leading-tight text-cream">這 152 首，怎麼來的？</h2>
+                <h2 className="mt-3 font-display text-3xl font-black leading-tight text-cream">這 {songs.length} 首，怎麼來的？</h2>
                 <p className="mt-2 text-xs leading-relaxed text-white/40">
                   不是隨機抓搜尋頁，也不是手打假 ID。每首歌都經過影片搜尋、候選比較、嵌入驗證與歌詞時間軸分析。
                 </p>
@@ -204,7 +204,7 @@ export function ResearchModal({ open, onClose, songs }: ResearchModalProps) {
               <Headphones className="h-4 w-4" /> 回去靠耳朵贏一局
             </button>
             <p className="mt-3 flex items-center justify-center gap-1 text-center text-[9px] text-white/20">
-              <Sparkles className="h-2.5 w-2.5" /> 152 首、5 種語言、152 個真實 Video ID
+              <Sparkles className="h-2.5 w-2.5" /> {songs.length} 首、{LANGUAGES.length} 種語言、{songs.length} 個 YouTube Video ID
             </p>
           </motion.div>
         </motion.div>

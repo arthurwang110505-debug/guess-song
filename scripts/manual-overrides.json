@@ -1,5 +1,5 @@
 {
-  "31": {
+  "4": {
     "reason": "自動重複段落評分落在 pre-chorus（刮風這天…）。人工核對同步歌詞後，副歌「從前從前有個人愛你很久」從 1:52 開始，前奏取前一段 pre-chorus。",
     "youtubeVideoId": "dllBY_Hdd88",
     "youtubeUrl": "https://www.youtube.com/watch?v=dllBY_Hdd88",
@@ -12,46 +12,7 @@
     "confidence": "high",
     "lyricsMatched": "晴天 — 周杰倫"
   },
-  "69": {
-    "reason": "自動比對抓到同歌手的另一首歌（語音鈴聲）。人工改用官方 MV，並以網易雲同步歌詞計算副歌。",
-    "youtubeVideoId": "TqyDiB3VNe4",
-    "youtubeUrl": "https://www.youtube.com/watch?v=TqyDiB3VNe4",
-    "videoTitle": "韋德 WADE【 我想再見你一面 】Official Music Video",
-    "channel": "韋德 WADE",
-    "duration": 229,
-    "previewStartTime": 39,
-    "chorusStartTime": 61,
-    "timingSource": "netease-synced-lyrics",
-    "confidence": "high",
-    "lyricsMatched": "我想再见你一面 — 韦德WADE"
-  },
-  "80": {
-    "reason": "原曲由 TopBarry 創作，歌單指定黃子弘凡演出。自動結果為電視純享版；改用有雙方掛名且含同步歌詞字幕的版本。",
-    "youtubeVideoId": "Mvm5zSIHtg8",
-    "youtubeUrl": "https://www.youtube.com/watch?v=Mvm5zSIHtg8",
-    "videoTitle": "TopBarry 黄子弘凡 一半一半 (Half and half) - Hit Song S2 有歌2 歌词/Color Coded Lyrics",
-    "channel": "c je",
-    "duration": 219,
-    "previewStartTime": 63,
-    "chorusStartTime": 86,
-    "timingSource": "netease-synced-lyrics",
-    "confidence": "high",
-    "lyricsMatched": "一半一半（有歌第二季第5期）（live） — 黄子弘凡/Top Barry"
-  },
-  "107": {
-    "reason": "自動結果是 edit 版本；改用歌手官方 Topic 音源，時間依同步歌詞版本等比例換算。",
-    "youtubeVideoId": "lLhvSU9gSBA",
-    "youtubeUrl": "https://www.youtube.com/watch?v=lLhvSU9gSBA",
-    "videoTitle": "Let Me Know #JerseyClub",
-    "channel": "Jiandro - Topic",
-    "duration": 166,
-    "previewStartTime": 40,
-    "chorusStartTime": 59,
-    "timingSource": "netease-synced-lyrics",
-    "confidence": "medium",
-    "lyricsMatched": "Let Me Know #JerseyClub (Slowed) — Jiandro/Salako"
-  },
-  "142": {
+  "26": {
     "reason": "LRCLIB 同步歌詞沒有完全相同的重複段落，無法用一般重複區塊判定。人工依同步歌詞段落結構（A 段、B 段、副歌）定位，副歌從 2:14「誰にも追いつけないスピードで」開始；前奏取第二段主歌。",
     "youtubeVideoId": "Yy4_Gd-sPF4",
     "youtubeUrl": "https://www.youtube.com/watch?v=Yy4_Gd-sPF4",
@@ -64,17 +25,16 @@
     "confidence": "medium",
     "lyricsMatched": "祝福 — YOASOBI（LRCLIB 同步歌詞段落結構）"
   },
-  "144": {
-    "reason": "自動結果為鋼琴翻奏（已排除）。改用ナナツカゼ官方頻道原曲；此曲同步歌詞無重複段落，因此副歌採曲式比例估算並標記為 estimated。",
-    "youtubeVideoId": "xYXIh06fV_w",
-    "youtubeUrl": "https://www.youtube.com/watch?v=xYXIh06fV_w",
-    "videoTitle": "Nanatsukaze - May Cat",
-    "channel": "Nanatsukaze",
-    "duration": 212,
-    "previewStartTime": 30,
-    "chorusStartTime": 66,
-    "timingSource": "structure-estimate",
-    "confidence": "estimated",
-    "lyricsMatched": "五月猫 — ナナツカゼ"
+  "27": {
+    "reason": "LRCLIB 有逐行時間戳，但前後副歌歌詞並非完全相同；以首段副歌起點 00:55 定位，預聽從約 00:35 開始。"
+  },
+  "31": {
+    "reason": "LRCLIB 的 5:30 條目在歌詞前含約 59 秒偏移，與官方 3:55 MUSIC CLIP 不同；此處按官方剪輯的段落位置將首副歌設為 1:04、預聽 0:42，標為中信心供播放時覆核。"
+  },
+  "32": {
+    "reason": "LRCLIB 同步歌詞長度 4:37、官方 MUSIC CLIP 長度 5:01；按影片與音源時長比例映射首段副歌，時間標為中信心，建議實際播放再確認。"
+  },
+  "43": {
+    "reason": "LRCLIB 條目長 2:36、官方 MV 長 3:45，長度差超出安全比例；不直接按比例縮放，先採同步歌詞首副歌 0:38、預聽 0:18，標為中信心供播放時覆核。"
   }
 }

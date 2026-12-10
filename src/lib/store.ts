@@ -38,9 +38,9 @@ export const DEFAULT_PROGRESS: GameProgress = {
 };
 
 const SETTINGS_KEY = "songparty.settings.v1";
-const PROGRESS_KEY = "songparty.progress.v1";
-const OVERRIDES_KEY = "songparty.video-overrides.v1";
-const EXCLUDED_SONGS_KEY = "songparty.excluded-songs.v1";
+const PROGRESS_KEY = "songparty.progress.v2";
+const OVERRIDES_KEY = "songparty.video-overrides.v2";
+const EXCLUDED_SONGS_KEY = "songparty.excluded-songs.v2";
 
 function read<T>(key: string, fallback: T): T {
   if (typeof window === "undefined") return fallback;

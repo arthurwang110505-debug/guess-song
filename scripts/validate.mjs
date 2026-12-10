@@ -8,6 +8,8 @@ import path from "node:path";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const songs = JSON.parse(fs.readFileSync(path.join(ROOT, "src/data/songs.json"), "utf8"));
+const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "scripts/song-list.json"), "utf8"));
+const expectedCount = catalog.length;
 const errors = [];
 
 const required = [
@@ -16,18 +18,29 @@ const required = [
   "artist",
   "language",
   "languageLabel",
+  "languageCode",
+  "genre",
   "youtubeVideoId",
   "youtubeUrl",
   "previewStartTime",
   "chorusStartTime",
   "status",
+  "duration",
 ];
 
-if (songs.length !== 152) errors.push(`Expected 152 songs, found ${songs.length}`);
+if (songs.length !== expectedCount) errors.push(`Expected ${expectedCount} songs, found ${songs.length}`);
 const ids = new Set();
 const videos = new Map();
 
-for (const song of songs) {
+for (let index = 0; index < songs.length; index++) {
+  const song = songs[index];
+  const expected = catalog[index];
+  if (!expected) continue;
+  const [expectedLanguage, expectedTitle, expectedArtist] = expected;
+  if (song.id !== index + 1) errors.push(`Expected id ${index + 1}, found ${song.id}`);
+  if (song.languageCode !== expectedLanguage) errors.push(`#${song.id} expected language ${expectedLanguage}, found ${song.languageCode}`);
+  if (song.title !== expectedTitle) errors.push(`#${song.id} expected title "${expectedTitle}", found "${song.title}"`);
+  if (song.artist !== expectedArtist) errors.push(`#${song.id} expected artist "${expectedArtist}", found "${song.artist}"`);
   for (const field of required) {
     if (song[field] === undefined || song[field] === null || song[field] === "") {
       errors.push(`#${song.id} missing ${field}`);
@@ -59,7 +72,7 @@ for (const song of songs) {
   }
 }
 
-for (let i = 1; i <= 152; i++) if (!ids.has(i)) errors.push(`Missing song #${i}`);
+for (let i = 1; i <= expectedCount; i++) if (!ids.has(i)) errors.push(`Missing song #${i}`);
 
 if (errors.length) {
   console.error(`✗ Validation failed (${errors.length} issue${errors.length === 1 ? "" : "s"}):`);
@@ -76,6 +89,6 @@ const byLanguage = songs.reduce((acc, song) => {
   return acc;
 }, {});
 
-console.log("✓ 152 songs, 152 unique real YouTube video IDs, 152 complete records");
+console.log(`✓ ${expectedCount} songs match the catalog manifest, with ${videos.size} unique YouTube IDs and complete records`);
 console.log("  Confidence:", byConfidence);
 console.log("  Languages:", byLanguage);

@@ -30,7 +30,7 @@ interface HomeScreenProps {
 const roundOptions = [
   { value: 10, label: "快速 10 題", caption: "約 8 分鐘" },
   { value: 20, label: "標準 20 題", caption: "約 15 分鐘" },
-  { value: 0, label: "全曲庫挑戰", caption: "152 首 · 可中途結算" },
+  { value: 0, label: "全曲庫挑戰", caption: `${SONGS.length} 首 · 可中途結算` },
 ];
 
 const timerOptions = [
@@ -40,7 +40,7 @@ const timerOptions = [
   { value: 0, label: "不限時" },
 ];
 
-const albumPicks = [104, 31, 142, 151];
+const albumPicks = [17, 4, 26, 37];
 
 export function HomeScreen({
   settings,
@@ -99,7 +99,7 @@ export function HomeScreen({
             </h1>
 
             <p className="mt-7 max-w-lg text-[15px] leading-relaxed text-white/58 sm:text-base">
-              播放歌曲前奏，全班舉手猜歌；主持人揭曉答案並在黑板上記分。收錄 152 首歌曲、5 種語言。
+              播放歌曲前奏，全班舉手猜歌；主持人揭曉答案並在黑板上記分。收錄 {SONGS.length} 首歌曲、{LANGUAGES.length} 種語言。
             </p>
 
             <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
@@ -124,9 +124,9 @@ export function HomeScreen({
 
             <div className="mt-10 grid max-w-lg grid-cols-3 divide-x divide-white/10 border-y border-white/10 py-4">
               {[
-                { value: "152", label: "首歌收錄" },
+                { value: `${SONGS.length}`, label: "首歌收錄" },
                 { value: `${verifiedCount}`, label: "影片已驗證" },
-                { value: "5", label: "語言分類" },
+                { value: `${LANGUAGES.length}`, label: "語言分類" },
               ].map((stat) => (
                 <div key={stat.label} className="px-4 first:pl-0">
                   <p className="font-display text-2xl font-black text-cream sm:text-3xl">{stat.value}</p>
@@ -456,7 +456,7 @@ export function HomeScreen({
             <div>
               <p className="text-sm font-semibold text-cream">每一筆資料都真的存在。</p>
               <p className="mt-1 text-xs leading-relaxed text-white/40">
-                152 個實際 YouTube Video ID、逐首比對候選、同步歌詞推算副歌。可在資料庫查看來源與時間軸。
+                {SONGS.length} 個 YouTube Video ID、同步歌詞定位副歌，並對少數版本差異較大的曲目加註人工覆核。可在資料庫查看影片與時間軸來源。
               </p>
             </div>
           </div>
