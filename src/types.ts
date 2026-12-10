@@ -63,7 +63,7 @@ export interface AnswerRecord {
   secondsLeft: number;
 }
 
-export type SessionKind = "classic" | "challenge";
+export type SessionKind = "classic" | "party" | "challenge";
 
 export interface GameSession {
   songs: Song[];
@@ -71,7 +71,7 @@ export interface GameSession {
   score: number;
   streak: number;
   bestStreak: number;
-  /** classic = 10/20 題自我評分局；challenge = 全曲庫挑戰（不計分） */
+  /** party = 班級舉手搶答；classic = 舊版自評；challenge = 全曲庫挑戰 */
   kind: SessionKind;
 }
 

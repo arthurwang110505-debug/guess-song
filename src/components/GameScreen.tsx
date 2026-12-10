@@ -10,6 +10,8 @@ import {
   Flame,
   Headphones,
   Lightbulb,
+  Maximize2,
+  Minimize2,
   Music2,
   RotateCcw,
   Sparkles,
@@ -68,11 +70,30 @@ export function GameScreen({
   const [playing, setPlaying] = useState(false);
   const [muted, setMuted] = useState(false);
   const [replaySignal, setReplaySignal] = useState(0);
+  const [isFullscreen, setIsFullscreen] = useState(false);
   const resolvedRef = useRef(false);
+  const gameRef = useRef<HTMLDivElement>(null);
 
   const isChallenge = kind === "challenge";
-  /** Classic mode still needs the "did you get it?" answer before moving on. */
-  const waitingForGrade = revealed && !isChallenge && gradeResult === null;
+  const isParty = kind === "party";
+  const isUnscored = isChallenge || isParty;
+  /** Legacy classic mode still needs self-grading; class party mode does not. */
+  const waitingForGrade = revealed && !isUnscored && gradeResult === null;
+
+  useEffect(() => {
+    const syncFullscreen = () => setIsFullscreen(document.fullscreenElement === gameRef.current);
+    document.addEventListener("fullscreenchange", syncFullscreen);
+    return () => document.removeEventListener("fullscreenchange", syncFullscreen);
+  }, []);
+
+  const toggleFullscreen = async () => {
+    try {
+      if (document.fullscreenElement === gameRef.current) await document.exitFullscreen();
+      else await gameRef.current?.requestFullscreen();
+    } catch {
+      // Fullscreen may be unavailable in embedded or restricted browsers.
+    }
+  };
 
   const resetForSong = useCallback(() => {
     setRevealedSongId(null);
@@ -91,12 +112,12 @@ export function GameScreen({
   }, [song.id]);
 
   useEffect(() => {
-    if (!started || revealed || settings.timer === 0) return;
+    if (!started || !playing || revealed || settings.timer === 0) return;
     const interval = window.setInterval(() => {
       setTimeLeft((current) => Math.max(0, current - 1));
     }, 1000);
     return () => window.clearInterval(interval);
-  }, [started, revealed, settings.timer]);
+  }, [started, playing, revealed, settings.timer]);
 
   const handleReveal = useCallback(
     (cause: "reveal" | "timeout") => {
@@ -106,12 +127,12 @@ export function GameScreen({
       setRevealCause(cause);
       setGradeResult(null);
       setPoints(0);
-      if (isChallenge) {
-        // 全曲庫挑戰不計分：揭曉當下即算完成一首。
+      if (isUnscored) {
+        // 班級派對由主持人按黑板計分；網站只記錄題目已揭曉。
         onReveal({ songId: song.id, correct: false, mode: cause, points: 0, secondsLeft: timeLeft });
       }
     },
-    [isChallenge, onReveal, song.id, timeLeft]
+    [isUnscored, onReveal, song.id, timeLeft]
   );
 
   /** Classic mode: the player honestly self-grades after seeing the answer. */
@@ -180,19 +201,25 @@ export function GameScreen({
     song.confidence === "high" ? "副歌由同步歌詞重複段落定位" : song.confidence === "medium" ? "副歌由歌詞或等比例時間軸推定" : "此曲採用曲式比例估算";
 
   return (
-    <div className="mx-auto w-full max-w-7xl px-4 pb-10 pt-3 sm:px-6 lg:px-8">
+    <div
+      ref={gameRef}
+      className={cn(
+        "mx-auto w-full max-w-7xl px-4 pb-10 pt-3 sm:px-6 lg:px-8",
+        isParty && "party-game-screen"
+      )}
+    >
       {/* Session header */}
-      <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+      <div className="mb-4 flex flex-wrap items-center justify-between gap-3 sm:mb-6">
         <button
           type="button"
           onClick={onQuit}
           className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-2 text-[11px] font-semibold text-white/55 transition hover:border-white/20 hover:text-cream"
         >
-          <ArrowLeft className="h-3.5 w-3.5" /> {isChallenge ? "結束並結算" : "離開牌桌"}
+          <ArrowLeft className="h-4 w-4" /> {isChallenge ? "結束並結算" : "結束本輪"}
         </button>
 
         <div className="order-3 flex w-full items-center gap-3 sm:order-none sm:w-auto">
-          <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/35">Round</span>
+          <span className="text-xs font-bold text-white/65">題目</span>
           <div className="flex flex-1 items-center gap-1 sm:flex-none">
             {Array.from({ length: Math.min(total, 20) }).map((_, dot) => (
               <span
@@ -211,12 +238,19 @@ export function GameScreen({
         </div>
 
         <div className="flex items-center gap-2">
-          {isChallenge ? (
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-acid/25 bg-acid/[0.08] px-3 py-2 text-[11px] font-semibold text-acid">
-              <Disc3 className="h-3.5 w-3.5" />
-              全曲庫挑戰 · 已完成 {index}/{total}
+          {isChallenge && (
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-acid/25 bg-acid/[0.08] px-3 py-2 text-sm font-bold text-acid sm:text-base">
+              <Disc3 className="h-4 w-4" />
+              已完成 {index}/{total}
             </span>
-          ) : (
+          )}
+          {isParty && (
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-acid/25 bg-acid/[0.08] px-3 py-2 text-sm font-bold text-acid sm:text-base">
+              <Headphones className="h-4 w-4" />
+              第 {index + 1} 題 · 舉手搶答
+            </span>
+          )}
+          {!isUnscored && (
             <>
               <span className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.03] px-3 py-2 text-[11px] font-semibold text-white/60">
                 <Flame className={cn("h-3.5 w-3.5", streak > 1 ? "text-orange-400" : "text-white/30")} />
@@ -228,6 +262,16 @@ export function GameScreen({
               </span>
             </>
           )}
+          <button
+            type="button"
+            onClick={toggleFullscreen}
+            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-white/[0.04] text-white/75 transition hover:border-acid/50 hover:text-acid sm:h-auto sm:w-auto sm:gap-2 sm:px-3.5 sm:py-2"
+            aria-label={isFullscreen ? "離開全螢幕" : "全螢幕投影"}
+            title={isFullscreen ? "離開全螢幕" : "全螢幕投影"}
+          >
+            {isFullscreen ? <Minimize2 className="h-4 w-4" /> : <Maximize2 className="h-4 w-4" />}
+            <span className="hidden text-xs font-semibold sm:inline">{isFullscreen ? "離開全螢幕" : "全螢幕投影"}</span>
+          </button>
         </div>
       </div>
 
@@ -249,9 +293,11 @@ export function GameScreen({
           <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-white/8 bg-white/[0.02] px-4 py-3">
             <div className="flex items-center gap-2 text-[11px] text-white/40">
               <Headphones className="h-3.5 w-3.5 text-punch" />
-              {isChallenge
-                ? "全曲庫挑戰不計分：盲聽、揭曉、完成度就是成績。"
-                : "只聽得到聲音。按下 REVEAL 前，答案不會出現在畫面上。"}
+              {isParty
+                ? "聽出答案就舉手！分數由主持人記在黑板上。"
+                : isChallenge
+                  ? "全曲庫挑戰不計分：盲聽、揭曉、完成度就是成績。"
+                  : "只聽得到聲音。按下揭曉前，答案不會出現在畫面上。"}
             </div>
             <div className="flex items-center gap-3">
               <span className={cn("inline-flex items-center gap-1.5 text-[10px] font-semibold", playing ? "text-acid" : "text-white/35")}>
@@ -272,7 +318,7 @@ export function GameScreen({
           <div className="hidden items-center justify-between rounded-2xl border border-white/8 bg-white/[0.02] px-4 py-2.5 lg:flex">
             <div className="flex items-center gap-2">
               <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-white/25">Shortcuts</span>
-              {(isChallenge
+              {(isUnscored
                 ? [
                     ["R", "揭曉答案"],
                     ["N", "下一首"],
@@ -304,14 +350,14 @@ export function GameScreen({
           <div className="overflow-hidden rounded-[26px] border border-white/10 bg-[#1f1812]/90 shadow-[0_30px_80px_-50px_rgba(0,0,0,1)] backdrop-blur">
             <div className="flex items-center justify-between gap-4 border-b border-white/10 p-5">
               <div>
-                <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-punch">
-                  {revealed ? "Answer revealed" : "What's this song?"}
+                <p className="text-xs font-bold tracking-wide text-punch sm:text-sm">
+                  {revealed ? "答案揭曉" : isParty ? "全班一起猜" : "這是哪一首歌？"}
                 </p>
-                <h2 className="mt-1.5 font-display text-2xl font-black text-cream">
+                <h2 className="mt-1.5 font-display text-3xl font-black text-cream sm:text-4xl">
                   {revealed ? "答案揭曉" : "盲聽中"}
                 </h2>
               </div>
-              <div className="relative h-[84px] w-[84px] shrink-0">
+              <div className={cn("relative shrink-0", isParty ? "h-24 w-24 sm:h-32 sm:w-32" : "h-[84px] w-[84px]")}>
                 <svg viewBox="0 0 84 84" className="h-full w-full -rotate-90">
                   <circle cx="42" cy="42" r="34" fill="none" stroke="rgba(255,255,255,0.08)" strokeWidth="6" />
                   <circle
@@ -335,13 +381,13 @@ export function GameScreen({
                       key={timeLeft}
                       initial={{ scale: 1.18, opacity: 0.6 }}
                       animate={{ scale: 1, opacity: 1 }}
-                      className={cn("font-mono text-2xl font-bold leading-none", urgent ? "text-punch" : "text-cream")}
+                      className={cn("font-mono font-black leading-none", isParty ? "text-4xl sm:text-5xl" : "text-2xl", urgent ? "text-punch" : "text-cream")}
                     >
                       {timeLeft}
                     </motion.span>
                   )}
-                  <span className="mt-0.5 text-[8px] uppercase tracking-[0.16em] text-white/30">
-                    {settings.timer === 0 ? "no timer" : "seconds"}
+                  <span className="mt-1 text-[10px] font-semibold text-white/55">
+                    {settings.timer === 0 ? "不限時" : "秒"}
                   </span>
                 </div>
               </div>
@@ -354,7 +400,7 @@ export function GameScreen({
                 </span>
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-white/10 px-2.5 py-1 text-[10px] font-semibold text-white/40">
                   <Sparkles className="h-3 w-3 text-violet" />
-                  {isChallenge ? "不計分 · 完成度就是成績" : "猜中 +時間 × 8"}
+                  {isParty ? "舉手搶答 · 黑板計分" : isChallenge ? "不計分 · 完成度就是成績" : "猜中 +時間 × 8"}
                 </span>
               </div>
 
@@ -366,13 +412,15 @@ export function GameScreen({
                       onClick={reveal}
                       className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl border border-punch/30 bg-punch/[0.08] px-4 py-3 text-sm font-semibold text-punch transition hover:border-punch/60 hover:bg-punch/[0.14]"
                     >
-                      <Lightbulb className="h-4 w-4" />
-                      REVEAL · 揭曉答案
+                      <Lightbulb className="h-5 w-5" />
+                      {isParty ? "揭曉答案" : "REVEAL · 揭曉答案"}
                     </button>
-                    <p className="mt-2 text-center text-[10px] text-white/30">
-                      {isChallenge
-                        ? "152 首挑戰不計分，揭曉就算完成一首。"
-                        : "揭曉後自己回答有沒有猜中，剩餘秒數越多分越高。"}
+                    <p className="mt-2 text-center text-xs text-white/55">
+                      {isParty
+                        ? "猜到就舉手，主持人會把分數記在黑板上。"
+                        : isChallenge
+                          ? "152 首挑戰不計分，揭曉就算完成一首。"
+                          : "揭曉後自行評分，剩餘秒數越多分數越高。"}
                     </p>
                   </motion.div>
                 ) : (
@@ -393,15 +441,15 @@ export function GameScreen({
                                 <Check className="h-3 w-3" /> 猜中
                               </span>
                             ) : (
-                              <span className="inline-flex items-center gap-1 rounded-full border border-white/15 px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider text-white/45">
-                                {revealCause === "timeout" ? "時間到" : "已揭曉"}
+                              <span className="inline-flex items-center gap-1 rounded-full border border-white/15 px-2 py-0.5 text-xs font-bold text-white/70 sm:px-3 sm:py-1.5 sm:text-sm">
+                                {isParty ? "全班一起看答案" : revealCause === "timeout" ? "時間到" : "已揭曉"}
                               </span>
                             )}
                             <span className="text-[9px] uppercase tracking-wider text-white/30">{song.languageLabel}</span>
                           </div>
-                          <h3 className="mt-2 font-display text-2xl font-black leading-tight text-cream">{song.title}</h3>
-                          <p className="mt-1 text-sm text-white/55">{song.artist}</p>
-                          <p className="mt-2 line-clamp-2 text-[10px] leading-relaxed text-white/30">{song.videoTitle}</p>
+                          <h3 className={cn("mt-2 font-display font-black leading-tight text-cream", isParty ? "text-4xl sm:text-5xl" : "text-2xl")}>{song.title}</h3>
+                          <p className={cn("mt-1 text-white/70", isParty ? "text-xl sm:text-2xl" : "text-sm text-white/55")}>{song.artist}</p>
+                          {!isParty && <p className="mt-2 line-clamp-2 text-[10px] leading-relaxed text-white/30">{song.videoTitle}</p>}
                         </div>
                         {gradeResult === true && points > 0 && (
                           <motion.div
@@ -481,7 +529,10 @@ export function GameScreen({
                         <button
                           type="button"
                           onClick={onNext}
-                          className="group mt-3 flex w-full items-center justify-center gap-2 rounded-xl bg-acid px-4 py-3.5 text-sm font-bold text-ink transition hover:bg-[#f2c96e]"
+                          className={cn(
+                            "group mt-3 flex w-full items-center justify-center gap-2 rounded-xl bg-acid px-4 font-bold text-ink transition hover:bg-[#f2c96e]",
+                            isParty ? "py-5 text-xl sm:text-2xl" : "py-3.5 text-sm"
+                          )}
                         >
                           {index + 1 >= total
                             ? isChallenge
