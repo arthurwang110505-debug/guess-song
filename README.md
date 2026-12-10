@@ -1,8 +1,8 @@
 # Song Party 唱猜派對
 
-一個為班級派對設計的 **45 首歌曲盲聽猜歌網站**。主持人用電腦連接投影與教室喇叭，全班一起聽歌、舉手搶答；答案揭曉後由主持人把分數寫在黑板上。沒有後端、不需要登入，也不需要玩家拿手機。
+一個為班級派對設計的 **47 首歌曲盲聽猜歌網站**。主持人用電腦連接投影與教室喇叭，全班一起聽歌、舉手搶答；答案揭曉後由主持人把分數寫在黑板上。沒有後端、不需要登入，也不需要玩家拿手機。
 
-畫面用 **18px CSS blur** 蓋住 YouTube 播放器（音訊照常播放）。主持人按下「揭曉答案」後，播放器會跳到副歌並解除模糊，顯示歌名與歌手；按「下一首」繼續。遊戲提供 10／20 題班級派對，以及 **全曲庫挑戰（預設 45 首）**。歌曲資料庫可勾選「不出題」，被排除的歌曲不會加入任何新遊戲。標準派對模式不做個人評分或網站計分，避免與黑板分數混淆；遊戲畫面支援全螢幕投影。
+畫面用 **18px CSS blur** 蓋住 YouTube 播放器（音訊照常播放）。主持人按下「揭曉答案」後，播放器會跳到副歌並解除模糊，顯示歌名與歌手；按「下一首」繼續。遊戲提供 10／20 題班級派對，以及 **全曲庫挑戰（預設 47 首）**。歌曲資料庫可勾選「不出題」，被排除的歌曲不會加入任何新遊戲。標準派對模式不做個人評分或網站計分，避免與黑板分數混淆；遊戲畫面支援全螢幕投影。
 
 ---
 
@@ -17,11 +17,11 @@ npm run build     # production build，輸出 dist/
 npm run preview   # 預覽 production build
 ```
 
-`npm run build` 使用 `vite-plugin-singlefile`，會把所有 CSS/JS（含 45 首資料）內嵌成單一 `dist/index.html`。直接把這個檔案放到任何靜態伺服器即可；YouTube IFrame API 與 Google Fonts 仍需要網路。
+`npm run build` 使用 `vite-plugin-singlefile`，會把所有 CSS/JS（含 47 首資料）內嵌成單一 `dist/index.html`。直接把這個檔案放到任何靜態伺服器即可；YouTube IFrame API 與 Google Fonts 仍需要網路。
 
 ### 操作
 
-- 首頁選擇語言、回合長度（10 題／20 題／全曲庫挑戰）與倒數（20／30／45 秒或無限）；全曲庫預設收錄的 45 首。
+- 首頁選擇語言、回合長度（10 題／20 題／全曲庫挑戰）與倒數（20／30／45 秒或無限）；全曲庫預設收錄的 47 首。
 - 到歌曲資料庫勾選每首歌旁的「不出題」，可排除不適合班級播放的歌曲；勾選狀態存在這台電腦。
 - 盲聽後由主持人按「揭曉答案」（快捷鍵 `R`）跳到副歌；倒數結束也會自動揭曉。
 - **班級派對（10／20 題）**：全班舉手搶答，主持人依現場規則把分數寫在黑板上；網站不要求自我評分、不顯示個人得分。
@@ -41,9 +41,9 @@ npm run preview   # 預覽 production build
 ## 歌曲資料
 
 - 歌單來源：`scripts/song-list.json`（順序、語言碼、歌名、歌手）；資料檔：`src/data/songs.json`
-- 共 **45 首、45 個不重複的 YouTube Video ID**
+- 共 **47 首、47 個不重複的 YouTube Video ID**
 - **ID #6：最後一班車 — PPlin**（依清單中的 ID 指定）
-- 語言分布：中文 11、台語 1、英文 11、日文 11、韓文 11
+- 語言分布：中文 13、台語 1、英文 11、日文 11、韓文 11
 - 每筆資料欄位（另有研究輔助欄位）：
 
 ```json
@@ -73,11 +73,11 @@ npm run preview   # 預覽 production build
 
 | 信心 | 數量 | 判定方式 |
 | --- | ---: | --- |
-| `high` | 39 | 同步歌詞與已選影片的時間軸可直接比對 |
+| `high` | 41 | 同步歌詞與已選影片的時間軸可直接比對 |
 | `medium` | 6 | 結構定位、時間軸版本差異或人工覆核；建議實際播放確認 |
 | `estimated` | 0 | 本批歌單沒有標為純曲式估算的資料 |
 
-所有 45 首都保留影片、候選及時間軸來源欄位。播放器版本／時長與歌詞來源差異較大的歌曲標示為中信心，不應把歌詞來源時間當成已在每個裝置實際播放測試。
+所有 47 首都保留影片、候選及時間軸來源欄位。播放器版本／時長與歌詞來源差異較大的歌曲標示為中信心，不應把歌詞來源時間當成已在每個裝置實際播放測試。
 
 ---
 
@@ -107,7 +107,7 @@ npm run preview   # 預覽 production build
 # 分段執行（含進度快取，可重複執行）
 node scripts/research.mjs --from=1 --to=15
 node scripts/research.mjs --from=16 --to=30
-node scripts/research.mjs --from=31 --to=45
+node scripts/research.mjs --from=31 --to=47
 
 # 只重跑被標記為 estimated 的歌曲（會重新搜尋影片）
 node scripts/research.mjs --retry-estimated
@@ -123,7 +123,7 @@ node scripts/research.mjs --from=1 --to=0
 node scripts/validate.mjs
 ```
 
-目前資料檢查結果：**45 / 45 筆符合 `scripts/song-list.json`、45 個不重複 Video ID、0 項結構錯誤**。`node scripts/validate.mjs` 驗證歌單順序、語言碼、歌名、歌手、必填欄位、時間範圍與 ID 唯一性；它不會即時呼叫 YouTube，因此不把結構驗證描述成每個影片都經本機播放測試。時間軸來源與人工覆核理由記錄在 `scripts/research-report.json`、`scripts/manual-overrides.json`。
+目前資料檢查結果：**47 / 47 筆符合 `scripts/song-list.json`、47 個不重複 Video ID、0 項結構錯誤**。`node scripts/validate.mjs` 驗證歌單順序、語言碼、歌名、歌手、必填欄位、時間範圍與 ID 唯一性；它不會即時呼叫 YouTube，因此不把結構驗證描述成每個影片都經本機播放測試。時間軸來源與人工覆核理由記錄在 `scripts/research-report.json`、`scripts/manual-overrides.json`。
 
 ### 人工覆核的 6 首
 
@@ -140,10 +140,10 @@ node scripts/validate.mjs
 
 ## 遊戲與介面
 
-- **首頁**：班級派對設定、45 首歌統計、玩法說明與專輯縮圖拼貼。
+- **首頁**：班級派對設定、47 首歌統計、玩法說明與專輯縮圖拼貼。
 - **遊戲畫面**：適合投影的大字題號與倒數、18px blur、揭曉／下一首、全螢幕投影、音量與鍵盤快捷鍵。
 - **結算畫面**：派對模式顯示已揭曉題數與歌單；不呈現個人正確率或網站分數。
-- **歌曲資料庫**：搜尋 45 首歌、語言／信心篩選、勾選歌曲是否參與遊戲、影片與頻道、副歌時間、時間軸來源、YouTube 外連與本機替換影片。
+- **歌曲資料庫**：搜尋 47 首歌、語言／信心篩選、勾選歌曲是否參與遊戲、影片與頻道、副歌時間、時間軸來源、YouTube 外連與本機替換影片。
 - **研究說明**：從首頁導覽開啟，說明資料來源、過濾規則、信心分布與限制。
 
 ### 影片無法播放怎麼辦？
@@ -178,14 +178,14 @@ src/
 │   ├── ResultsScreen.tsx    # 結算
 │   ├── LibraryScreen.tsx    # 歌曲資料庫與影片替換
 │   └── ResearchModal.tsx    # 研究方法與資料來源
-├── data/songs.json          # 45 首交付資料
+├── data/songs.json          # 47 首交付資料
 ├── lib/
 │   ├── store.ts             # 資料型別、抽歌、LocalStorage
 │   └── youtube.ts           # IFrame API loader
 ├── index.css                # 視覺主題、字型、動畫
 └── types.ts
 scripts/
-├── song-list.json           # 使用者指定的 45 首歌單與語言碼
+├── song-list.json           # 使用者指定的 47 首歌單與語言碼
 ├── research.mjs             # 批次研究（快取、搜尋、歌詞、副歌）
 ├── manual-overrides.json    # 人工覆核
 ├── research-report.json     # 研究報告（每首候選與來源）
