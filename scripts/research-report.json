@@ -755,26 +755,27 @@
   {
     "id": 29,
     "lang": "日",
-    "title": "Lemon",
+    "title": "IRIS Out",
     "artist": "米津玄師",
-    "videoId": "SX_ViT4Ra7k",
-    "videoTitle": "米津玄師 Kenshi Yonezu - Lemon",
+    "videoId": "LmZD-TU96q4",
+    "videoTitle": "米津玄師 Kenshi Yonezu - IRIS OUT",
     "channel": "Kenshi Yonezu 米津玄師",
     "timingSource": "lrclib-synced-lyrics",
     "confidence": "high",
-    "chorusStartTime": 63,
-    "previewStartTime": 39,
-    "duration": 274,
-    "lyricsMatched": "Lemon — 米津玄師",
+    "chorusStartTime": 47,
+    "previewStartTime": 26,
+    "duration": 153,
+    "lyricsMatched": "IRIS OUT — 米津玄師",
     "candidateCount": 1,
     "candidates": [
       {
-        "videoId": "SX_ViT4Ra7k",
-        "title": "米津玄師 Kenshi Yonezu - Lemon",
+        "videoId": "LmZD-TU96q4",
+        "title": "米津玄師 Kenshi Yonezu - IRIS OUT",
         "channel": "Kenshi Yonezu 米津玄師",
-        "duration": 274,
+        "duration": 153,
+        "score": 115,
         "embeddable": true,
-        "oembedTitle": "米津玄師 Kenshi Yonezu - Lemon"
+        "oembedTitle": "米津玄師  Kenshi Yonezu - IRIS OUT"
       }
     ]
   },
