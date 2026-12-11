@@ -11,11 +11,11 @@ import type {
 export const SONGS = rawSongs as Song[];
 
 export const LANGUAGES: { code: LanguageCode; label: string; english: string; dot: string; accent: string }[] = [
-  { code: "中", label: "中文", english: "Mandarin", dot: "#e4572e", accent: "from-punch/30" },
-  { code: "台", label: "台語", english: "Taiwanese", dot: "#f0a35e", accent: "from-orange-400/30" },
-  { code: "英", label: "英文", english: "English", dot: "#e9b44c", accent: "from-acid/30" },
-  { code: "日", label: "日文", english: "Japanese", dot: "#5f9e8f", accent: "from-violet/30" },
-  { code: "韓", label: "韓文", english: "Korean", dot: "#7d93a6", accent: "from-sky-400/30" },
+  { code: "中", label: "中文", english: "Mandarin", dot: "#fa8282", accent: "from-punch/30" },
+  { code: "台", label: "台語", english: "Taiwanese", dot: "#fa8282", accent: "from-punch/30" },
+  { code: "英", label: "英文", english: "English", dot: "#abffaf", accent: "from-acid/30" },
+  { code: "日", label: "日文", english: "Japanese", dot: "#87b99b", accent: "from-sage/30" },
+  { code: "韓", label: "韓文", english: "Korean", dot: "#6fae87", accent: "from-sage/30" },
 ];
 
 export const LANGUAGE_CODES = LANGUAGES.map((l) => l.code);

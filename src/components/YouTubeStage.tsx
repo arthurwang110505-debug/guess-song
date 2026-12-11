@@ -208,7 +208,7 @@ export function YouTubeStage({
 
   return (
     <div className="relative overflow-hidden rounded-[26px] border border-white/10 bg-black shadow-[0_30px_80px_-40px_rgba(0,0,0,0.9)]">
-      <div className="relative aspect-video w-full overflow-hidden bg-[#100c09]">
+      <div className="relative aspect-video w-full overflow-hidden bg-[#090b09]">
         {/* Blur is applied instantly when leaving the revealed state (i.e. on a
             song switch) so the next video's poster never flashes through; the
             transition only runs while revealing, where the smooth blur-in is
@@ -228,7 +228,7 @@ export function YouTubeStage({
           )}
           style={{
             background:
-              "radial-gradient(ellipse at 30% 20%, rgba(228,87,46,0.35), transparent 55%), radial-gradient(ellipse at 80% 80%, rgba(95,158,143,0.32), transparent 55%)",
+              "radial-gradient(ellipse at 30% 20%, rgba(250,130,130,0.34), transparent 55%), radial-gradient(ellipse at 80% 80%, rgba(171,255,175,0.3), transparent 55%)",
           }}
         />
 
@@ -323,7 +323,7 @@ export function YouTubeStage({
                 }}
                 className="group flex flex-col items-center gap-3 rounded-3xl border border-white/15 bg-white/5 px-8 py-6 text-center transition hover:border-acid/50 hover:bg-white/10"
               >
-                <span className="flex h-14 w-14 items-center justify-center rounded-full bg-acid text-ink shadow-[0_0_40px_rgba(233,180,76,0.4)]">
+                <span className="flex h-14 w-14 items-center justify-center rounded-full bg-acid text-ink shadow-[0_0_40px_rgba(171,255,175,0.42)]">
                   {ready ? <Play className="h-6 w-6 fill-ink" /> : <Headphones className="h-6 w-6 animate-pulse" />}
                 </span>
                 <span className="font-semibold text-cream">
@@ -340,9 +340,9 @@ export function YouTubeStage({
             <motion.div
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
-              className="absolute inset-0 z-30 flex flex-col items-center justify-center gap-3 bg-[#17120d]/95 p-6 text-center"
+              className="absolute inset-0 z-30 flex flex-col items-center justify-center gap-3 bg-[#080908]/95 p-6 text-center"
             >
-              <span className="flex h-12 w-12 items-center justify-center rounded-full bg-orange-400/15 text-orange-300">
+              <span className="flex h-12 w-12 items-center justify-center rounded-full bg-punch/15 text-punch">
                 <AlertTriangle className="h-6 w-6" />
               </span>
               <p className="font-display text-xl font-bold text-cream">這段影片無法嵌入播放</p>
@@ -383,7 +383,7 @@ export function YouTubeStage({
         )}
       </div>
 
-      <div className="flex flex-wrap items-center gap-2 border-t border-white/10 bg-[#1c1610] px-3 py-2.5 sm:gap-3 sm:px-4">
+      <div className="flex flex-wrap items-center gap-2 border-t border-white/10 bg-[#121512] px-3 py-2.5 sm:gap-3 sm:px-4">
         <button
           type="button"
           onClick={togglePlay}
@@ -414,7 +414,7 @@ export function YouTubeStage({
                 initial={{ opacity: 0, y: 6 }}
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: 6 }}
-                className="absolute bottom-10 left-0 z-30 rounded-xl border border-white/10 bg-[#241d15] p-3 shadow-xl"
+                className="absolute bottom-10 left-0 z-30 rounded-xl border border-white/10 bg-[#202520] p-3 shadow-xl"
               >
                 <input
                   type="range"
@@ -427,7 +427,7 @@ export function YouTubeStage({
                     player?.setVolume(next);
                     if (next > 0 && muted) onMutedChange(false);
                   }}
-                  className="h-1.5 w-28 accent-[#e9b44c]"
+                  className="h-1.5 w-28 accent-[#abffaf]"
                   aria-label="音量"
                 />
               </motion.div>
@@ -437,7 +437,7 @@ export function YouTubeStage({
 
         <div className="mx-1 hidden h-1.5 flex-1 overflow-hidden rounded-full bg-white/10 sm:block" aria-hidden="true">
           <div
-            className="h-full rounded-full bg-gradient-to-r from-punch via-violet to-acid transition-[width] duration-500"
+            className="h-full rounded-full bg-gradient-to-r from-punch via-sage to-acid transition-[width] duration-500"
             style={{ width: `${progress}%`, opacity: revealed ? 1 : 0.35 }}
           />
         </div>

@@ -74,7 +74,7 @@ export function ResearchModal({ open, onClose, songs }: ResearchModalProps) {
             exit={{ y: 30, opacity: 0 }}
             transition={{ type: "spring", stiffness: 280, damping: 30 }}
             onClick={(event) => event.stopPropagation()}
-            className="max-h-[92vh] w-full max-w-2xl overflow-y-auto rounded-t-[28px] border border-white/10 bg-[#1f1812] p-5 shadow-2xl sm:rounded-[28px] sm:p-7"
+            className="max-h-[92vh] w-full max-w-2xl overflow-y-auto rounded-t-[28px] border border-white/10 bg-[#151815] p-5 shadow-2xl sm:rounded-[28px] sm:p-7"
           >
             <div className="flex items-start justify-between gap-4">
               <div>
@@ -147,7 +147,7 @@ export function ResearchModal({ open, onClose, songs }: ResearchModalProps) {
             <div className="mt-5 rounded-2xl border border-white/8 bg-white/[0.02] p-4">
               <div className="flex items-center justify-between">
                 <h3 className="flex items-center gap-2 text-[13px] font-semibold text-cream">
-                  <Database className="h-4 w-4 text-violet" /> 目前資料庫的時間軸來源
+                  <Database className="h-4 w-4 text-sage" /> 目前資料庫的時間軸來源
                 </h3>
                 <span className="font-mono text-[9px] text-white/30">平均副歌 {formatTime(avgChorus)}</span>
               </div>
@@ -157,7 +157,7 @@ export function ResearchModal({ open, onClose, songs }: ResearchModalProps) {
                     <span className="w-32 shrink-0 text-[10px] text-white/40">{sourceLabel[source] ?? source}</span>
                     <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-white/6">
                       <div
-                        className="h-full rounded-full bg-gradient-to-r from-violet to-acid"
+                        className="h-full rounded-full bg-gradient-to-r from-sage to-acid"
                         style={{ width: `${(count / Math.max(songs.length, 1)) * 100}%` }}
                       />
                     </div>
@@ -167,7 +167,7 @@ export function ResearchModal({ open, onClose, songs }: ResearchModalProps) {
               </div>
               <div className="mt-3 flex flex-wrap gap-2">
                 <span className="rounded-full bg-acid/10 px-2.5 py-1 text-[9px] font-semibold text-acid">高信心 {high}</span>
-                <span className="rounded-full bg-orange-400/10 px-2.5 py-1 text-[9px] font-semibold text-orange-300">中信心 {medium}</span>
+                <span className="rounded-full bg-punch/10 px-2.5 py-1 text-[9px] font-semibold text-punch">中信心 {medium}</span>
                 <span className="rounded-full bg-white/6 px-2.5 py-1 text-[9px] font-semibold text-white/40">估算 {estimated}</span>
                 {LANGUAGES.map((language) => (
                   <span key={language.code} className="rounded-full border border-white/8 px-2.5 py-1 text-[9px] text-white/35">
@@ -177,8 +177,8 @@ export function ResearchModal({ open, onClose, songs }: ResearchModalProps) {
               </div>
             </div>
 
-            <div className="mt-4 flex gap-2.5 rounded-2xl border border-orange-400/15 bg-orange-400/[0.04] p-4">
-              <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-orange-300/80" />
+            <div className="mt-4 flex gap-2.5 rounded-2xl border border-punch/15 bg-punch/[0.04] p-4">
+              <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-punch/80" />
               <p className="text-[10px] leading-relaxed text-white/40">
                 影片與地區授權由 YouTube 與權利人決定，之後仍可能失效或禁止嵌入。若遇到無法播放的影片，
                 可至「歌曲資料庫」用鉛筆圖示貼上另一個 YouTube 網址，替換結果會存在你的瀏覽器。
@@ -199,7 +199,7 @@ export function ResearchModal({ open, onClose, songs }: ResearchModalProps) {
             <button
               type="button"
               onClick={onClose}
-              className="mt-5 flex w-full items-center justify-center gap-2 rounded-full bg-acid px-4 py-3 text-sm font-bold text-ink transition hover:bg-[#f2c96e]"
+              className="mt-5 flex w-full items-center justify-center gap-2 rounded-full bg-acid px-4 py-3 text-sm font-bold text-ink transition hover:bg-[#c4ffc9]"
             >
               <Headphones className="h-4 w-4" /> 回去靠耳朵贏一局
             </button>

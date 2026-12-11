@@ -17,6 +17,7 @@ import {
 import type { LanguageCode, Settings } from "@/types";
 import { SONGS, LANGUAGES, languageCounts, thumbnail } from "@/lib/store";
 import { cn } from "@/utils/cn";
+import christmasRingsLogo from "@/assets/christmas-rings-logo.png?inline";
 
 interface HomeScreenProps {
   settings: Settings;
@@ -84,7 +85,7 @@ export function HomeScreen({
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-acid opacity-75" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-acid" />
               </span>
-              班級活動 · 猜歌遊戲
+              十年愛班 · 聖誕趴
             </div>
 
             <h1 className="font-display text-[clamp(2.9rem,6.3vw,5.2rem)] font-black leading-[1.04] tracking-[-0.03em] text-cream">
@@ -93,7 +94,7 @@ export function HomeScreen({
               <span className="relative inline-block text-acid">
                 全班一起玩。
                 <svg className="absolute -bottom-2 left-0 w-full" height="12" viewBox="0 0 300 12" fill="none" preserveAspectRatio="none" aria-hidden="true">
-                  <path d="M2 9C62 3 150 2 298 6" stroke="#e4572e" strokeWidth="4" strokeLinecap="round" />
+                  <path d="M2 9C62 3 150 2 298 6" stroke="#fa8282" strokeWidth="4" strokeLinecap="round" />
                 </svg>
               </span>
             </h1>
@@ -106,7 +107,7 @@ export function HomeScreen({
               <button
                 type="button"
                 onClick={onStart}
-                className="group inline-flex items-center justify-center gap-3 rounded-full bg-acid px-7 py-4 text-[15px] font-bold text-ink shadow-[0_14px_45px_-12px_rgba(233,180,76,0.65)] transition hover:-translate-y-0.5 hover:bg-[#f2c96e] active:translate-y-0"
+                className="group inline-flex items-center justify-center gap-3 rounded-full bg-acid px-7 py-4 text-[15px] font-bold text-ink shadow-[0_14px_45px_-12px_rgba(171,255,175,0.42)] transition hover:-translate-y-0.5 hover:bg-[#c4ffc9] active:translate-y-0"
               >
                 <Play className="h-5 w-5 fill-ink" />
                 開始遊戲
@@ -144,21 +145,21 @@ export function HomeScreen({
             className="relative mx-auto w-full max-w-[520px] lg:max-w-none"
           >
             <div className="relative aspect-[5/5.2] w-full">
-              <div className="absolute inset-4 rounded-[42px] border border-white/10 bg-gradient-to-br from-white/[0.09] via-white/[0.03] to-transparent backdrop-blur-sm" />
+              <div className="absolute inset-4 z-[1] rounded-[42px] border border-white/10 bg-gradient-to-br from-white/[0.09] via-white/[0.03] to-transparent backdrop-blur-sm" />
               <div className="absolute -right-6 top-4 h-32 w-32 rounded-full bg-punch/25 blur-3xl" />
-              <div className="absolute -left-4 bottom-8 h-36 w-36 rounded-full bg-violet/25 blur-3xl" />
+              <div className="absolute -left-4 bottom-8 h-36 w-36 rounded-full bg-sage/25 blur-3xl" />
 
               <div className="absolute left-1/2 top-1/2 h-[78%] w-[78%] -translate-x-1/2 -translate-y-1/2">
                 <div className="vinyl relative h-full w-full rounded-full shadow-[0_40px_80px_-30px_rgba(0,0,0,0.9)]">
-                  <div className="absolute inset-[17%] overflow-hidden rounded-full bg-gradient-to-br from-punch via-[#f0a35e] to-acid">
+                  <div className="absolute inset-[17%] overflow-hidden rounded-full bg-gradient-to-br from-punch via-punch to-acid">
                     <div className="flex h-full w-full flex-col items-center justify-center text-center">
                       <AudioLines className="h-6 w-6 text-ink/70" />
                       <p className="mt-2 font-display text-2xl font-black leading-none text-ink/85 sm:text-3xl">唱猜</p>
                       <p className="mt-1 text-[8px] font-bold uppercase tracking-[0.36em] text-ink/55">Song Party</p>
                     </div>
-                    <div className="absolute inset-0 bg-[repeating-linear-gradient(90deg,transparent_0_18px,rgba(11,10,16,0.06)_18px_19px)]" />
+                    <div className="absolute inset-0 bg-[repeating-linear-gradient(90deg,transparent_0_18px,rgba(0,0,0,0.12)_18px_19px)]" />
                   </div>
-                  <div className="absolute left-1/2 top-1/2 h-3 w-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#17120d] ring-4 ring-white/10" />
+                  <div className="absolute left-1/2 top-1/2 h-3 w-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#080908] ring-4 ring-white/10" />
                 </div>
               </div>
 
@@ -200,7 +201,7 @@ export function HomeScreen({
               <motion.div
                 animate={{ y: [0, -6, 0] }}
                 transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-                className="absolute bottom-[30%] left-1/2 z-20 -translate-x-1/2 rounded-2xl border border-white/15 bg-[#241c14]/90 px-4 py-3 shadow-2xl backdrop-blur-xl"
+                className="absolute bottom-[30%] left-1/2 z-20 -translate-x-1/2 rounded-2xl border border-white/15 bg-[#121512]/90 px-4 py-3 shadow-2xl backdrop-blur-xl"
               >
                 <div className="flex items-center gap-3">
                   <span className="flex h-9 w-9 items-center justify-center rounded-full bg-acid/15 text-acid">
@@ -213,9 +214,11 @@ export function HomeScreen({
                 </div>
               </motion.div>
 
-              <div className="absolute right-[7%] top-[2%] z-20 rounded-full border border-acid/30 bg-acid/10 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.18em] text-acid backdrop-blur">
-                快速揭曉
-              </div>
+              <img
+                src={christmasRingsLogo}
+                alt="十年愛班聖誕趴標誌"
+                className="pointer-events-none absolute right-[5%] top-[2%] z-20 aspect-[1.75] w-[34%] min-w-[148px] max-w-[188px] rounded-[14px] border border-white/60 bg-cream p-1 shadow-2xl"
+              />
             </div>
           </motion.div>
         </div>
@@ -257,7 +260,7 @@ export function HomeScreen({
             </div>
           </div>
 
-          <div className="relative rounded-[30px] border border-white/10 bg-[#1f1812]/80 p-5 shadow-[0_30px_80px_-50px_rgba(0,0,0,1)] backdrop-blur sm:p-7">
+          <div className="relative rounded-[30px] border border-white/10 bg-[#151815]/80 p-5 shadow-[0_30px_80px_-50px_rgba(0,0,0,1)] backdrop-blur sm:p-7">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <span className="h-2 w-2 rounded-full bg-acid" />
@@ -289,7 +292,7 @@ export function HomeScreen({
                     >
                       <span
                         className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-[11px] font-bold text-ink"
-                        style={{ backgroundColor: active ? language.dot : "rgba(255,255,255,0.12)", color: active ? "#17120d" : "rgba(255,255,255,0.4)" }}
+                        style={{ backgroundColor: active ? language.dot : "rgba(255,255,255,0.12)", color: active ? "#080908" : "rgba(255,255,255,0.4)" }}
                       >
                         {active ? <Check className="h-3.5 w-3.5" /> : language.code}
                       </span>
@@ -330,7 +333,7 @@ export function HomeScreen({
               </div>
               <div>
                 <div className="flex items-center gap-2 text-sm font-semibold text-cream">
-                  <Timer className="h-4 w-4 text-violet" /> 猜歌倒數
+                  <Timer className="h-4 w-4 text-sage" /> 猜歌倒數
                 </div>
                 <div className="mt-3 grid grid-cols-2 gap-2">
                   {timerOptions.map((option) => {
@@ -342,7 +345,7 @@ export function HomeScreen({
                         onClick={() => onSettingsChange({ ...settings, timer: option.value })}
                         className={cn(
                           "rounded-xl border px-3 py-2.5 text-xs font-semibold transition",
-                          active ? "border-violet/50 bg-violet/15 text-cream" : "border-white/10 bg-white/[0.02] text-white/55 hover:border-white/20"
+                          active ? "border-sage/50 bg-sage/15 text-cream" : "border-white/10 bg-white/[0.02] text-white/55 hover:border-white/20"
                         )}
                       >
                         {option.label}
@@ -393,7 +396,7 @@ export function HomeScreen({
       <section className="mx-auto max-w-7xl px-5 pb-16 sm:px-8 lg:pb-24">
         <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
           <div>
-            <p className="text-[11px] font-semibold tracking-wide text-violet">玩法說明</p>
+            <p className="text-[11px] font-semibold tracking-wide text-sage">玩法說明</p>
             <h2 className="mt-3 font-display text-3xl font-black text-cream sm:text-4xl">遊戲流程</h2>
           </div>
           <p className="max-w-sm text-xs leading-relaxed text-white/35">
@@ -424,8 +427,8 @@ export function HomeScreen({
               icon: Trophy,
               title: "揭曉答案並記分",
               body: "主持人揭曉歌名與歌手，並依班級規則將分數記在黑板上。",
-              tint: "from-violet/15",
-              iconColor: "text-violet",
+              tint: "from-sage/15",
+              iconColor: "text-sage",
             },
           ].map((step, index) => (
             <motion.article
@@ -448,7 +451,7 @@ export function HomeScreen({
           ))}
         </div>
 
-        <div className="mt-10 flex flex-col items-start justify-between gap-5 rounded-[24px] border border-white/10 bg-[#1f1812] p-6 sm:flex-row sm:items-center">
+        <div className="mt-10 flex flex-col items-start justify-between gap-5 rounded-[24px] border border-white/10 bg-[#151815] p-6 sm:flex-row sm:items-center">
           <div className="flex items-center gap-4">
             <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-acid/10 text-acid">
               <Library className="h-5 w-5" />

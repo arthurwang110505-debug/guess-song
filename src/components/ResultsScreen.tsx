@@ -66,7 +66,7 @@ export function ResultsScreen({ session, allSongs, isNewBest, onReplay, onHome, 
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6 }}
-        className="relative overflow-hidden rounded-[32px] border border-white/10 bg-[#1f1812] p-6 sm:p-10"
+        className="relative overflow-hidden rounded-[32px] border border-white/10 bg-[#151815] p-6 sm:p-10"
       >
         <div className="pointer-events-none absolute -right-20 -top-24 h-64 w-64 rounded-full bg-acid/15 blur-3xl" />
         <div className="pointer-events-none absolute -bottom-28 -left-20 h-64 w-64 rounded-full bg-punch/15 blur-3xl" />
@@ -119,7 +119,7 @@ export function ResultsScreen({ session, allSongs, isNewBest, onReplay, onHome, 
                 cy="70"
                 r="58"
                 fill="none"
-                stroke="#e9b44c"
+                stroke="#abffaf"
                 strokeWidth="9"
                 strokeLinecap="round"
                 strokeDasharray={2 * Math.PI * 58}
@@ -147,25 +147,25 @@ export function ResultsScreen({ session, allSongs, isNewBest, onReplay, onHome, 
             ? [
                 { label: "已揭曉題目", value: `${total} / ${target}`, icon: Target, tint: "text-acid" },
                 { label: "本輪語言", value: `${languageSpread} 種`, icon: Sparkles, tint: "text-punch" },
-                { label: "播放時長", value: `${minutesPlayed} 分`, icon: Clock3, tint: "text-violet" },
-                { label: "派對計分", value: "黑板記錄", icon: Disc3, tint: "text-orange-300" },
+                { label: "播放時長", value: `${minutesPlayed} 分`, icon: Clock3, tint: "text-sage" },
+                { label: "派對計分", value: "黑板記錄", icon: Disc3, tint: "text-punch" },
               ]
             : isChallenge
               ? [
                   { label: "完成歌曲", value: `${total} / ${target}`, icon: Target, tint: "text-acid" },
                   { label: "覆蓋語言", value: `${languageSpread} 種`, icon: Sparkles, tint: "text-punch" },
-                  { label: "聽過曲長", value: `${minutesPlayed} 分`, icon: Clock3, tint: "text-violet" },
-                  { label: "剩餘歌曲", value: `${Math.max(0, target - total)} 首`, icon: Disc3, tint: "text-orange-300" },
+                  { label: "聽過曲長", value: `${minutesPlayed} 分`, icon: Clock3, tint: "text-sage" },
+                  { label: "剩餘歌曲", value: `${Math.max(0, target - total)} 首`, icon: Disc3, tint: "text-punch" },
                 ]
               : [
                 { label: "本局得分", value: score.toLocaleString(), icon: Trophy, tint: "text-acid" },
                 { label: "答對歌曲", value: `${correct} / ${total}`, icon: Target, tint: "text-punch" },
-                { label: "最長連勝", value: `${session.bestStreak} 首`, icon: Flame, tint: "text-orange-300" },
+                { label: "最長連勝", value: `${session.bestStreak} 首`, icon: Flame, tint: "text-punch" },
                 {
                   label: "平均作答",
                   value: `${total ? Math.round(session.answers.reduce((sum, answer) => sum + answer.secondsLeft, 0) / total) : 0} 秒`,
                   icon: Clock3,
-                  tint: "text-violet",
+                  tint: "text-sage",
                 },
               ]
           ).map((stat) => (
@@ -187,7 +187,7 @@ export function ResultsScreen({ session, allSongs, isNewBest, onReplay, onHome, 
           <button
             type="button"
             onClick={onReplay}
-            className="group inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-acid px-6 py-3.5 text-sm font-bold text-ink transition hover:bg-[#f2c96e]"
+            className="group inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-acid px-6 py-3.5 text-sm font-bold text-ink transition hover:bg-[#c4ffc9]"
           >
             <RotateCcw className="h-4 w-4" />
             {isParty ? "再開一輪猜歌" : isChallenge ? "再挑戰一次全曲庫" : "再玩一局（不會重複歌單）"}
