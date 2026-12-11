@@ -371,7 +371,7 @@ export function GameScreen({
                     cy="42"
                     r="34"
                     fill="none"
-                    stroke={urgent ? "#fa8282" : "#abffaf"}
+                    stroke={urgent ? "#fa5757" : "#abffaf"}
                     strokeWidth="6"
                     strokeLinecap="round"
                     strokeDasharray={2 * Math.PI * 34}

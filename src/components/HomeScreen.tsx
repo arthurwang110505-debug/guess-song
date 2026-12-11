@@ -94,7 +94,7 @@ export function HomeScreen({
               <span className="relative inline-block text-acid">
                 全班一起玩。
                 <svg className="absolute -bottom-2 left-0 w-full" height="12" viewBox="0 0 300 12" fill="none" preserveAspectRatio="none" aria-hidden="true">
-                  <path d="M2 9C62 3 150 2 298 6" stroke="#fa8282" strokeWidth="4" strokeLinecap="round" />
+                  <path d="M2 9C62 3 150 2 298 6" stroke="#fa5757" strokeWidth="4" strokeLinecap="round" />
                 </svg>
               </span>
             </h1>
