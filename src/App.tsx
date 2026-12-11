@@ -16,6 +16,14 @@ import { GameScreen } from "@/components/GameScreen";
 import { ResultsScreen } from "@/components/ResultsScreen";
 import { LibraryScreen } from "@/components/LibraryScreen";
 import { ResearchModal } from "@/components/ResearchModal";
+import { HostSheetScreen } from "@/components/HostSheetScreen";
+import {
+  createHostSheet,
+  decodeHostSheetFromHash,
+  encodeHostSheetUrl,
+  loadHostSheet,
+  saveHostSheet,
+} from "@/lib/hostSheet";
 import {
   SONGS,
   applyOverrides,
@@ -40,7 +48,7 @@ import type {
 import { cn } from "@/utils/cn";
 import christmasHorizontalLogo from "@/assets/christmas-horizontal-logo.png?inline";
 
-type Screen = "home" | "game" | "results" | "library";
+type Screen = "home" | "game" | "results" | "library" | "host-sheet";
 
 export default function App() {
   const [settings, setSettings] = useState<Settings>(() => loadSettings());
@@ -54,9 +62,41 @@ export default function App() {
   const [researchOpen, setResearchOpen] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
+  // #host=... 是主持人手機 / 其他裝置的核對單連結（順序編在 URL 裡，不用後端）
+  const [hashSheet, setHashSheet] = useState(() =>
+    typeof window === "undefined" ? null : decodeHostSheetFromHash(window.location.hash)
+  );
+  const [hasHostSheet, setHasHostSheet] = useState<boolean>(() => Boolean(loadHostSheet()));
 
   const songs = useMemo(() => applyOverrides(SONGS, overrides), [overrides]);
   const currentSong = session?.songs[index];
+
+  // 偵測 #host= 連結（手機開啟、或主持人視窗用 hash 開啟時）
+  useEffect(() => {
+    const onHashChange = () => setHashSheet(decodeHostSheetFromHash(window.location.hash));
+    window.addEventListener("hashchange", onHashChange);
+    return () => window.removeEventListener("hashchange", onHashChange);
+  }, []);
+
+  // 開局 / 推進題號 / 揭曉時，同步主持人核對單（同台電腦第二個視窗會即時跟上）
+  useEffect(() => {
+    if (!session) return;
+    const existing = loadHostSheet();
+    const sheet =
+      existing && existing.songIds.length === session.songs.length
+        ? {
+            ...existing,
+            currentIndex: index,
+            revealedIds: session.answers.map((answer) => answer.songId),
+          }
+        : {
+            ...createHostSheet(session.kind, session.songs),
+            currentIndex: index,
+            revealedIds: session.answers.map((answer) => answer.songId),
+          };
+    saveHostSheet(sheet);
+    setHasHostSheet(true);
+  }, [session, index]);
 
   useEffect(() => {
     saveSettings(settings);
@@ -111,14 +151,18 @@ export default function App() {
         playedIds: Array.from(new Set([...result.progress.playedIds, ...drawnIds])),
       });
     }
+    const kind = isChallenge ? "challenge" : "party";
     setSession({
       songs: result.sessionSongs,
       answers: [],
       score: 0,
       streak: 0,
       bestStreak: 0,
-      kind: isChallenge ? "challenge" : "party",
+      kind,
     });
+    // 開局當下就把實際抽到的順序寫成主持人核對單（不用後端）
+    saveHostSheet(createHostSheet(kind, result.sessionSongs));
+    setHasHostSheet(true);
     setNewBest(false);
     setIndex(0);
     setScreen("game");
@@ -126,6 +170,28 @@ export default function App() {
     if (result.poolExhausted) {
       setToast("你已經聽過所選語言的全部歌曲，歌單已自動重置。");
     }
+  };
+
+  /** 在同台電腦開主持人視窗（雙螢幕：投影 + 主持人螢幕），題號會即時同步。 */
+  const openHostWindow = () => {
+    const sheet = loadHostSheet();
+    if (!sheet) {
+      setToast("請先開始遊戲，核對單會依本局順序自動產生。");
+      return;
+    }
+    const url = encodeHostSheetUrl(sheet);
+    window.open(url, "_blank", "noopener,noreferrer,width=480,height=800");
+    setToast("已開啟主持人視窗：請勿投影此視窗。");
+  };
+
+  /** 在目前視窗切換到主持人核對單（適合主持人自己看，不適合投影）。 */
+  const openHostSheetInPlace = () => {
+    if (!loadHostSheet()) {
+      setToast("請先開始遊戲，核對單會依本局順序自動產生。");
+      return;
+    }
+    setScreen("host-sheet");
+    setMenuOpen(false);
   };
 
   const handleReveal = (record: AnswerRecord) => {
@@ -237,11 +303,27 @@ export default function App() {
     }
   };
 
-  const showHeader = screen !== "game";
+  const showHeader = screen !== "game" && !hashSheet;
   const navItems: { key: Screen; label: string; icon: typeof Home }[] = [
     { key: "home", label: "派對首頁", icon: Home },
     { key: "library", label: "歌曲資料庫", icon: Library },
   ];
+
+  // 手機 / 其他裝置開啟 #host= 連結時，直接顯示核對單（不用後端）
+  if (hashSheet) {
+    return (
+      <div className="min-h-screen bg-ink text-cream">
+        <HostSheetScreen
+          hashSheet={hashSheet}
+          allSongs={songs}
+          onClose={() => {
+            window.location.hash = "";
+            setHashSheet(null);
+          }}
+        />
+      </div>
+    );
+  }
 
   return (
     <div className="min-h-screen bg-ink text-cream">
@@ -380,12 +462,16 @@ export default function App() {
                 onOpenLibrary={() => openScreen("library")}
                 playedCount={progress.playedIds.length}
                 onResetProgress={resetProgress}
+                hasHostSheet={hasHostSheet}
+                onOpenHostSheet={openHostSheetInPlace}
+                onOpenHostWindow={openHostWindow}
               />
             )}
 
             {screen === "game" && currentSong && session && (
               <GameScreen
                 song={currentSong}
+                sessionSongs={session.songs}
                 index={index}
                 total={session.songs.length}
                 score={session.score}
@@ -395,6 +481,15 @@ export default function App() {
                 onReveal={handleReveal}
                 onNext={handleNext}
                 onQuit={quitGame}
+                onOpenHostSheet={openHostWindow}
+              />
+            )}
+
+            {screen === "host-sheet" && (
+              <HostSheetScreen
+                hashSheet={null}
+                allSongs={songs}
+                onClose={() => setScreen(session ? "game" : "home")}
               />
             )}
 
