@@ -5,15 +5,21 @@ import {
   ArrowRight,
   Check,
   Clock3,
+  Copy,
   Disc3,
   ExternalLink,
+  Eye,
+  EyeOff,
   Flame,
   Headphones,
   Lightbulb,
   Maximize2,
   Minimize2,
+  Monitor,
   Music2,
+  Printer,
   RotateCcw,
+  Smartphone,
   Sparkles,
   Trophy,
   Volume2,
@@ -27,12 +33,20 @@ import {
   formatTime,
   languageMeta,
 } from "@/lib/store";
+import {
+  buildHostSheetText,
+  createHostSheet,
+  downloadHostSheetText,
+  encodeHostSheetUrl,
+  loadHostSheet,
+} from "@/lib/hostSheet";
 import type { AnswerRecord, SessionKind, Settings, Song } from "@/types";
 import { cn } from "@/utils/cn";
 import christmasHorizontalLogo from "@/assets/christmas-horizontal-logo.png?inline";
 
 interface GameScreenProps {
   song: Song;
+  sessionSongs: Song[];
   index: number;
   total: number;
   score: number;
@@ -42,10 +56,12 @@ interface GameScreenProps {
   onReveal: (record: AnswerRecord) => void;
   onNext: () => void;
   onQuit: () => void;
+  onOpenHostSheet: () => void;
 }
 
 export function GameScreen({
   song,
+  sessionSongs,
   index,
   total,
   score,
@@ -55,6 +71,7 @@ export function GameScreen({
   onReveal,
   onNext,
   onQuit,
+  onOpenHostSheet,
 }: GameScreenProps) {
   // Track WHICH song was revealed instead of a bare boolean: when the next
   // song arrives, `revealed` is already false on the very first commit, so the
@@ -72,6 +89,9 @@ export function GameScreen({
   const [muted, setMuted] = useState(false);
   const [replaySignal, setReplaySignal] = useState(0);
   const [isFullscreen, setIsFullscreen] = useState(false);
+  /** 主持人按住偷看：只顯示文字答案，不揭曉、不跳副歌、不記分。 */
+  const [peeking, setPeeking] = useState(false);
+  const [hostLinkCopied, setHostLinkCopied] = useState(false);
   const resolvedRef = useRef(false);
   const gameRef = useRef<HTMLDivElement>(null);
 
@@ -104,6 +124,7 @@ export function GameScreen({
     setTimeLeft(settings.timer);
     setStarted(false);
     setPlaying(false);
+    setPeeking(false);
     resolvedRef.current = false;
   }, [settings.timer]);
 
@@ -166,9 +187,44 @@ export function GameScreen({
     handleReveal("reveal");
   };
 
+  // 主持人核對單連結：順序直接來自本局實際抽到的 sessionSongs，不用後端。
+  const hostSheetUrl = (() => {
+    const existing = loadHostSheet();
+    const sheet =
+      existing && existing.songIds.length === sessionSongs.length
+        ? existing
+        : createHostSheet(kind, sessionSongs);
+    return encodeHostSheetUrl(sheet);
+  })();
+
+  const copyHostLink = async () => {
+    try {
+      await navigator.clipboard.writeText(hostSheetUrl);
+      setHostLinkCopied(true);
+      window.setTimeout(() => setHostLinkCopied(false), 2000);
+    } catch {
+      window.prompt("請複製以下主持人核對連結到手機開啟：", hostSheetUrl);
+    }
+  };
+
+  const printHostSheet = () => {
+    const existing = loadHostSheet();
+    const sheet =
+      existing && existing.songIds.length === sessionSongs.length
+        ? existing
+        : createHostSheet(kind, sessionSongs);
+    downloadHostSheetText(buildHostSheetText(sheet, sessionSongs));
+  };
+
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
       if (["INPUT", "TEXTAREA", "SELECT"].includes((event.target as HTMLElement)?.tagName)) return;
+      // 按住 H 偷看答案，鬆開即隱藏（不揭曉、不記分）
+      if ((event.key === "h" || event.key === "H") && !revealed && !event.repeat) {
+        event.preventDefault();
+        setPeeking(true);
+        return;
+      }
       if ((event.key === "r" || event.key === "R") && !revealed) {
         event.preventDefault();
         reveal();
@@ -190,8 +246,15 @@ export function GameScreen({
         onNext();
       }
     };
+    const onKeyUp = (event: KeyboardEvent) => {
+      if (event.key === "h" || event.key === "H") setPeeking(false);
+    };
     window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
+    window.addEventListener("keyup", onKeyUp);
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      window.removeEventListener("keyup", onKeyUp);
+    };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [revealed, waitingForGrade, onNext, grade, reveal]);
 
@@ -326,10 +389,12 @@ export function GameScreen({
               <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-white/25">Shortcuts</span>
               {(isUnscored
                 ? [
+                    ["H（按住）", "主持人偷看"],
                     ["R", "揭曉答案"],
                     ["N", "下一首"],
                   ]
                 : [
+                    ["H（按住）", "主持人偷看"],
                     ["R", "揭曉答案"],
                     ["1 / 2", "自我評分"],
                     ["N", "下一首"],
@@ -410,6 +475,24 @@ export function GameScreen({
                 </span>
               </div>
 
+              {/* 主持人按住偷看：鬆開即隱藏，不揭曉、不記分 */}
+              {peeking && !revealed && (
+                <motion.div
+                  initial={{ opacity: 0, y: 8 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  className="mb-3 rounded-2xl border-2 border-punch/60 bg-punch/[0.08] p-4"
+                >
+                  <p className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-[0.18em] text-punch">
+                    <Eye className="h-3.5 w-3.5" /> 主持人偷看中 · 鬆開即隱藏
+                  </p>
+                  <h3 className="mt-2 font-display text-2xl font-black text-cream">{song.title}</h3>
+                  <p className="mt-1 text-sm text-white/70">{song.artist}</p>
+                  <p className="mt-2 text-[10px] leading-relaxed text-punch/80">
+                    ⚠️ 投影畫面也會同步顯示答案，請確認全班視線不在螢幕上；正式核對請改用下方主持人視窗 / 手機核對單。
+                  </p>
+                </motion.div>
+              )}
+
               <AnimatePresence mode="wait">
                 {!revealed ? (
                   <motion.div key="guess-actions" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
@@ -428,6 +511,66 @@ export function GameScreen({
                           ? `${total} 首挑戰不計分，揭曉就算完成一首。`
                           : "揭曉後自行評分，剩餘秒數越多分數越高。"}
                     </p>
+
+                    {/* 主持人核對工具：不用後端，順序來自本局實際抽選 */}
+                    <div className="mt-4 rounded-2xl border border-white/10 bg-white/[0.02] p-3">
+                      <p className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-[0.18em] text-white/40">
+                        <Eye className="h-3.5 w-3.5 text-acid" /> 主持人核對（揭曉前）
+                      </p>
+                      <div className="mt-2.5 grid grid-cols-2 gap-2">
+                        <button
+                          type="button"
+                          onPointerDown={() => setPeeking(true)}
+                          onPointerUp={() => setPeeking(false)}
+                          onPointerLeave={() => setPeeking(false)}
+                          onPointerCancel={() => setPeeking(false)}
+                          onContextMenu={(event) => event.preventDefault()}
+                          className="flex items-center justify-center gap-1.5 rounded-xl border border-white/12 px-2 py-2.5 text-[11px] font-semibold text-white/70 transition hover:border-acid/50 hover:text-cream select-none"
+                          title="按住不放才顯示答案，鬆開即隱藏（投影畫面也會顯示）"
+                        >
+                          {peeking ? <EyeOff className="h-3.5 w-3.5" /> : <Eye className="h-3.5 w-3.5" />}
+                          按住偷看 (H)
+                        </button>
+                        <button
+                          type="button"
+                          onClick={onOpenHostSheet}
+                          className="flex items-center justify-center gap-1.5 rounded-xl border border-white/12 px-2 py-2.5 text-[11px] font-semibold text-white/70 transition hover:border-acid/50 hover:text-cream"
+                          title="在主持人自己的螢幕開啟完整核對單（請勿投影）"
+                        >
+                          <Monitor className="h-3.5 w-3.5" /> 主持人視窗
+                        </button>
+                        <button
+                          type="button"
+                          onClick={copyHostLink}
+                          className="flex items-center justify-center gap-1.5 rounded-xl border border-white/12 px-2 py-2.5 text-[11px] font-semibold text-white/70 transition hover:border-acid/50 hover:text-cream"
+                          title="複製連結到手機開啟（不用後端）"
+                        >
+                          {hostLinkCopied ? <Check className="h-3.5 w-3.5 text-acid" /> : <Smartphone className="h-3.5 w-3.5" />}
+                          {hostLinkCopied ? "已複製" : "手機核對連結"}
+                        </button>
+                        <button
+                          type="button"
+                          onClick={printHostSheet}
+                          className="flex items-center justify-center gap-1.5 rounded-xl border border-white/12 px-2 py-2.5 text-[11px] font-semibold text-white/70 transition hover:border-acid/50 hover:text-cream"
+                          title="下載本局順序文字檔，印出來帶進教室"
+                        >
+                          <Printer className="h-3.5 w-3.5" /> 列印 / 下載核對單
+                        </button>
+                      </div>
+                      <p className="mt-2 text-[10px] leading-relaxed text-white/35">
+                        核對單依本局實際抽選順序自動產生（每次開局不同），不用後端資料庫。
+                        「按住偷看」會同步出現在投影上，請勿在全班注視時使用。
+                      </p>
+                      <button
+                        type="button"
+                        onClick={copyHostLink}
+                        className="mt-2 hidden"
+                        aria-hidden="true"
+                        tabIndex={-1}
+                      >
+                        <Copy className="h-3 w-3" />
+                      </button>
+                    </div>
                   </motion.div>
                 ) : (
                   <motion.div

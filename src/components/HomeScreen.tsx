@@ -8,6 +8,7 @@ import {
   Eye,
   Headphones,
   Library,
+  Monitor,
   Play,
   RotateCcw,
   Sparkles,
@@ -26,6 +27,9 @@ interface HomeScreenProps {
   onOpenLibrary: () => void;
   playedCount: number;
   onResetProgress: () => void;
+  hasHostSheet?: boolean;
+  onOpenHostSheet?: () => void;
+  onOpenHostWindow?: () => void;
 }
 
 const roundOptions = [
@@ -50,6 +54,9 @@ export function HomeScreen({
   onOpenLibrary,
   playedCount,
   onResetProgress,
+  hasHostSheet,
+  onOpenHostSheet,
+  onOpenHostWindow,
 }: HomeScreenProps) {
   const counts = languageCounts(SONGS);
   const verifiedCount = SONGS.filter((song) => song.status === "verified").length;
@@ -386,6 +393,36 @@ export function HomeScreen({
                 >
                   <RotateCcw className="h-3 w-3" /> 重設進度
                 </button>
+              </div>
+            )}
+            {hasHostSheet && (
+              <div className="mt-4 rounded-xl border border-acid/25 bg-acid/[0.06] px-3 py-3">
+                <p className="flex items-center gap-1.5 text-[11px] font-bold text-cream">
+                  <Eye className="h-3.5 w-3.5 text-acid" /> 主持人核對單（本局實際順序）
+                </p>
+                <p className="mt-1 text-[10px] leading-relaxed text-white/45">
+                  揭曉前先在這裡核對答案，不用後端資料庫。請勿投影核對單。
+                </p>
+                <div className="mt-2 flex flex-wrap gap-2">
+                  {onOpenHostSheet && (
+                    <button
+                      type="button"
+                      onClick={onOpenHostSheet}
+                      className="inline-flex items-center gap-1.5 rounded-full bg-acid px-3 py-1.5 text-[11px] font-bold text-ink"
+                    >
+                      <Eye className="h-3 w-3" /> 開啟核對單
+                    </button>
+                  )}
+                  {onOpenHostWindow && (
+                    <button
+                      type="button"
+                      onClick={onOpenHostWindow}
+                      className="inline-flex items-center gap-1.5 rounded-full border border-white/15 px-3 py-1.5 text-[11px] font-semibold text-white/70"
+                    >
+                      <Monitor className="h-3 w-3" /> 開主持人視窗
+                    </button>
+                  )}
+                </div>
               </div>
             )}
           </div>
