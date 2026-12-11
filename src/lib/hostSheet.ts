@@ -5,14 +5,12 @@ import type { SessionKind, Song } from "@/types";
  *
  * 每次開局的抽歌順序都是隨機的（見 store.startGame 的 shuffle），
  * 所以核對單不能用固定歌單，必須在開局當下把「實際抽到的順序」
- * 記下來。做法：
- *  1. 開局時把 songIds 順序寫進 localStorage（同台電腦的第二個視窗
- *     用 storage 事件即時同步，適合雙螢幕：投影 + 主持人螢幕）。
- *  2. 把順序編進 URL hash（#host=party:17,4,26,...），主持人複製連結
- *     到手機開啟即可——歌單資料本來就打包在前端 JS 裡，手機不需要連後端。
- *  3. 也可以直接列印 / 下載文字檔，紙本帶進教室。
- *
- * 三種方式都不需要伺服器、不需要資料庫、不需要登入。
+ * 記下來。做法只有兩種，都不需要伺服器、不需要資料庫、不需要登入：
+ *  1. 主持人視窗：開局時把 songIds 順序寫進 localStorage，同台電腦的
+ *     第二個視窗用 storage 事件即時同步（雙螢幕：投影 + 主持人螢幕）。
+ *  2. 手機核對連結：把順序編進 URL hash（#host=party:17,4,26,...），
+ *     主持人複製連結到手機開啟即可——歌單資料本來就打包在前端 JS 裡，
+ *     手機不需要連後端。
  */
 
 export interface HostSheet {
@@ -92,32 +90,4 @@ export function decodeHostSheetFromHash(hash: string): DecodedHostSheet | null {
     .filter((id) => Number.isInteger(id) && id > 0);
   if (!songIds.length) return null;
   return { kind, songIds };
-}
-
-/** 把核對單轉成純文字，方便複製到記事本 / 下載 / 列印。 */
-export function buildHostSheetText(sheet: HostSheet, songsInOrder: Song[]): string {
-  const kindLabel =
-    sheet.kind === "challenge" ? "全曲庫挑戰" : sheet.kind === "classic" ? "猜歌遊戲" : "班級派對";
-  const lines = [
-    `主持人核對單（${kindLabel} · 共 ${songsInOrder.length} 題）`,
-    `本局順序為實際抽選結果，每次開局都會不同。請勿投影此單。`,
-    "",
-    ...songsInOrder.map((song, index) => {
-      const revealed = sheet.revealedIds.includes(song.id) ? " ✓已揭曉" : "";
-      return `${String(index + 1).padStart(2, "0")}. ${song.title} — ${song.artist}（${song.languageLabel}）${revealed}`;
-    }),
-  ];
-  return lines.join("\n");
-}
-
-export function downloadHostSheetText(text: string, filename = "host-sheet.txt") {
-  const blob = new Blob([text], { type: "text/plain;charset=utf-8" });
-  const url = URL.createObjectURL(blob);
-  const anchor = document.createElement("a");
-  anchor.href = url;
-  anchor.download = filename;
-  document.body.appendChild(anchor);
-  anchor.click();
-  anchor.remove();
-  URL.revokeObjectURL(url);
 }

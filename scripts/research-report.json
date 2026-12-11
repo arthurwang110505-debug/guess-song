@@ -1250,5 +1250,32 @@
         "oembedTitle": "林俊傑 JJ Lin【江南 River South】官方完整版 MV"
       }
     ]
+  },
+  {
+    "id": 48,
+    "lang": "中",
+    "title": "我對緣分小心翼翼",
+    "artist": "林俊傑",
+    "videoId": "Zaz8eiuym2s",
+    "videoTitle": "我對緣分小心翼翼-林俊傑 歌詞字幕版",
+    "channel": "MuSiC CC",
+    "timingSource": "structure-estimate",
+    "confidence": "medium",
+    "chorusStartTime": 81,
+    "previewStartTime": 58,
+    "duration": 272,
+    "lyricsMatched": null,
+    "candidateCount": 1,
+    "candidates": [
+      {
+        "videoId": "Zaz8eiuym2s",
+        "title": "我對緣分小心翼翼-林俊傑 歌詞字幕版",
+        "channel": "MuSiC CC",
+        "duration": 272,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "我對緣分小心翼翼-林俊傑 歌詞字幕版"
+      }
+    ]
   }
 ]

@@ -36,5 +36,18 @@
   },
   "43": {
     "reason": "LRCLIB 條目長 2:36、官方 MV 長 3:45，長度差超出安全比例；不直接按比例縮放，先採同步歌詞首副歌 0:38、預聽 0:18，標為中信心供播放時覆核。"
+  },
+  "48": {
+    "reason": "指定影片為 MuSiC CC 歌詞字幕版（4:32）。參考公開同步歌詞時間戳，首副歌「我對緣分小心翼翼」約 1:20.6；預聽設在第二段主歌約 0:58、揭曉設在 1:21。所選影片尚未逐秒實際播放覆核，標為中信心，建議實際播放確認。（歌詞時間戳參考：https://www.kugeci.com/song/2yDRFwwg）",
+    "youtubeVideoId": "Zaz8eiuym2s",
+    "youtubeUrl": "https://www.youtube.com/watch?v=Zaz8eiuym2s",
+    "videoTitle": "我對緣分小心翼翼-林俊傑 歌詞字幕版",
+    "channel": "MuSiC CC",
+    "duration": 272,
+    "previewStartTime": 58,
+    "chorusStartTime": 81,
+    "timingSource": "structure-estimate",
+    "confidence": "medium",
+    "lyricsMatched": null
   }
 }
