@@ -1577,5 +1577,40 @@
         "oembedTitle": "林俊傑 JJ Lin【江南 River South】官方完整版 MV"
       }
     ]
+  },
+  {
+    "id": 48,
+    "title": "我對緣分小心翼翼",
+    "artist": "林俊傑",
+    "language": "Mandarin",
+    "languageLabel": "中文",
+    "languageCode": "中",
+    "genre": "C-POP",
+    "youtubeVideoId": "Zaz8eiuym2s",
+    "youtubeUrl": "https://www.youtube.com/watch?v=Zaz8eiuym2s",
+    "previewStartTime": 58,
+    "chorusStartTime": 81,
+    "status": "verified",
+    "duration": 272,
+    "videoTitle": "我對緣分小心翼翼-林俊傑 歌詞字幕版",
+    "channel": "MuSiC CC",
+    "timingSource": "structure-estimate",
+    "confidence": "medium",
+    "lyricsApi": null,
+    "lyricsMatched": null,
+    "candidateCount": 1,
+    "reason": "指定影片為 MuSiC CC 歌詞字幕版（4:32）。參考公開同步歌詞時間戳，首副歌「我對緣分小心翼翼」約 1:20.6；預聽設在第二段主歌約 0:58、揭曉設在 1:21。所選影片尚未逐秒實際播放覆核，標為中信心，建議實際播放確認。（歌詞時間戳參考：https://www.kugeci.com/song/2yDRFwwg）",
+    "manualReview": true,
+    "candidates": [
+      {
+        "videoId": "Zaz8eiuym2s",
+        "title": "我對緣分小心翼翼-林俊傑 歌詞字幕版",
+        "channel": "MuSiC CC",
+        "duration": 272,
+        "score": 115,
+        "embeddable": true,
+        "oembedTitle": "我對緣分小心翼翼-林俊傑 歌詞字幕版"
+      }
+    ]
   }
 ]

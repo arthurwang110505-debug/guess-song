@@ -3,19 +3,14 @@ import { motion } from "framer-motion";
 import {
   AlertTriangle,
   Check,
-  Copy,
-  Download,
   Eye,
   EyeOff,
   Home,
-  Printer,
   Smartphone,
 } from "lucide-react";
 import type { HostSheet } from "@/lib/hostSheet";
 import {
-  buildHostSheetText,
   clearHostSheet,
-  downloadHostSheetText,
   loadHostSheet,
 } from "@/lib/hostSheet";
 import { formatTime } from "@/lib/store";
@@ -40,7 +35,6 @@ export function HostSheetScreen({ hashSheet, allSongs, onClose }: HostSheetScree
   const [liveSheet, setLiveSheet] = useState<HostSheet | null>(() =>
     isHashMode ? null : loadHostSheet()
   );
-  const [copied, setCopied] = useState(false);
   // hash 模式下主持人可手動點選目前題號（手機無法即時同步）
   const [manualIndex, setManualIndex] = useState(0);
 
@@ -81,24 +75,6 @@ export function HostSheetScreen({ hashSheet, allSongs, onClose }: HostSheetScree
   const currentSong = songsInOrder[currentIndex];
   const revealedCount = sheet?.revealedIds.length ?? 0;
 
-  const handleCopy = async () => {
-    if (!sheet) return;
-    const text = buildHostSheetText(sheet, songsInOrder);
-    try {
-      await navigator.clipboard.writeText(text);
-      setCopied(true);
-      window.setTimeout(() => setCopied(false), 2000);
-    } catch {
-      // clipboard 不可用時改用下載
-      downloadHostSheetText(text);
-    }
-  };
-
-  const handleDownload = () => {
-    if (!sheet) return;
-    downloadHostSheetText(buildHostSheetText(sheet, songsInOrder));
-  };
-
   const handleClear = () => {
     clearHostSheet();
     setLiveSheet(null);
@@ -129,7 +105,7 @@ export function HostSheetScreen({ hashSheet, allSongs, onClose }: HostSheetScree
     sheet.kind === "challenge" ? "全曲庫挑戰" : sheet.kind === "classic" ? "猜歌遊戲" : "班級派對";
 
   return (
-    <div className="host-sheet-print mx-auto max-w-3xl px-5 py-8 sm:px-8 sm:py-12">
+    <div className="mx-auto max-w-3xl px-5 py-8 sm:px-8 sm:py-12">
       <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4 }}>
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div>
@@ -154,7 +130,7 @@ export function HostSheetScreen({ hashSheet, allSongs, onClose }: HostSheetScree
           <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-punch" />
           <p className="text-xs leading-relaxed text-white/60">
             這一頁就是答案清單，<strong className="text-cream">絕對不要投影到全班螢幕</strong>。
-            建議放在主持人自己的螢幕、手機，或印出來帶進教室。
+            請放在主持人自己的螢幕或手機上。
             {isHashMode
               ? " 你現在是手機 / 其他裝置模式：此為靜態順序，不會即時同步，請點選下方題號自行對照。"
               : " 同台電腦的第二個視窗會自動同步題號；手機連結則是靜態順序。"}
@@ -179,29 +155,7 @@ export function HostSheetScreen({ hashSheet, allSongs, onClose }: HostSheetScree
           </div>
         )}
 
-        <div className="host-sheet-actions mt-5 flex flex-wrap gap-2">
-          <button
-            type="button"
-            onClick={() => window.print()}
-            className="inline-flex items-center gap-2 rounded-full bg-cream px-4 py-2.5 text-xs font-bold text-ink transition hover:bg-white"
-          >
-            <Printer className="h-4 w-4" /> 列印核對單
-          </button>
-          <button
-            type="button"
-            onClick={handleCopy}
-            className="inline-flex items-center gap-2 rounded-full border border-white/15 px-4 py-2.5 text-xs font-semibold text-white/75 transition hover:border-white/30 hover:text-cream"
-          >
-            {copied ? <Check className="h-4 w-4 text-acid" /> : <Copy className="h-4 w-4" />}
-            {copied ? "已複製" : "複製文字"}
-          </button>
-          <button
-            type="button"
-            onClick={handleDownload}
-            className="inline-flex items-center gap-2 rounded-full border border-white/15 px-4 py-2.5 text-xs font-semibold text-white/75 transition hover:border-white/30 hover:text-cream"
-          >
-            <Download className="h-4 w-4" /> 下載 .txt
-          </button>
+        <div className="mt-5 flex flex-wrap gap-2">
           {!isHashMode && (
             <button
               type="button"

@@ -165,25 +165,3 @@ audio::-webkit-media-controls-panel {
     transition-duration: 0.01ms !important;
   }
 }
-
-/* 主持人核對單列印：白底黑字，只印清單 */
-@media print {
-  body {
-    background: #fff !important;
-    color: #111 !important;
-  }
-  .host-sheet-print {
-    max-width: none !important;
-    padding: 0 !important;
-  }
-  .host-sheet-print * {
-    color: #111 !important;
-    border-color: #ccc !important;
-    background: #fff !important;
-    box-shadow: none !important;
-    text-shadow: none !important;
-  }
-  .host-sheet-actions {
-    display: none !important;
-  }
-}
