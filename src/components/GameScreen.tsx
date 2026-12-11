@@ -29,6 +29,7 @@ import {
 } from "@/lib/store";
 import type { AnswerRecord, SessionKind, Settings, Song } from "@/types";
 import { cn } from "@/utils/cn";
+import christmasHorizontalLogo from "@/assets/christmas-horizontal-logo.png?inline";
 
 interface GameScreenProps {
   song: Song;
@@ -217,6 +218,11 @@ export function GameScreen({
         >
           <ArrowLeft className="h-4 w-4" /> {isChallenge ? "結束並結算" : "結束本輪"}
         </button>
+        <img
+          src={christmasHorizontalLogo}
+          alt="十年愛班聖誕趴"
+          className="hidden h-auto w-[155px] object-contain opacity-90 lg:block"
+        />
 
         <div className="order-3 flex w-full items-center gap-3 sm:order-none sm:w-auto">
           <span className="text-xs font-bold text-white/65">題目</span>
@@ -253,7 +259,7 @@ export function GameScreen({
           {!isUnscored && (
             <>
               <span className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.03] px-3 py-2 text-[11px] font-semibold text-white/60">
-                <Flame className={cn("h-3.5 w-3.5", streak > 1 ? "text-orange-400" : "text-white/30")} />
+                <Flame className={cn("h-3.5 w-3.5", streak > 1 ? "text-punch" : "text-white/30")} />
                 {streak} 連勝
               </span>
               <span className="inline-flex items-center gap-1.5 rounded-full border border-acid/25 bg-acid/[0.08] px-3 py-2 text-xs font-bold text-acid">
@@ -347,7 +353,7 @@ export function GameScreen({
 
         {/* Guess panel */}
         <div className="lg:sticky lg:top-24">
-          <div className="overflow-hidden rounded-[26px] border border-white/10 bg-[#1f1812]/90 shadow-[0_30px_80px_-50px_rgba(0,0,0,1)] backdrop-blur">
+          <div className="overflow-hidden rounded-[26px] border border-white/10 bg-[#151815]/90 shadow-[0_30px_80px_-50px_rgba(0,0,0,1)] backdrop-blur">
             <div className="flex items-center justify-between gap-4 border-b border-white/10 p-5">
               <div>
                 <p className="text-xs font-bold tracking-wide text-punch sm:text-sm">
@@ -365,7 +371,7 @@ export function GameScreen({
                     cy="42"
                     r="34"
                     fill="none"
-                    stroke={urgent ? "#e4572e" : "#e9b44c"}
+                    stroke={urgent ? "#fa8282" : "#abffaf"}
                     strokeWidth="6"
                     strokeLinecap="round"
                     strokeDasharray={2 * Math.PI * 34}
@@ -399,7 +405,7 @@ export function GameScreen({
                   <Music2 className="h-3 w-3" style={{ color: language.dot }} /> {song.languageLabel} · {language.english}
                 </span>
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-white/10 px-2.5 py-1 text-[10px] font-semibold text-white/40">
-                  <Sparkles className="h-3 w-3 text-violet" />
+                  <Sparkles className="h-3 w-3 text-sage" />
                   {isParty ? "舉手搶答 · 黑板計分" : isChallenge ? "不計分 · 完成度就是成績" : "猜中 +時間 × 8"}
                 </span>
               </div>
@@ -508,7 +514,7 @@ export function GameScreen({
                           <button
                             type="button"
                             onClick={() => grade(true)}
-                            className="flex items-center justify-center gap-2 rounded-xl bg-acid px-4 py-3 text-sm font-bold text-ink transition hover:bg-[#f2c96e]"
+                            className="flex items-center justify-center gap-2 rounded-xl bg-acid px-4 py-3 text-sm font-bold text-ink transition hover:bg-[#c4ffc9]"
                           >
                             <Check className="h-4 w-4" /> 猜中了
                           </button>
@@ -533,7 +539,7 @@ export function GameScreen({
                           type="button"
                           onClick={onNext}
                           className={cn(
-                            "group mt-3 flex w-full items-center justify-center gap-2 rounded-xl bg-acid px-4 font-bold text-ink transition hover:bg-[#f2c96e]",
+                            "group mt-3 flex w-full items-center justify-center gap-2 rounded-xl bg-acid px-4 font-bold text-ink transition hover:bg-[#c4ffc9]",
                             isParty ? "py-5 text-xl sm:text-2xl" : "py-3.5 text-sm"
                           )}
                         >

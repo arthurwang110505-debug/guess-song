@@ -132,7 +132,7 @@ export function LibraryScreen({
         <button
           type="button"
           onClick={onStart}
-          className="inline-flex items-center gap-2 rounded-full bg-acid px-5 py-3 text-sm font-bold text-ink transition hover:bg-[#f2c96e]"
+          className="inline-flex items-center gap-2 rounded-full bg-acid px-5 py-3 text-sm font-bold text-ink transition hover:bg-[#c4ffc9]"
         >
           <Sparkles className="h-4 w-4" /> 直接開始遊戲
         </button>
@@ -156,7 +156,7 @@ export function LibraryScreen({
       </div>
 
       {/* Filters */}
-      <div className="sticky top-[68px] z-20 mt-6 rounded-2xl border border-white/10 bg-[#16110d]/90 p-3 backdrop-blur-xl">
+      <div className="sticky top-[68px] z-20 mt-6 rounded-2xl border border-white/10 bg-[#101310]/90 p-3 backdrop-blur-xl">
         <div className="flex flex-col gap-3 lg:flex-row lg:items-center">
           <div className="relative flex-1">
             <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-white/30" />
@@ -258,7 +258,7 @@ export function LibraryScreen({
                     song.confidence === "high"
                       ? "bg-acid/10 text-acid/80"
                       : song.confidence === "medium"
-                        ? "bg-orange-400/10 text-orange-300/80"
+                        ? "bg-punch/10 text-punch/80"
                         : "bg-white/6 text-white/35"
                   )}
                   title={TIMING_SOURCE_LABEL[song.timingSource] ?? song.timingSource}
@@ -266,7 +266,7 @@ export function LibraryScreen({
                   {confidenceLabel(song.confidence)}
                 </span>
                 {song.manualReview && (
-                  <span className="rounded-full bg-violet/10 px-2 py-1 text-[9px] font-semibold text-violet/90">人工</span>
+                  <span className="rounded-full bg-sage/10 px-2 py-1 text-[9px] font-semibold text-sage/90">人工</span>
                 )}
               </div>
 
@@ -284,7 +284,7 @@ export function LibraryScreen({
                 <button
                   type="button"
                   onClick={() => openEditor(song)}
-                  className="flex h-8 w-8 items-center justify-center rounded-lg border border-white/10 text-white/40 transition hover:border-violet/40 hover:text-violet"
+                  className="flex h-8 w-8 items-center justify-center rounded-lg border border-white/10 text-white/40 transition hover:border-sage/40 hover:text-sage"
                   aria-label={`編輯 ${song.title} 的影片`}
                 >
                   <PencilLine className="h-3.5 w-3.5" />
@@ -327,11 +327,11 @@ export function LibraryScreen({
               exit={{ y: 20, opacity: 0 }}
               transition={{ type: "spring", stiffness: 280, damping: 28 }}
               onClick={(event) => event.stopPropagation()}
-              className="max-h-[92vh] w-full max-w-lg overflow-y-auto rounded-t-[28px] border border-white/10 bg-[#221a13] p-5 sm:rounded-[28px] sm:p-6"
+              className="max-h-[92vh] w-full max-w-lg overflow-y-auto rounded-t-[28px] border border-white/10 bg-[#151815] p-5 sm:rounded-[28px] sm:p-6"
             >
               <div className="flex items-start justify-between gap-4">
                 <div>
-                  <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-violet">Replace video · local only</p>
+                  <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-sage">Replace video · local only</p>
                   <h3 className="mt-1.5 font-display text-2xl font-black text-cream">替換影片來源</h3>
                   <p className="mt-1 text-xs text-white/40">{selected.title} — {selected.artist}</p>
                 </div>
@@ -367,7 +367,7 @@ export function LibraryScreen({
                     setError(null);
                   }}
                   placeholder="https://www.youtube.com/watch?v=…"
-                  className="mt-2 h-11 w-full rounded-xl border border-white/12 bg-white/[0.03] px-3 font-mono text-xs text-cream outline-none transition placeholder:text-white/20 focus:border-violet/50"
+                  className="mt-2 h-11 w-full rounded-xl border border-white/12 bg-white/[0.03] px-3 font-mono text-xs text-cream outline-none transition placeholder:text-white/20 focus:border-sage/50"
                 />
               </label>
               {error && <p className="mt-2 text-[11px] text-punch">{error}</p>}
@@ -381,7 +381,7 @@ export function LibraryScreen({
                         key={candidate.videoId}
                         type="button"
                         onClick={() => setInput(candidate.videoId)}
-                        className="flex w-full items-center gap-2 rounded-lg border border-white/8 bg-white/[0.02] px-2.5 py-2 text-left transition hover:border-violet/30 hover:bg-violet/5"
+                        className="flex w-full items-center gap-2 rounded-lg border border-white/8 bg-white/[0.02] px-2.5 py-2 text-left transition hover:border-sage/30 hover:bg-sage/5"
                       >
                         <img src={thumbnail(candidate.videoId, "mq")} alt="" className="h-8 w-12 rounded object-cover" />
                         <span className="min-w-0 flex-1">
@@ -408,7 +408,7 @@ export function LibraryScreen({
                 <button
                   type="button"
                   onClick={save}
-                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-acid px-4 py-3 text-sm font-bold text-ink transition hover:bg-[#f2c96e]"
+                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-acid px-4 py-3 text-sm font-bold text-ink transition hover:bg-[#c4ffc9]"
                 >
                   <Check className="h-4 w-4" /> 套用到遊戲
                 </button>

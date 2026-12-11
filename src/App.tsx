@@ -38,6 +38,7 @@ import type {
   VideoOverride,
 } from "@/types";
 import { cn } from "@/utils/cn";
+import christmasHorizontalLogo from "@/assets/christmas-horizontal-logo.png?inline";
 
 type Screen = "home" | "game" | "results" | "library";
 
@@ -246,27 +247,29 @@ export default function App() {
     <div className="min-h-screen bg-ink text-cream">
       <div className="pointer-events-none fixed inset-0 z-0">
         <div className="absolute -left-48 top-[-12%] h-[480px] w-[480px] rounded-full bg-punch/[0.07] blur-[130px]" />
-        <div className="absolute -right-40 top-[18%] h-[460px] w-[460px] rounded-full bg-violet/[0.08] blur-[140px]" />
+        <div className="absolute -right-40 top-[18%] h-[460px] w-[460px] rounded-full bg-sage/[0.08] blur-[140px]" />
         <div className="absolute bottom-[-20%] left-[25%] h-[420px] w-[420px] rounded-full bg-acid/[0.04] blur-[150px]" />
         <div className="grain absolute inset-0 opacity-[0.5]" />
       </div>
 
       {showHeader && (
-        <header className="sticky top-0 z-40 border-b border-white/8 bg-[#17120d]/80 backdrop-blur-xl">
+        <header className="sticky top-0 z-40 border-b border-white/8 bg-[#080908]/80 backdrop-blur-xl">
           <div className="mx-auto flex h-[68px] max-w-7xl items-center justify-between gap-4 px-4 sm:px-8">
             <button
               type="button"
               onClick={() => openScreen("home")}
               className="group flex items-center gap-3"
-              aria-label="回到派對首頁"
+              aria-label="回到十年愛班聖誕趴猜歌首頁"
             >
-              <span className="relative flex h-10 w-10 items-center justify-center rounded-full border border-white/10 bg-white/[0.04]">
-                <Disc3 className="h-5 w-5 animate-[spin_9s_linear_infinite] text-acid" />
-                <span className="absolute -right-0.5 -top-0.5 h-2 w-2 rounded-full bg-punch" />
-              </span>
-              <span className="text-left">
-                <span className="block text-[13px] font-bold tracking-[0.18em] text-cream">SONG PARTY</span>
-                <span className="block text-[9px] font-medium tracking-[0.2em] text-white/35">唱猜派對 · {SONGS.length}</span>
+              <img
+                src={christmasHorizontalLogo}
+                alt=""
+                aria-hidden="true"
+                className="h-auto w-[clamp(138px,22vw,255px)] max-w-[54vw] shrink-0 object-contain"
+              />
+              <span className="hidden border-l border-white/12 pl-3 text-left lg:block">
+                <span className="block text-[10px] font-bold tracking-[0.12em] text-cream">猜歌派對</span>
+                <span className="mt-0.5 block text-[9px] font-medium tracking-wide text-white/35">{SONGS.length} 首 · 班級同樂</span>
               </span>
             </button>
 
@@ -301,7 +304,7 @@ export default function App() {
               <button
                 type="button"
                 onClick={start}
-                className="hidden items-center gap-2 rounded-full bg-acid px-4 py-2.5 text-[11px] font-bold text-ink transition hover:bg-[#f2c96e] sm:inline-flex"
+                className="hidden items-center gap-2 rounded-full bg-acid px-4 py-2.5 text-[11px] font-bold text-ink transition hover:bg-[#c4ffc9] sm:inline-flex"
               >
                 <AudioLines className="h-3.5 w-3.5" /> 開始猜歌
               </button>
@@ -323,7 +326,7 @@ export default function App() {
                 initial={{ height: 0, opacity: 0 }}
                 animate={{ height: "auto", opacity: 1 }}
                 exit={{ height: 0, opacity: 0 }}
-                className="overflow-hidden border-t border-white/8 bg-[#1a140e] md:hidden"
+                className="overflow-hidden border-t border-white/8 bg-[#101310] md:hidden"
               >
                 <div className="space-y-1 px-4 py-3">
                   {navItems.map((item) => (
@@ -426,13 +429,13 @@ export default function App() {
       </main>
 
       {showHeader && (
-        <footer className="relative z-10 border-t border-white/8 bg-[#14100c]/60">
+        <footer className="relative z-10 border-t border-white/8 bg-[#0b0d0b]/60">
           <div className="mx-auto grid max-w-7xl gap-8 px-4 py-10 sm:px-8 md:grid-cols-[1.3fr_1fr_1fr]">
             <div>
               <div className="flex items-center gap-2.5">
                 <Disc3 className="h-5 w-5 text-acid" />
-                <span className="text-[12px] font-bold tracking-[0.18em] text-cream">SONG PARTY</span>
-                <span className="rounded-full bg-white/8 px-2 py-0.5 text-[8px] font-semibold uppercase tracking-wider text-white/40">Beta</span>
+                <span className="text-[12px] font-bold tracking-[0.14em] text-cream">十年愛班聖誕趴</span>
+                <span className="rounded-full bg-white/8 px-2 py-0.5 text-[8px] font-semibold uppercase tracking-wider text-white/40">Guess &amp; Reveal</span>
               </div>
               <p className="mt-3 max-w-xs text-[11px] leading-relaxed text-white/35">
                 適合班級活動的猜歌遊戲。共收錄 {SONGS.length} 首歌曲、{new Set(SONGS.map((song) => song.languageCode)).size} 種語言，由主持人操作播放與揭曉。
@@ -479,7 +482,7 @@ export default function App() {
             initial={{ opacity: 0, y: 18, scale: 0.97 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 12, scale: 0.98 }}
-            className="fixed bottom-5 left-1/2 z-[60] flex max-w-[calc(100vw-2rem)] -translate-x-1/2 items-center gap-2 rounded-full border border-white/12 bg-[#261d15]/95 px-4 py-2.5 text-xs text-white/75 shadow-2xl backdrop-blur-xl"
+            className="fixed bottom-5 left-1/2 z-[60] flex max-w-[calc(100vw-2rem)] -translate-x-1/2 items-center gap-2 rounded-full border border-white/12 bg-[#202520]/95 px-4 py-2.5 text-xs text-white/75 shadow-2xl backdrop-blur-xl"
           >
             <Sparkles className="h-3.5 w-3.5 shrink-0 text-acid" />
             <span className="line-clamp-2">{toast}</span>

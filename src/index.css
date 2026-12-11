@@ -5,12 +5,12 @@
   --font-display: "Noto Serif TC", "Space Grotesk", ui-serif, Georgia, serif;
   --font-mono: "Space Grotesk", "SFMono-Regular", ui-monospace, monospace;
 
-  --color-ink: #17120d;
-  --color-cream: #f4ead6;
-  --color-acid: #e9b44c;
-  --color-punch: #e4572e;
-  --color-violet: #5f9e8f;
-  --color-panel: #1f1812;
+  --color-ink: #080908;
+  --color-cream: #f3ead8;
+  --color-acid: #abffaf;
+  --color-punch: #fa8282;
+    --color-sage: #87b99b;
+  --color-panel: #151815;
 }
 
 * {
@@ -19,22 +19,22 @@
 
 html {
   scroll-behavior: smooth;
-  background: #17120d;
+  background: #080908;
 }
 
 body {
   margin: 0;
   min-width: 320px;
-  background: #17120d;
-  color: #f4ead6;
+  background: #080908;
+  color: #f3ead8;
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
 
 ::selection {
-  background: #e9b44c;
-  color: #17120d;
+  background: #abffaf;
+  color: #080908;
 }
 
 button,
@@ -47,7 +47,7 @@ select {
 button:focus-visible,
 a:focus-visible,
 input:focus-visible {
-  outline: 2px solid rgba(233, 180, 76, 0.8);
+  outline: 2px solid rgba(171,255,175,0.82);
 }
 
 ::-webkit-scrollbar {
@@ -56,11 +56,11 @@ input:focus-visible {
 }
 
 ::-webkit-scrollbar-track {
-  background: #17120d;
+  background: #080908;
 }
 
 ::-webkit-scrollbar-thumb {
-  border: 3px solid #17120d;
+  border: 3px solid #080908;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.14);
 }
@@ -79,8 +79,8 @@ input:focus-visible {
 .vinyl {
   background:
     repeating-radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.045) 0 1px, transparent 1px 5px),
-    conic-gradient(from 210deg, #241c14, #17120d 16%, #2e241a 28%, #14100c 44%, #2a2016 59%, #16110d 76%, #2f251b 88%, #17120d),
-    #17120d;
+    conic-gradient(from 210deg, #151815, #080908 16%, #19241c 28%, #0b0d0b 44%, #1b211a 59%, #101310 76%, #21181b 88%, #080908),
+    #080908;
   animation: vinyl-spin 36s linear infinite;
 }
 
@@ -123,7 +123,7 @@ input:focus-visible {
   max-width: none;
   overflow: auto;
   padding: 12px clamp(1rem, 3vw, 3rem);
-  background: #17120d;
+  background: #080908;
 }
 
 @keyframes vinyl-spin {
@@ -152,7 +152,7 @@ input:focus-visible {
 }
 
 audio::-webkit-media-controls-panel {
-  background-color: #1f1812;
+  background-color: #151815;
 }
 
 @media (prefers-reduced-motion: reduce) {
