@@ -228,7 +228,7 @@ export function YouTubeStage({
           )}
           style={{
             background:
-              "radial-gradient(ellipse at 30% 20%, rgba(250,130,130,0.34), transparent 55%), radial-gradient(ellipse at 80% 80%, rgba(171,255,175,0.3), transparent 55%)",
+              "radial-gradient(ellipse at 30% 20%, rgba(250,87,87,0.34), transparent 55%), radial-gradient(ellipse at 80% 80%, rgba(171,255,175,0.3), transparent 55%)",
           }}
         />
 

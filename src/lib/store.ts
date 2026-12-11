@@ -11,8 +11,8 @@ import type {
 export const SONGS = rawSongs as Song[];
 
 export const LANGUAGES: { code: LanguageCode; label: string; english: string; dot: string; accent: string }[] = [
-  { code: "中", label: "中文", english: "Mandarin", dot: "#fa8282", accent: "from-punch/30" },
-  { code: "台", label: "台語", english: "Taiwanese", dot: "#fa8282", accent: "from-punch/30" },
+  { code: "中", label: "中文", english: "Mandarin", dot: "#fa5757", accent: "from-punch/30" },
+  { code: "台", label: "台語", english: "Taiwanese", dot: "#fa5757", accent: "from-punch/30" },
   { code: "英", label: "英文", english: "English", dot: "#abffaf", accent: "from-acid/30" },
   { code: "日", label: "日文", english: "Japanese", dot: "#87b99b", accent: "from-sage/30" },
   { code: "韓", label: "韓文", english: "Korean", dot: "#6fae87", accent: "from-sage/30" },
